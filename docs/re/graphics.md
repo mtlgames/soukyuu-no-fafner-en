@@ -2,8 +2,10 @@
 
 Method (phase 1): static sweep of every unique `.gim`/`.png` (`tools/gfxsheets.py`, 1,063 textures) read by three
 reviewers; embedded GIMs in `.gmo` (19 viewed) and `.gfp` portraits (placeholders found by colour count, so a
-full-colour portrait with lettering would be missed); one movie frame every 3 s. Not yet done: a marker-build tour
-(phase 5), which catches text this missed. Paths are under `data/` in the unpacked archives; every copy of a texture
+full-colour portrait with lettering would be missed); one movie frame every 3 s. The marker tour confirmed that
+the title tabs, interval map plate, save icon, logo and three result headings remain graphic text. In contrast,
+the album captions, track titles, menu choices, field labels and weapon notices took IDs. Check all graphics
+again in phase 8. Paths are under `data/` in the unpacked archives; every copy of a texture
 (FILESET, BTLCHR, gfp) must get the replacement.
 
 ## Japanese: redraw (D5)

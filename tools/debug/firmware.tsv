@@ -1,0 +1,5 @@
+# Run after boxes.tsv has written its stage 11 save.
+load_marker	title	sav=work/qa/marker/_run/firmware/memstick/PSP/SAVEDATA;keys=down,circle	0x09e5b108=1	420
+notice	notice	-	-	120
+font_test	font_test	-	-	36
+battle_notice	battle_notice	-	-	36

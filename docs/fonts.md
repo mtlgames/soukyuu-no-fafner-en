@@ -5,5 +5,7 @@ per file; a font with no known licence doesn't go into a release.
 
 | File | Source (URL, version) | Licence | Redistributable in a patch | Used for | Changes made |
 |---|---|---|---|---|---|
-| <fonts/vwf_8px.png> | <drawn for this project> | <MIT, same as repo> | yes | <dialogue VWF> | <-> |
-| <fonts/Title.ttf> | <url, v1.2> | <OFL 1.1> | <yes, as rendered glyphs> | <typeset.py title cards> | <-> |
+| `tools/insert.py:font` | Drawn for this project | Same as repository | yes | ASCII @ | 18×17 ink in one 24×24 cell |
+
+The remaining glyphs come from the player's verified disc. The build reads both copies of
+`data/extra/fontlist.fnt` locally. No external font or extracted sheet is checked in.

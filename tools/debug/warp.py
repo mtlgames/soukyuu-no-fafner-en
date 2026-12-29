@@ -262,6 +262,68 @@ def run_scene(rom: Path, row: dict, out_dir: Path, state_out: Path | None = None
             f = play_key_seq(run, p.get("keys", ""), f)
             run.run_to(max(f + 60, row["frames"]))
 
+        elif kind == "notice":
+            enter_run_stage(run, stage=11, phase=1)
+            run.base = run.ws.call("cpu.status")["us"]
+            play_key_seq(run, "down,down,down,down,down,circle,wait60", 210)
+            run.press({"circle"})
+            # Simulate a missing stick at the return from the free-space check.
+            if not wait_bp(run, 0x08804000 + 0x76c90 - 128, 300):
+                raise RuntimeError("did not reach save space check")
+            run.press(set())
+            run.ws.call("cpu.setReg", name="v0", value=0x80110381)
+            run.base = run.ws.call("cpu.status")["us"]
+            run.run_to(row["frames"])
+        elif kind in ("font_test", "battle_notice"):
+            enter_run_stage(run, stage=1, phase=0)
+            if not wait_bp(run, PC_FES_SHOWTEXT, 3600):
+                raise RuntimeError("did not reach FES")
+            # Use the normal draw slot for the game's otherwise uncalled
+            # font demo or the combat notification renderer.
+            base = 0x08804000 - 128
+            entry = 0x229d0 if kind == "font_test" else 0x372e8
+            # Temporary PPSSPP-only draw override after render state setup.
+            # Load the existing text buffer, y and colour, call, then use
+            # the common epilogue. Never written to the ISO.
+            words = (0x3c040897, 0x2484fee4, 0x240500df, 0x3c06ff2a,
+                     0x0c000000 | ((base + entry) >> 2), 0x34c61ee4,
+                     0x08000000 | ((base + 0x565b0) >> 2), 0)
+            for i, word in enumerate(words):
+                w32(run, base + 0x564f0 + 4 * i, word)
+            # Bring both renderers in front of the prologue background.
+            if kind == "font_test":
+                for at in (0x229f0, 0x22a10):
+                    w32(run, base + at, 0x3407fff8)  # ori a3,zero,0xfff8
+            else:
+                w16(run, base + 0x37320, 0xfff8)
+                w16(run, base + 0x37370, 0xfff8)
+            run.base = run.ws.call("cpu.status")["us"]
+            run.run_to(5)
+            if kind == "battle_notice":
+                w16(run, r32(run, ADDR_FES_TEXT_PTR) + 42, 0)
+            run.run_to(row["frames"])
+        elif kind == "skill":
+            enter_run_stage(run, stage=1, phase=0, cleared_stages=0)
+            if not wait_bp(run, PC_FES_SHOWTEXT, 3600):
+                raise RuntimeError("did not reach FES")
+            run.ws.call("cpu.setReg", name="a0", value=0)
+            run.ws.call("cpu.setReg", name="pc", value=0x08804000 + 0x5806c - 128)
+            run.base = run.ws.call("cpu.status")["us"]
+            run.run_to(row["frames"])
+        elif kind == "debug_menu":
+            skip_boot_op(run)
+            if not wait_bp(run, PC_MAIN_CHECK, 600):
+                raise RuntimeError("did not reach main_loop")
+            # Invoke the game's test menu after initialization. Substitute
+            # the battle debug table at the menu constructor when requested.
+            run.ws.call("cpu.setReg", name="pc", value=0x08804000 + 0x72850 - 128)
+            if not wait_bp(run, 0x08804000 + 0x725f4 - 128, 600):
+                raise RuntimeError("did not reach menu constructor")
+            if p.get("battle"):
+                run.ws.call("cpu.setReg", name="a0", value=0x08804000 + 0xb5060 + 0xbedcc - 0xb5100)
+                run.ws.call("cpu.setReg", name="a1", value=13)
+            run.base = run.ws.call("cpu.status")["us"]
+            run.run_to(row["frames"])
         elif kind == "clear_save":
             skip_boot_op(run)
             if not wait_bp(run, PC_MAIN_CHECK, 600):
@@ -353,6 +415,9 @@ def run_scene(rom: Path, row: dict, out_dir: Path, state_out: Path | None = None
             run.base = run.ws.call("cpu.status")["us"]
             f = 210
             run.run_to(f)
+            if "wingman" in p:
+                w32(run, 0x088ca024, 1)
+                w32(run, 0x088ca028, int(p["wingman"]))
             # Briefing -> Sortie (Stage 1 wingman is disabled so 3 downs; later stages 4 downs)
             downs = 3 if stage == 1 else 4
             for _ in range(downs):
@@ -406,6 +471,9 @@ def run_scene(rom: Path, row: dict, out_dir: Path, state_out: Path | None = None
                     raise RuntimeError(f"battle stage {stage}: lose did not reach Game Over menu")
                 run.base = run.ws.call("cpu.status")["us"]
                 run.run_to(120)
+            elif "hold" in p:
+                run.press({p["hold"]})
+                run.run_to(f + 50)
             elif after:
                 f = play_key_seq(run, after, f)
                 f += 45

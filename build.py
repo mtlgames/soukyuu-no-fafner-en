@@ -4,6 +4,7 @@
 
 Refuses any dump other than the one in rom.sha1.
 """
+import argparse
 import sys
 from functools import cache
 from pathlib import Path
@@ -32,6 +33,16 @@ def original_eboot(encrypted, boot):
         if not pyeboot.decrypt(str(src), str(dst)) or dst.read_bytes() != boot:
             raise ValueError("EBOOT.BIN does not decrypt to BOOT.BIN")
         return src.read_bytes()
+
+
+def signed_eboot(elf):
+    with TemporaryDirectory() as tmp:
+        src, signed, check = (Path(tmp) / name for name in ("in.elf", "out.bin", "check.elf"))
+        src.write_bytes(elf)
+        pyeboot.sign(str(src), str(signed), "1")
+        if not pyeboot.decrypt(str(signed), str(check)) or check.read_bytes() != elf:
+            raise ValueError("edited EBOOT roundtrip failed")
+        return signed.read_bytes()
 
 
 def repack(replacements):
@@ -64,6 +75,12 @@ def repack(replacements):
             disc.seek(lba * 2048)
             files[path] = disc.read(size)
     files[SYS + "EBOOT.BIN"] = original_eboot(files[SYS + "EBOOT.BIN"], files[SYS + "BOOT.BIN"])
+    if SYS + "BOOT.BIN" in replacements:
+        elf = replace(SYS + "BOOT.BIN", files[SYS + "BOOT.BIN"])
+        files[SYS + "BOOT.BIN"] = elf
+        files[SYS + "EBOOT.BIN"] = signed_eboot(elf)
+    param = "/PSP_GAME/PARAM.SFO"
+    files[param] = replace(param, files[param])
     index = bytearray(files[USR + "FAFNIR.IDX"])
     records = pidx.index_records(index)
     for name in ("FAFNIR.DAT", "CHARA.DAT", "FILESET.DAT", "BTLCHR.DAT"):
@@ -88,4 +105,12 @@ def build(out=OUT, *, replacements=None):
 
 
 if __name__ == "__main__":
-    print("built", build())
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--marker", action="store_true", help="stress text with stable IDs")
+    parser.add_argument("--out", type=Path, default=OUT)
+    args = parser.parse_args()
+    changes = {}
+    if args.marker:
+        import marker
+        changes = marker.replacements()
+    print("built", build(args.out, replacements=changes))

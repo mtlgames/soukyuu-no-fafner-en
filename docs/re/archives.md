@@ -30,7 +30,8 @@ length+3, 4 KB zero-filled ring starting at 0xFEE.
 ## Identity build (verified by `tests/test_identity.py`)
 
 `build.py` reads all 39 files directly from the verified dump. It compares the decrypted EBOOT to BOOT.BIN
-and retains the original signed EBOOT for the unchanged ELF. This does not test signing an edited ELF.
+and retains the original signed EBOOT for the unchanged ELF. For edited BOOT.BIN, the marker build signs
+the ELF with pyeboot, checks the result by decrypting and comparing it, then boots the signed disc in PPSSPP.
 It rebuilds the four DATs in physical order from their directory and name blocks, emits zero sector padding,
 and writes offsets and sizes to both each DAT and the shared IDX. The 16-byte root fields are preserved.
 Members that outgrow their sector allocation move to the end of their DAT. A larger DAT moves to the end of

@@ -13,7 +13,7 @@ Logs `TEXT s<stage:02d>_<off:04x>` to `<out>/log.txt` for `textcover.py`.
 """
 import argparse
 import base64
-import re
+import json
 import shutil
 import struct
 import sys
@@ -31,48 +31,23 @@ import warp  # noqa: E402
 
 ADDR_FES_BUF = 0x0896F2C0
 ADDR_FES_PC = 0x0896F2D4
-ADDR_FES_POOL = 0x0896F2D8
 TEXT_OPS = (0x0E, 0x0F, 0x11)
 OP_WAIT_KEY = 0x0046
 
-_ASSET_RE = re.compile(rb"^[A-Za-z0-9_./\\-]+$")
 
-
-def is_dialogue_bytes(raw: bytes) -> bool:
-    """True for Japanese Shift-JIS dialogue strings or translated/marker English dialogue strings."""
-    if not raw:
-        return False
-    if max(raw) >= 0x80:
-        return True
-    # Translated/marker ASCII dialogue contains spaces or punctuation like [id] / ! / ? / .
-    if _ASSET_RE.match(raw):
-        return False
-    return all(b in (9, 10, 13) or 32 <= b < 127 for b in raw)
-
-
-def scan_loaded_fes_offsets(run) -> list[tuple[int, bytes]]:
-    """Read the loaded FES buffer from PSP RAM and return unique (pool_offset, raw_bytes) in code order."""
-    fes_buf = warp.r32(run, ADDR_FES_BUF)
-    hdr = run.ws.mem(fes_buf, 0x18)
-    code_off = struct.unpack_from("<H", hdr, 0x0E)[0]
-    pool_off = struct.unpack_from("<H", hdr, 0x12)[0]
-    code_bytes = run.ws.mem(fes_buf + code_off, pool_off - code_off)
-    pool_base = warp.r32(run, ADDR_FES_POOL)
-    pool_bytes = run.ws.mem(pool_base, 0x10000)
-
-    seen = set()
-    out = []
-    for pos in range(0, len(code_bytes) - 2, 2):
-        op, arg = struct.unpack_from("<HH", code_bytes, pos)
-        if op in TEXT_OPS and arg not in seen and arg < len(pool_bytes):
-            if arg > 0 and pool_bytes[arg - 1] != 0:
-                continue  # mid-string coincidental match
-            end = pool_bytes.find(b"\0", arg, min(len(pool_bytes), arg + 512))
-            if end > arg:
-                raw = pool_bytes[arg:end]
-                if is_dialogue_bytes(raw):
-                    seen.add(arg)
-                    out.append((arg, raw))
+def scan_loaded_fes_offsets(run, stage):
+    """Map original IDs to the live u16 operands. Plain ASCII words are valid lines."""
+    buf = warp.r32(run, ADDR_FES_BUF)
+    pool = struct.unpack("<H", run.ws.mem(buf + 18, 2))[0]
+    code = run.ws.mem(buf, pool)
+    rows = json.loads((ROOT / f"script/stage{stage:02}.json").read_text("utf-8"))
+    out = {}
+    for row in rows:
+        pos, = row["ptr"]
+        op, arg = struct.unpack_from("<HH", code, pos - 2)
+        if op not in TEXT_OPS:
+            raise ValueError(f"wrong FES at {row['id']}")
+        out[int(row["id"].split("_")[1], 16)] = arg
     return out
 
 
@@ -84,6 +59,8 @@ def view_strings(
     offsets: list[int] | None = None,
     make_sheet: bool = False,
     timeout: int = 300,
+    style: int = 0x11,
+    portrait: int = 0,
 ) -> list[Path]:
     """Cold-boot STAGE, display every requested string ID/offset in the game's own dialogue box."""
     emu = psp.find_emu(None)
@@ -102,7 +79,8 @@ def view_strings(
         fes_pc_after = warp.r32(run, ADDR_FES_PC)
         fes_op_pc = fes_pc_after - 4
 
-        catalog = scan_loaded_fes_offsets(run)
+        catalog = scan_loaded_fes_offsets(run, stage)
+        originals = list(catalog)
         if offsets is not None:
             targets = [(i, off) for i, off in enumerate(offsets)]
         else:
@@ -112,7 +90,7 @@ def view_strings(
             for idx in ids:
                 if not 0 <= idx < len(catalog):
                     raise IndexError(f"stage {stage}: string id {idx} out of range (0..{len(catalog)-1})")
-                targets.append((idx, catalog[idx][0]))
+                targets.append((idx, originals[idx]))
 
         # Let the first dialogue call finish and settle onto OP_WAIT_KEY (0x0046)
         run.ws.call("memory.write", address=fes_pc_after, base64=base64.b64encode(struct.pack("<H", OP_WAIT_KEY)).decode())
@@ -121,13 +99,15 @@ def view_strings(
         run.run_to(f)
 
         for idx, off in targets:
-            # Rewrite mini-loop [0x0011, off, 0x0046] at fes_op_pc and point FES PC at it
-            loop_code = struct.pack("<HHH", 0x0011, off & 0xFFFF, OP_WAIT_KEY)
+            # Optional stage 1 actor setup as in the battle script (op 17).
+            loop_code = struct.pack("<HHH", style, catalog[off], OP_WAIT_KEY)
+            if portrait:
+                loop_code = struct.pack("<6H", 23, 51, 65535, portrait, 0, 31) + loop_code
             run.ws.call("memory.write", address=fes_op_pc, base64=base64.b64encode(loop_code).decode())
             warp.w32(run, ADDR_FES_PC, fes_op_pc)
 
-            # 3 frames for FES VM to execute 0x0011 -> show_dialogue_text -> settle at 0x0046
-            f += 3
+            # Allow the FES VM to settle at WAIT_KEY after any portrait load.
+            f += 30 if portrait else 3
             run.run_to(f)
             # Instant typewriter completion so every glyph renders
             warp.w32(run, warp.ADDR_FES_TYPEWRITER, 0x7FFFFFFF)
@@ -166,6 +146,8 @@ def main(argv=None) -> int:
     ap.add_argument("--offsets", help="comma-separated hex pool offsets (e.g. 0x111c,0x1146)")
     ap.add_argument("--range", dest="id_range", help="START:END slice of sequential string indices")
     ap.add_argument("--sheet", action="store_true")
+    ap.add_argument("--style", type=lambda v: int(v, 0), choices=TEXT_OPS, default=17)
+    ap.add_argument("--portrait", type=int, choices=(8, 9, 12, 13), default=0)
     ap.add_argument("--verify", action="store_true", help="prove viewer renders 4 distinct arbitrary string IDs")
     a = ap.parse_args(argv)
 
@@ -196,7 +178,8 @@ def main(argv=None) -> int:
         lo, hi = (int(x, 0) for x in a.id_range.split(":"))
         ids = list(range(lo, hi))
 
-    shots = view_strings(rom, out, stage=a.stage, ids=ids, make_sheet=a.sheet)
+    shots = view_strings(rom, out, stage=a.stage, ids=ids, offsets=offsets,
+                         make_sheet=a.sheet, style=a.style, portrait=a.portrait)
     print(f"viewed {len(shots)} strings -> {out}")
     return 0
 

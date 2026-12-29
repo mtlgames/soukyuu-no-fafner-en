@@ -1,0 +1,10 @@
+# Additional cold boots for text layout measurements
+debug	debug_menu	battle=1	-	90
+test	debug_menu	-	-	90
+enemy	briefing	stage=11;keys=circle,wait60,down,circle	-	390
+enemy2	briefing	stage=11;keys=circle,wait60,down,down,circle	-	415
+skill	skill	-	-	90
+weapon	briefing	stage=11;keys=down,down,circle,wait60,circle,wait30,down,circle	-	530
+firmware	briefing	stage=11;keys=down,down,down,down,down,circle,wait60,circle,wait120,circle,wait90,left,circle,wait150,circle,wait90,down,circle	-	1200
+command	battle	stage=11;wingman=1;hold=ltrigger	-	420
+weapon_switch	battle	stage=11;after=triangle	-	420

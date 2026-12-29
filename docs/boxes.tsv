@@ -1,0 +1,52 @@
+#group	wrap	line_max	shot	lines	note (shots relative to work/qa/marker, widths in Latin cells)
+dialogue	stored	42	glyph/s01_0000_111c.png	2	x12, advance 10, arrow x448. Portrait example stage02.png
+battle_text	stored	44	view8/s01_0000_36fb.png	2	x12, advance 10. Opposite portrait in view9
+radio	stored	24	view12/s01_0000_2f27.png	3	x252 or x12, advance 9. Opposite portrait in view13
+tutorial	stored	38	view0/s01_0000_2f97.png	3	x12 y94, advance 12
+pilot	none	18	briefing_intel.png	1	Full name above unit
+unit	none	14	briefing_intel.png	1	x174 to 287 at 8px
+callname	none	10	briefing_wingman.png	1	Also interval_map and command
+skill	none	18	skill.png	1	178px header at 9px. Also 96px intel column at 5px
+skill_detail	stored	22	skill.png	5	x152, 8px cells and 20px leading
+enemy	none	26	enemy2.png	1	Header at 7px, list at 8px. Attack rows at 7px
+chapter	none	14	omake_freeplay.png	1	Right side of operation cell, 7px
+mission	none	32	briefing_victory.png	1	Resizable objective popover at 8px
+retry	none	10	game_over.png	1	Three button legend
+result	none	14	result_screen.png	1	Two button legend
+font_test	stored	20	font_test.png	4	Dormant font samples, no normal player route
+test	none	20	test.png	1	Game test menu invoked by debugger
+debug	none	20	debug.png	1	Battle debug menu invoked by debugger
+weapon	none	20	briefing_equip_list.png	1	List and right header at 8px. See shared limits below
+weapon_detail	stored	16	weapon_unlock.png	6	x267..379 at 7px
+weapon_special	none	24	weapon_switch.png	1	Centered weapon switch notification, use 16 if also in intel
+command	none	6	command.png	1	40px command stride, 6px advance
+battle_notice	none	46	battle_notice.png	1	Centered at 240 with 7px advance, includes weapon names
+map_keys	none	14	briefing_intel.png	1	Right zoom prompt, use 12 for left rotation
+stat	none	9	briefing_equip_list.png	1	Left labels at 8px
+slot	none	7	briefing_equip_list.png	1	Body part before equipment name
+briefing	none	14	briefing.png	1	Expands by longest label, leave room for submenus
+separator	none	2	briefing_intel.png	1	Structural colon and blank, fixed punctuation
+category	none	8	briefing_equip_list.png	1	Dashes in stats. Type next to intel weapon is narrower
+unlock_stat	none	16	weapon_unlock.png	1	Include substituted type or ammo, 7px
+unlock_notice	none	40	skill.png	1	Centered bottom ticker with skill or weapon name at 10px
+intel	none	8	briefing_intel.png	1	Equipment and skill captions, unit prefix uses 6
+equipment_line	none	33	briefing_equip_list.png	1	Dynamic list width, include both substitutions
+question	none	24	briefing_sortie.png	1	Question above yes and no
+choice	none	8	briefing_sortie.png	1	78px highlight at 8px
+buttons	none	12	interval_map.png	1	Two-button navigation footer
+interval	none	14	interval_map.png	1	Centered 124px location tag
+message	stored	28	clear_save_prompt.png	4	Variable height, question with buttons uses 3 rows
+firmware	none	32	load_marker.png	1	Save subtitle, also shown under icon in firmware.png
+save_error	self	40	notice.png	4	Firmware wraps proportional text, parts joined around KB count
+save_title	none	30	load_marker.png	1	Firmware title next to thumbnail
+xmb	none	30	load_marker.png	1	Same UTF-8 title, 128-byte SFO field, XMB itself external
+volume	none	7	sound_config.png	1	x122..178 before slider
+sound_keys	none	11	sound_config.png	1	Three-button footer, use 8 for first two
+system	none	16	briefing_system.png	1	Also between_stage_save
+pause	none	16	battle_pause.png	1	Centered pause menu
+bgm	none	28	omake_bgm.png	1	210px cell at 7px
+album_keys	none	10	omake_album.png	1	Page legend before circle
+album	none	30	omake_album.png	1	248px caption at 8px
+weapon_intel	none	16	briefing_intel.png	1	96px at 6px before colon
+weapon_unlock	none	18	weapon_unlock.png	1	9px weapon label to left of description
+type_intel	none	5	briefing_intel.png	1	30px between colon and rule

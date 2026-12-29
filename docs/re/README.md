@@ -13,5 +13,5 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | File | Covers | State |
 |---|---|---|
 | archives.md | disc layout, PIDX0, FSTS, LZSS | byte-exact rebuild and stage 1 relocation verified |
-| text.md | encoding, pointers, text ranges, free space, font | FES, EBOOT and SFO extraction verified, font layout open |
-| graphics.md | every graphic and movie with Japanese | static sweep; marker tour pending (phase 5) |
+| text.md | encoding, pointers, text ranges, free space, font | extraction, repointing, signed marker boot and font verified |
+| graphics.md | every graphic and movie with Japanese | static sweep and phase 5 marker spot checks, redraws pending |
