@@ -1,0 +1,8040 @@
+[
+ {
+  "id": "eboot_a6ed0",
+  "offset": 683728,
+  "ptr": [
+   741640
+  ],
+  "encoding": "cp932",
+  "jp": "はい",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a6ed8",
+  "offset": 683736,
+  "ptr": [
+   741644
+  ],
+  "encoding": "cp932",
+  "jp": "いいえ",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a6ee0",
+  "offset": 683744,
+  "ptr": [
+   741676
+  ],
+  "encoding": "cp932",
+  "jp": "マークエルフ",
+  "en": "",
+  "max": 15,
+  "box": "unit",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a6ef0",
+  "offset": 683760,
+  "ptr": [
+   741720
+  ],
+  "encoding": "cp932",
+  "jp": "マークジーベン",
+  "en": "",
+  "max": 15,
+  "box": "unit",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a6f00",
+  "offset": 683776,
+  "ptr": [
+   741764
+  ],
+  "encoding": "cp932",
+  "jp": "マークゼクス",
+  "en": "",
+  "max": 15,
+  "box": "unit",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a6f10",
+  "offset": 683792,
+  "ptr": [
+   741808
+  ],
+  "encoding": "cp932",
+  "jp": "マークフィアー",
+  "en": "",
+  "max": 15,
+  "box": "unit",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a6f20",
+  "offset": 683808,
+  "ptr": [
+   741852
+  ],
+  "encoding": "cp932",
+  "jp": "マークドライ",
+  "en": "",
+  "max": 15,
+  "box": "unit",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a6f30",
+  "offset": 683824,
+  "ptr": [
+   741896
+  ],
+  "encoding": "cp932",
+  "jp": "マークアハト",
+  "en": "",
+  "max": 15,
+  "box": "unit",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a6f40",
+  "offset": 683840,
+  "ptr": [
+   741940
+  ],
+  "encoding": "cp932",
+  "jp": "マークフュンフ",
+  "en": "",
+  "max": 15,
+  "box": "unit",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a6f50",
+  "offset": 683856,
+  "ptr": [
+   741984,
+   743868
+  ],
+  "encoding": "cp932",
+  "jp": "メガセリオン",
+  "en": "",
+  "max": 15,
+  "box": "unit",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a6f60",
+  "offset": 683872,
+  "ptr": [
+   742028,
+   743964
+  ],
+  "encoding": "cp932",
+  "jp": "ベイバロン",
+  "en": "",
+  "max": 11,
+  "box": "unit",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a6f6c",
+  "offset": 683884,
+  "ptr": [
+   742072
+  ],
+  "encoding": "cp932",
+  "jp": "マークザイン",
+  "en": "",
+  "max": 15,
+  "box": "unit",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a6f7c",
+  "offset": 683900,
+  "ptr": [
+   742116,
+   743772
+  ],
+  "encoding": "cp932",
+  "jp": "グノーシス",
+  "en": "",
+  "max": 11,
+  "box": "unit",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a6f88",
+  "offset": 683912,
+  "ptr": [
+   742160
+  ],
+  "encoding": "cp932",
+  "jp": "ラスボス",
+  "en": "",
+  "max": 11,
+  "box": "unit",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a6f94",
+  "offset": 683924,
+  "ptr": [
+   742204
+  ],
+  "encoding": "cp932",
+  "jp": "真壁　一騎",
+  "en": "",
+  "max": 11,
+  "box": "name",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a6fa0",
+  "offset": 683936,
+  "ptr": [
+   742208
+  ],
+  "encoding": "cp932",
+  "jp": "一騎",
+  "en": "",
+  "max": 7,
+  "box": "name",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a6fd8",
+  "offset": 683992,
+  "ptr": [
+   742236
+  ],
+  "encoding": "cp932",
+  "jp": "遠見　真矢",
+  "en": "",
+  "max": 11,
+  "box": "name",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a6fe4",
+  "offset": 684004,
+  "ptr": [
+   742240
+  ],
+  "encoding": "cp932",
+  "jp": "真矢",
+  "en": "",
+  "max": 7,
+  "box": "name",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a702c",
+  "offset": 684076,
+  "ptr": [
+   742268
+  ],
+  "encoding": "cp932",
+  "jp": "羽佐間　翔子",
+  "en": "",
+  "max": 15,
+  "box": "name",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a703c",
+  "offset": 684092,
+  "ptr": [
+   742272
+  ],
+  "encoding": "cp932",
+  "jp": "翔子",
+  "en": "",
+  "max": 7,
+  "box": "name",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7084",
+  "offset": 684164,
+  "ptr": [
+   742300
+  ],
+  "encoding": "cp932",
+  "jp": "春日井　甲洋",
+  "en": "",
+  "max": 15,
+  "box": "name",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7094",
+  "offset": 684180,
+  "ptr": [
+   742304
+  ],
+  "encoding": "cp932",
+  "jp": "甲洋",
+  "en": "",
+  "max": 7,
+  "box": "name",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a70dc",
+  "offset": 684252,
+  "ptr": [
+   742332
+  ],
+  "encoding": "cp932",
+  "jp": "要　咲良",
+  "en": "",
+  "max": 11,
+  "box": "name",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a70e8",
+  "offset": 684264,
+  "ptr": [
+   742336
+  ],
+  "encoding": "cp932",
+  "jp": "咲良",
+  "en": "",
+  "max": 7,
+  "box": "name",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7130",
+  "offset": 684336,
+  "ptr": [
+   742364
+  ],
+  "encoding": "cp932",
+  "jp": "近藤　剣司",
+  "en": "",
+  "max": 11,
+  "box": "name",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a713c",
+  "offset": 684348,
+  "ptr": [
+   742368
+  ],
+  "encoding": "cp932",
+  "jp": "剣司",
+  "en": "",
+  "max": 7,
+  "box": "name",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7184",
+  "offset": 684420,
+  "ptr": [
+   742396
+  ],
+  "encoding": "cp932",
+  "jp": "小楯　衛",
+  "en": "",
+  "max": 11,
+  "box": "name",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7190",
+  "offset": 684432,
+  "ptr": [
+   742400
+  ],
+  "encoding": "cp932",
+  "jp": "衛",
+  "en": "",
+  "max": 3,
+  "box": "name",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a71d4",
+  "offset": 684500,
+  "ptr": [
+   742428
+  ],
+  "encoding": "cp932",
+  "jp": "日野　道生",
+  "en": "",
+  "max": 11,
+  "box": "name",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a71e0",
+  "offset": 684512,
+  "ptr": [
+   742432
+  ],
+  "encoding": "cp932",
+  "jp": "道生",
+  "en": "",
+  "max": 7,
+  "box": "name",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7228",
+  "offset": 684584,
+  "ptr": [
+   742460
+  ],
+  "encoding": "cp932",
+  "jp": "カノン・メンフィス",
+  "en": "",
+  "max": 19,
+  "box": "name",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a723c",
+  "offset": 684604,
+  "ptr": [
+   742464
+  ],
+  "encoding": "cp932",
+  "jp": "カノン",
+  "en": "",
+  "max": 7,
+  "box": "name",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7284",
+  "offset": 684676,
+  "ptr": [
+   742492
+  ],
+  "encoding": "cp932",
+  "jp": "皆城　総士",
+  "en": "",
+  "max": 11,
+  "box": "name",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7290",
+  "offset": 684688,
+  "ptr": [
+   742496
+  ],
+  "encoding": "cp932",
+  "jp": "総士",
+  "en": "",
+  "max": 7,
+  "box": "name",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a72ac",
+  "offset": 684716,
+  "ptr": [
+   742524
+  ],
+  "encoding": "cp932",
+  "jp": "皆城　乙姫",
+  "en": "",
+  "max": 11,
+  "box": "name",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a72b8",
+  "offset": 684728,
+  "ptr": [
+   742528
+  ],
+  "encoding": "cp932",
+  "jp": "乙姫",
+  "en": "",
+  "max": 7,
+  "box": "name",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a72d8",
+  "offset": 684760,
+  "ptr": [
+   742556
+  ],
+  "encoding": "cp932",
+  "jp": "謎の少女",
+  "en": "",
+  "max": 11,
+  "box": "name",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a72e4",
+  "offset": 684772,
+  "ptr": [
+   742560,
+   743608,
+   743612,
+   743616
+  ],
+  "encoding": "cp932",
+  "jp": "？？？",
+  "en": "",
+  "max": 7,
+  "box": "name",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a72ec",
+  "offset": 684780,
+  "ptr": [
+   742588
+  ],
+  "encoding": "cp932",
+  "jp": "真壁　史彦",
+  "en": "",
+  "max": 11,
+  "box": "name",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a72f8",
+  "offset": 684792,
+  "ptr": [
+   742592
+  ],
+  "encoding": "cp932",
+  "jp": "史彦",
+  "en": "",
+  "max": 7,
+  "box": "name",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7318",
+  "offset": 684824,
+  "ptr": [
+   742620
+  ],
+  "encoding": "cp932",
+  "jp": "ハイスピード",
+  "en": "",
+  "max": 15,
+  "box": "skill",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7328",
+  "offset": 684840,
+  "ptr": [
+   742624
+  ],
+  "encoding": "cp932",
+  "jp": "移動技能。{br}×ボタンでの高速移動が{br}さらにスピードがアップ{br}する。",
+  "en": "",
+  "max": 63,
+  "box": "skill",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7368",
+  "offset": 684904,
+  "ptr": [
+   742628
+  ],
+  "encoding": "cp932",
+  "jp": "ツインショット",
+  "en": "",
+  "max": 15,
+  "box": "skill",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7378",
+  "offset": 684920,
+  "ptr": [
+   742632
+  ],
+  "encoding": "cp932",
+  "jp": "射撃技能。{br}同じタイプの射撃武装を{br}２つ装備すると、同時に{br}発射するようになる。",
+  "en": "",
+  "max": 79,
+  "box": "skill",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a73c8",
+  "offset": 685000,
+  "ptr": [
+   742636
+  ],
+  "encoding": "cp932",
+  "jp": "連続斬り",
+  "en": "",
+  "max": 11,
+  "box": "skill",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a73d4",
+  "offset": 685012,
+  "ptr": [
+   742640
+  ],
+  "encoding": "cp932",
+  "jp": "格闘技能。{br}ロングソードを最大３回{br}連続して振ることができ{br}るようになる。",
+  "en": "",
+  "max": 71,
+  "box": "skill",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a741c",
+  "offset": 685084,
+  "ptr": [
+   742644
+  ],
+  "encoding": "cp932",
+  "jp": "スピンターン",
+  "en": "",
+  "max": 15,
+  "box": "skill",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a742c",
+  "offset": 685100,
+  "ptr": [
+   742648
+  ],
+  "encoding": "cp932",
+  "jp": "移動技能。{br}方向キー右（左）を押し{br}ているときに素早く反対{br}側を押すと、機体が回転{br}して急激な回避を行う。",
+  "en": "",
+  "max": 103,
+  "box": "skill",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7494",
+  "offset": 685204,
+  "ptr": [
+   742652
+  ],
+  "encoding": "cp932",
+  "jp": "忍耐",
+  "en": "",
+  "max": 7,
+  "box": "skill",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a749c",
+  "offset": 685212,
+  "ptr": [
+   742656
+  ],
+  "encoding": "cp932",
+  "jp": "防御技能。{br}大きなダメージを受けて{br}も転倒しにくくなる。",
+  "en": "",
+  "max": 55,
+  "box": "skill",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a74d4",
+  "offset": 685268,
+  "ptr": [
+   742660
+  ],
+  "encoding": "cp932",
+  "jp": "パワースラッシュ",
+  "en": "",
+  "max": 19,
+  "box": "skill",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a74e8",
+  "offset": 685288,
+  "ptr": [
+   742664
+  ],
+  "encoding": "cp932",
+  "jp": "攻撃技能。{br}格闘用の武装で攻撃する{br}とき、○ボタンを押し続{br}けることで攻撃力が増大{br}する。",
+  "en": "",
+  "max": 87,
+  "box": "skill",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7540",
+  "offset": 685376,
+  "ptr": [
+   742668
+  ],
+  "encoding": "cp932",
+  "jp": "不屈",
+  "en": "",
+  "max": 7,
+  "box": "skill",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7548",
+  "offset": 685384,
+  "ptr": [
+   742672
+  ],
+  "encoding": "cp932",
+  "jp": "防御技能。{br}大ダメージで転倒したと{br}き、立ち上がるまでの時{br}間が短縮される。",
+  "en": "",
+  "max": 75,
+  "box": "skill",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7594",
+  "offset": 685460,
+  "ptr": [
+   742676
+  ],
+  "encoding": "cp932",
+  "jp": "集中",
+  "en": "",
+  "max": 7,
+  "box": "skill",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a759c",
+  "offset": 685468,
+  "ptr": [
+   742680
+  ],
+  "encoding": "cp932",
+  "jp": "攻撃技能。{br}射撃や格闘の命中精度が{br}上がる。",
+  "en": "",
+  "max": 43,
+  "box": "skill",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a75c8",
+  "offset": 685512,
+  "ptr": [
+   742684
+  ],
+  "encoding": "cp932",
+  "jp": "覚醒",
+  "en": "",
+  "max": 7,
+  "box": "skill",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a75d0",
+  "offset": 685520,
+  "ptr": [
+   742688
+  ],
+  "encoding": "cp932",
+  "jp": "特殊技能。{br}耐久力が減り、ピンチに{br}なると、ファフナーの性{br}能が飛躍的に向上する。",
+  "en": "",
+  "max": 79,
+  "box": "skill",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7620",
+  "offset": 685600,
+  "ptr": [
+   742692
+  ],
+  "encoding": "cp932",
+  "jp": "同調",
+  "en": "",
+  "max": 7,
+  "box": "skill",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7628",
+  "offset": 685608,
+  "ptr": [
+   742696
+  ],
+  "encoding": "cp932",
+  "jp": "特殊技能。{br}シナジェティック・コー{br}ド形成率がアップして、{br}移動速度や同化への耐性{br}が向上する。",
+  "en": "",
+  "max": 95,
+  "box": "skill",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7688",
+  "offset": 685704,
+  "ptr": [
+   742700
+  ],
+  "encoding": "cp932",
+  "jp": "応援",
+  "en": "",
+  "max": 7,
+  "box": "skill",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7694",
+  "offset": 685716,
+  "ptr": [
+   742708
+  ],
+  "encoding": "cp932",
+  "jp": "援護",
+  "en": "",
+  "max": 7,
+  "box": "skill",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a769c",
+  "offset": 685724,
+  "ptr": [
+   742716
+  ],
+  "encoding": "cp932",
+  "jp": "スフィンクスＡ型種",
+  "en": "",
+  "max": 19,
+  "box": "enemy",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a76b0",
+  "offset": 685744,
+  "ptr": [
+   742744,
+   742840,
+   742936,
+   743032,
+   743128
+  ],
+  "encoding": "cp932",
+  "jp": "ワームスフィア",
+  "en": "",
+  "max": 15,
+  "box": "enemy",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a76c0",
+  "offset": 685760,
+  "ptr": [
+   742748,
+   742844,
+   743036
+  ],
+  "encoding": "cp932",
+  "jp": "ワームショット",
+  "en": "",
+  "max": 15,
+  "box": "enemy",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a76d0",
+  "offset": 685776,
+  "ptr": [
+   742752,
+   742848,
+   742944
+  ],
+  "encoding": "cp932",
+  "jp": "アームスラッシュ",
+  "en": "",
+  "max": 19,
+  "box": "enemy",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a76e4",
+  "offset": 685796,
+  "ptr": [
+   742812
+  ],
+  "encoding": "cp932",
+  "jp": "スフィンクスＢ型種",
+  "en": "",
+  "max": 19,
+  "box": "enemy",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a76f8",
+  "offset": 685816,
+  "ptr": [
+   742908
+  ],
+  "encoding": "cp932",
+  "jp": "スフィンクスＤ型種",
+  "en": "",
+  "max": 19,
+  "box": "enemy",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a770c",
+  "offset": 685836,
+  "ptr": [
+   742940
+  ],
+  "encoding": "cp932",
+  "jp": "ワームシュート",
+  "en": "",
+  "max": 15,
+  "box": "enemy",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a771c",
+  "offset": 685852,
+  "ptr": [
+   743004
+  ],
+  "encoding": "cp932",
+  "jp": "イドゥンスフィンクスタイプ",
+  "en": "",
+  "max": 27,
+  "box": "enemy",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7738",
+  "offset": 685880,
+  "ptr": [
+   743040
+  ],
+  "encoding": "cp932",
+  "jp": "ニードルレイン",
+  "en": "",
+  "max": 15,
+  "box": "enemy",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7748",
+  "offset": 685896,
+  "ptr": [
+   743100
+  ],
+  "encoding": "cp932",
+  "jp": "アルヘノテルス型",
+  "en": "",
+  "max": 19,
+  "box": "enemy",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a775c",
+  "offset": 685916,
+  "ptr": [
+   743132,
+   743420
+  ],
+  "encoding": "cp932",
+  "jp": "増殖",
+  "en": "",
+  "max": 7,
+  "box": "enemy",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7764",
+  "offset": 685924,
+  "ptr": [
+   743196
+  ],
+  "encoding": "cp932",
+  "jp": "グレンデル型",
+  "en": "",
+  "max": 15,
+  "box": "enemy",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7774",
+  "offset": 685940,
+  "ptr": [
+   743224
+  ],
+  "encoding": "cp932",
+  "jp": "噛み付き",
+  "en": "",
+  "max": 11,
+  "box": "enemy",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7780",
+  "offset": 685952,
+  "ptr": [
+   743292
+  ],
+  "encoding": "cp932",
+  "jp": "コアギュラ型",
+  "en": "",
+  "max": 15,
+  "box": "enemy",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7790",
+  "offset": 685968,
+  "ptr": [
+   743320
+  ],
+  "encoding": "cp932",
+  "jp": "同化",
+  "en": "",
+  "max": 7,
+  "box": "enemy",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7798",
+  "offset": 685976,
+  "ptr": [
+   743388
+  ],
+  "encoding": "cp932",
+  "jp": "プレアデス型",
+  "en": "",
+  "max": 15,
+  "box": "enemy",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a77a8",
+  "offset": 685992,
+  "ptr": [
+   743416
+  ],
+  "encoding": "cp932",
+  "jp": "ライトニングショット",
+  "en": "",
+  "max": 23,
+  "box": "enemy",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a77c0",
+  "offset": 686016,
+  "ptr": [
+   743484
+  ],
+  "encoding": "cp932",
+  "jp": "アルキオネ型",
+  "en": "",
+  "max": 15,
+  "box": "enemy",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a77d0",
+  "offset": 686032,
+  "ptr": [
+   743512,
+   743704
+  ],
+  "encoding": "cp932",
+  "jp": "自爆",
+  "en": "",
+  "max": 7,
+  "box": "enemy",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a77d8",
+  "offset": 686040,
+  "ptr": [
+   743580
+  ],
+  "encoding": "cp932",
+  "jp": "未確認型フェストゥム",
+  "en": "",
+  "max": 23,
+  "box": "enemy",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a77f0",
+  "offset": 686064,
+  "ptr": [
+   743676
+  ],
+  "encoding": "cp932",
+  "jp": "破片フェストム",
+  "en": "",
+  "max": 15,
+  "box": "enemy",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7800",
+  "offset": 686080,
+  "ptr": [
+   743800
+  ],
+  "encoding": "cp932",
+  "jp": "レールガン",
+  "en": "",
+  "max": 11,
+  "box": "enemy",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a780c",
+  "offset": 686092,
+  "ptr": [
+   743804
+  ],
+  "encoding": "cp932",
+  "jp": "バルカン",
+  "en": "",
+  "max": 11,
+  "box": "enemy",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7818",
+  "offset": 686104,
+  "ptr": [
+   743896
+  ],
+  "encoding": "cp932",
+  "jp": "プラズマライフル",
+  "en": "",
+  "max": 19,
+  "box": "enemy",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a782c",
+  "offset": 686124,
+  "ptr": [
+   743900,
+   743996
+  ],
+  "encoding": "cp932",
+  "jp": "アームナックル",
+  "en": "",
+  "max": 15,
+  "box": "enemy",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a783c",
+  "offset": 686140,
+  "ptr": [
+   743992
+  ],
+  "encoding": "cp932",
+  "jp": "スコーピオン",
+  "en": "",
+  "max": 15,
+  "box": "enemy",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a784c",
+  "offset": 686156,
+  "ptr": [
+   744060
+  ],
+  "encoding": "cp932",
+  "jp": "護衛艦",
+  "en": "",
+  "max": 7,
+  "box": "enemy",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7854",
+  "offset": 686164,
+  "ptr": [
+   744088,
+   744692
+  ],
+  "encoding": "cp932",
+  "jp": "大型ミサイル",
+  "en": "",
+  "max": 15,
+  "box": "enemy",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7864",
+  "offset": 686180,
+  "ptr": [
+   744092,
+   744280,
+   744452,
+   744632
+  ],
+  "encoding": "cp932",
+  "jp": "機銃",
+  "en": "",
+  "max": 7,
+  "box": "enemy",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a786c",
+  "offset": 686188,
+  "ptr": [
+   744156,
+   744504
+  ],
+  "encoding": "cp932",
+  "jp": "自走砲",
+  "en": "",
+  "max": 7,
+  "box": "enemy",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7874",
+  "offset": 686196,
+  "ptr": [
+   744184,
+   744376,
+   744456,
+   744512,
+   744572
+  ],
+  "encoding": "cp932",
+  "jp": "小型ミサイル",
+  "en": "",
+  "max": 15,
+  "box": "enemy",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7884",
+  "offset": 686212,
+  "ptr": [
+   744252,
+   744624
+  ],
+  "encoding": "cp932",
+  "jp": "対空砲",
+  "en": "",
+  "max": 7,
+  "box": "enemy",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a788c",
+  "offset": 686220,
+  "ptr": [
+   744348,
+   744564
+  ],
+  "encoding": "cp932",
+  "jp": "ミサイルランチャー",
+  "en": "",
+  "max": 19,
+  "box": "enemy",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a78a0",
+  "offset": 686240,
+  "ptr": [
+   744444
+  ],
+  "encoding": "cp932",
+  "jp": "戦闘機",
+  "en": "",
+  "max": 7,
+  "box": "enemy",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7958",
+  "offset": 686424,
+  "ptr": [
+   744684,
+   745404
+  ],
+  "encoding": "cp932",
+  "jp": "リンドブルム",
+  "en": "",
+  "max": 15,
+  "box": "enemy",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7988",
+  "offset": 686472,
+  "ptr": [
+   744744
+  ],
+  "encoding": "cp932",
+  "jp": "ノルン",
+  "en": "",
+  "max": 7,
+  "box": "enemy",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7990",
+  "offset": 686480,
+  "ptr": [
+   744752
+  ],
+  "encoding": "cp932",
+  "jp": "ビームショット",
+  "en": "",
+  "max": 15,
+  "box": "enemy",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a79a0",
+  "offset": 686496,
+  "ptr": [
+   744756
+  ],
+  "encoding": "cp932",
+  "jp": "デルタフィールド",
+  "en": "",
+  "max": 19,
+  "box": "enemy",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a79e0",
+  "offset": 686560,
+  "ptr": [
+   744804
+  ],
+  "encoding": "cp932",
+  "jp": "輸送機",
+  "en": "",
+  "max": 7,
+  "box": "enemy",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7a08",
+  "offset": 686600,
+  "ptr": [
+   744864
+  ],
+  "encoding": "cp932",
+  "jp": "輸送船",
+  "en": "",
+  "max": 7,
+  "box": "enemy",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7a30",
+  "offset": 686640,
+  "ptr": [
+   744924
+  ],
+  "encoding": "cp932",
+  "jp": "楽園",
+  "en": "",
+  "max": 7,
+  "box": "mission",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7a3c",
+  "offset": 686652,
+  "ptr": [
+   744996,
+   745236
+  ],
+  "encoding": "cp932",
+  "jp": "スフィンクス型を撃破せよ",
+  "en": "",
+  "max": 27,
+  "box": "mission",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7a58",
+  "offset": 686680,
+  "ptr": [
+   745000,
+   745240,
+   745480,
+   745720,
+   745960
+  ],
+  "encoding": "cp932",
+  "jp": "島の被害を最小限に抑えよ",
+  "en": "",
+  "max": 27,
+  "box": "mission",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7a74",
+  "offset": 686708,
+  "ptr": [
+   745164
+  ],
+  "encoding": "cp932",
+  "jp": "戦場",
+  "en": "",
+  "max": 7,
+  "box": "mission",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7a84",
+  "offset": 686724,
+  "ptr": [
+   745476,
+   745716,
+   746676,
+   747156,
+   747396,
+   747876
+  ],
+  "encoding": "cp932",
+  "jp": "フェストゥムを全て撃破せよ",
+  "en": "",
+  "max": 27,
+  "box": "mission",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7aa0",
+  "offset": 686752,
+  "ptr": [
+   745644
+  ],
+  "encoding": "cp932",
+  "jp": "戦友",
+  "en": "",
+  "max": 7,
+  "box": "mission",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7aac",
+  "offset": 686764,
+  "ptr": [
+   745884
+  ],
+  "encoding": "cp932",
+  "jp": "新手",
+  "en": "",
+  "max": 7,
+  "box": "mission",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7ab8",
+  "offset": 686776,
+  "ptr": [
+   745956,
+   746196
+  ],
+  "encoding": "cp932",
+  "jp": "新国連軍兵器を全て撃破せよ",
+  "en": "",
+  "max": 27,
+  "box": "mission",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7ad4",
+  "offset": 686804,
+  "ptr": [
+   746124
+  ],
+  "encoding": "cp932",
+  "jp": "出発",
+  "en": "",
+  "max": 7,
+  "box": "mission",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7ae0",
+  "offset": 686816,
+  "ptr": [
+   746364
+  ],
+  "encoding": "cp932",
+  "jp": "罠",
+  "en": "",
+  "max": 3,
+  "box": "mission",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7ae8",
+  "offset": 686824,
+  "ptr": [
+   746436,
+   746680
+  ],
+  "encoding": "cp932",
+  "jp": "輸送機を守れ",
+  "en": "",
+  "max": 15,
+  "box": "mission",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7af8",
+  "offset": 686840,
+  "ptr": [
+   746604
+  ],
+  "encoding": "cp932",
+  "jp": "廃墟",
+  "en": "",
+  "max": 7,
+  "box": "mission",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7b04",
+  "offset": 686852,
+  "ptr": [
+   746844
+  ],
+  "encoding": "cp932",
+  "jp": "強襲",
+  "en": "",
+  "max": 7,
+  "box": "mission",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7b10",
+  "offset": 686864,
+  "ptr": [
+   746916
+  ],
+  "encoding": "cp932",
+  "jp": "新国連軍機を全て撃破せよ",
+  "en": "",
+  "max": 27,
+  "box": "mission",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7b2c",
+  "offset": 686892,
+  "ptr": [
+   746920
+  ],
+  "encoding": "cp932",
+  "jp": "基地装備を無力化せよ",
+  "en": "",
+  "max": 23,
+  "box": "mission",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7b44",
+  "offset": 686916,
+  "ptr": [
+   746924
+  ],
+  "encoding": "cp932",
+  "jp": "規定時間内に達成せよ",
+  "en": "",
+  "max": 23,
+  "box": "mission",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7b5c",
+  "offset": 686940,
+  "ptr": [
+   747084
+  ],
+  "encoding": "cp932",
+  "jp": "ザイン",
+  "en": "",
+  "max": 7,
+  "box": "mission",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7b68",
+  "offset": 686952,
+  "ptr": [
+   747324
+  ],
+  "encoding": "cp932",
+  "jp": "帰還",
+  "en": "",
+  "max": 7,
+  "box": "mission",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7b74",
+  "offset": 686964,
+  "ptr": [
+   747564
+  ],
+  "encoding": "cp932",
+  "jp": "終焉",
+  "en": "",
+  "max": 7,
+  "box": "mission",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7b80",
+  "offset": 686976,
+  "ptr": [
+   747636,
+   748116
+  ],
+  "encoding": "cp932",
+  "jp": "未確認型フェストゥムを撃破せよ",
+  "en": "",
+  "max": 31,
+  "box": "mission",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7ba0",
+  "offset": 687008,
+  "ptr": [
+   747804
+  ],
+  "encoding": "cp932",
+  "jp": "故郷",
+  "en": "",
+  "max": 7,
+  "box": "mission",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7bac",
+  "offset": 687020,
+  "ptr": [
+   748044
+  ],
+  "encoding": "cp932",
+  "jp": "飛翔",
+  "en": "",
+  "max": 7,
+  "box": "mission",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7bd0",
+  "offset": 687056,
+  "ptr": [
+   687072
+  ],
+  "encoding": "cp932",
+  "jp": "リトライ",
+  "en": "",
+  "max": 11,
+  "box": "result",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7be4",
+  "offset": 687076,
+  "ptr": [
+   687092
+  ],
+  "encoding": "cp932",
+  "jp": "イージー",
+  "en": "",
+  "max": 11,
+  "box": "result",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7bf8",
+  "offset": 687096,
+  "ptr": [
+   687108
+  ],
+  "encoding": "cp932",
+  "jp": "終了",
+  "en": "",
+  "max": 7,
+  "box": "result",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7c08",
+  "offset": 687112,
+  "ptr": [
+   687128
+  ],
+  "encoding": "cp932",
+  "jp": "タイトル",
+  "en": "",
+  "max": 11,
+  "box": "result",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7dc0",
+  "offset": 687552,
+  "ptr": [
+   687568
+  ],
+  "encoding": "cp932",
+  "jp": "リプレイ",
+  "en": "",
+  "max": 11,
+  "box": "result",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7dd4",
+  "offset": 687572,
+  "ptr": [
+   687588
+  ],
+  "encoding": "cp932",
+  "jp": "次へ進む",
+  "en": "",
+  "max": 11,
+  "box": "result",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7f40",
+  "offset": 687936,
+  "ptr": [
+   748284
+  ],
+  "encoding": "cp932",
+  "jp": "はい",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7f48",
+  "offset": 687944,
+  "ptr": [
+   748288
+  ],
+  "encoding": "cp932",
+  "jp": "いいえ",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7f7c",
+  "offset": 687996,
+  "ptr": [
+   748292
+  ],
+  "encoding": "cp932",
+  "jp": "はい",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7f84",
+  "offset": 688004,
+  "ptr": [
+   748296
+  ],
+  "encoding": "cp932",
+  "jp": "いいえ",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7f90",
+  "offset": 688016,
+  "ptr": [
+   748316
+  ],
+  "encoding": "cp932",
+  "jp": "はい",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a7f98",
+  "offset": 688024,
+  "ptr": [
+   748320
+  ],
+  "encoding": "cp932",
+  "jp": "いいえ",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a8108",
+  "offset": 688392,
+  "ptr": [
+   748332
+  ],
+  "encoding": "cp932",
+  "jp": "はい",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a8110",
+  "offset": 688400,
+  "ptr": [
+   748336
+  ],
+  "encoding": "cp932",
+  "jp": "いいえ",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a8128",
+  "offset": 688424,
+  "ptr": [
+   748344
+  ],
+  "encoding": "cp932",
+  "jp": "はい",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a8130",
+  "offset": 688432,
+  "ptr": [
+   748348
+  ],
+  "encoding": "cp932",
+  "jp": "いいえ",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a93f0",
+  "offset": 693232,
+  "ptr": [
+   749052
+  ],
+  "encoding": "cp932",
+  "jp": "はい",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a93f8",
+  "offset": 693240,
+  "ptr": [
+   749056
+  ],
+  "encoding": "cp932",
+  "jp": "いいえ",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a9b08",
+  "offset": 695048,
+  "ptr": [
+   755040
+  ],
+  "encoding": "cp932",
+  "jp": "はい",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a9b10",
+  "offset": 695056,
+  "ptr": [
+   755044
+  ],
+  "encoding": "cp932",
+  "jp": "いいえ",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a9b70",
+  "offset": 695152,
+  "ptr": [
+   755216
+  ],
+  "encoding": "cp932",
+  "jp": "はい",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_a9b78",
+  "offset": 695160,
+  "ptr": [
+   755220
+  ],
+  "encoding": "cp932",
+  "jp": "いいえ",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aa1e0",
+  "offset": 696800,
+  "ptr": [
+   758660
+  ],
+  "encoding": "cp932",
+  "jp": "はい",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aa1e8",
+  "offset": 696808,
+  "ptr": [
+   758664
+  ],
+  "encoding": "cp932",
+  "jp": "いいえ",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aa388",
+  "offset": 697224,
+  "ptr": [
+   759184
+  ],
+  "encoding": "cp932",
+  "jp": "はい",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aa390",
+  "offset": 697232,
+  "ptr": [
+   759188
+  ],
+  "encoding": "cp932",
+  "jp": "いいえ",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aa3e0",
+  "offset": 697312,
+  "ptr": [
+   759388
+  ],
+  "encoding": "cp932",
+  "jp": "はい",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aa3e8",
+  "offset": 697320,
+  "ptr": [
+   759392
+  ],
+  "encoding": "cp932",
+  "jp": "いいえ",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aa42c",
+  "offset": 697388,
+  "ptr": [
+   [
+    141792,
+    141796
+   ]
+  ],
+  "encoding": "cp932",
+  "jp": "１２３４５６７８９０{br}あいうえおかきくけこ",
+  "en": "",
+  "max": 43,
+  "box": "test",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aa458",
+  "offset": 697432,
+  "ptr": [
+   [
+    141824,
+    141828
+   ]
+  ],
+  "encoding": "cp932",
+  "jp": "MEMORY CARD(PSP)から{br}ロードしています...",
+  "en": "",
+  "max": 43,
+  "box": "test",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aa484",
+  "offset": 697476,
+  "ptr": [
+   [
+    143284,
+    143288
+   ]
+  ],
+  "encoding": "cp932",
+  "jp": "あいうえお{br}かきくけこ",
+  "en": "",
+  "max": 23,
+  "box": "test",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aa49c",
+  "offset": 697500,
+  "ptr": [
+   [
+    143328,
+    143332
+   ]
+  ],
+  "encoding": "cp932",
+  "jp": "もけもけもけ{br}けもけもけも{br}もけもけもけ{br}けもけもけも",
+  "en": "",
+  "max": 51,
+  "box": "test",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aa504",
+  "offset": 697604,
+  "ptr": [
+   773356
+  ],
+  "encoding": "cp932",
+  "jp": "はい",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aa50c",
+  "offset": 697612,
+  "ptr": [
+   773360
+  ],
+  "encoding": "cp932",
+  "jp": "いいえ",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aa514",
+  "offset": 697620,
+  "ptr": [
+   773364
+  ],
+  "encoding": "cp932",
+  "jp": "マインブレード",
+  "en": "",
+  "max": 15,
+  "box": "weapon",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aa524",
+  "offset": 697636,
+  "ptr": [
+   773368
+  ],
+  "encoding": "cp932",
+  "jp": "ファフナーに内蔵{br}されているナイフ{br}状の格闘武器。{br}威力は低いが壊れ{br}ることがない。",
+  "en": "",
+  "max": 83,
+  "box": "weapon",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aa578",
+  "offset": 697720,
+  "ptr": [
+   773520,
+   776796
+  ],
+  "encoding": "cp932",
+  "jp": "ロングソード",
+  "en": "",
+  "max": 15,
+  "box": "weapon",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aa588",
+  "offset": 697736,
+  "ptr": [
+   773524
+  ],
+  "encoding": "cp932",
+  "jp": "刃にプラズマを発{br}生して切断する接{br}近戦用の武装。{br}弾数を気にせずに{br}使用できる。{br}右手に装備可能。",
+  "en": "",
+  "max": 95,
+  "box": "weapon",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aa5e8",
+  "offset": 697832,
+  "ptr": [
+   773676
+  ],
+  "encoding": "cp932",
+  "jp": "ゲーグナー(左)",
+  "en": "",
+  "max": 15,
+  "box": "weapon",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aa5f8",
+  "offset": 697848,
+  "ptr": [
+   773680,
+   773836,
+   773992
+  ],
+  "encoding": "cp932",
+  "jp": "レーザーを発射す{br}る射撃武装。{br}射撃しても弾数が{br}回復するので弾切{br}れがない。{br}両腕に装備可能。",
+  "en": "",
+  "max": 91,
+  "box": "weapon",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aa654",
+  "offset": 697940,
+  "ptr": [
+   773832
+  ],
+  "encoding": "cp932",
+  "jp": "ゲーグナー(右)",
+  "en": "",
+  "max": 15,
+  "box": "weapon",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aa664",
+  "offset": 697956,
+  "ptr": [
+   773988
+  ],
+  "encoding": "cp932",
+  "jp": "ゲーグナー(両)",
+  "en": "",
+  "max": 15,
+  "box": "weapon",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aa674",
+  "offset": 697972,
+  "ptr": [
+   774144
+  ],
+  "encoding": "cp932",
+  "jp": "メドーサ(左)",
+  "en": "",
+  "max": 15,
+  "box": "weapon",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aa684",
+  "offset": 697988,
+  "ptr": [
+   774300
+  ],
+  "encoding": "cp932",
+  "jp": "メドーサ(右)",
+  "en": "",
+  "max": 15,
+  "box": "weapon",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aa694",
+  "offset": 698004,
+  "ptr": [
+   774456
+  ],
+  "encoding": "cp932",
+  "jp": "レールガン(右)",
+  "en": "",
+  "max": 15,
+  "box": "weapon",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aa6a4",
+  "offset": 698020,
+  "ptr": [
+   774460
+  ],
+  "encoding": "cp932",
+  "jp": "電磁力で、弾丸を{br}高速発射する射撃{br}武装。{br}威力は高いが、弾{br}数が少ない。{br}右腕に装備可能。",
+  "en": "",
+  "max": 87,
+  "box": "weapon",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aa6fc",
+  "offset": 698108,
+  "ptr": [
+   774612
+  ],
+  "encoding": "cp932",
+  "jp": "ルガーランス",
+  "en": "",
+  "max": 15,
+  "box": "weapon",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aa70c",
+  "offset": 698124,
+  "ptr": [
+   774616
+  ],
+  "encoding": "cp932",
+  "jp": "敵に突き刺し、プ{br}ラズマを発射する{br}格闘用武装。{br}攻撃力は高め。{br}右手に装備可能。",
+  "en": "",
+  "max": 79,
+  "box": "weapon",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aa75c",
+  "offset": 698204,
+  "ptr": [
+   774768
+  ],
+  "encoding": "cp932",
+  "jp": "スコーピオン(左)",
+  "en": "",
+  "max": 19,
+  "box": "weapon",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aa770",
+  "offset": 698224,
+  "ptr": [
+   774772,
+   774928,
+   775084
+  ],
+  "encoding": "cp932",
+  "jp": "レーザーを高速で{br}連射する、小型の{br}射撃武装。{br}威力は低いが弾数{br}の多さでカバー。{br}両手に装備可能。",
+  "en": "",
+  "max": 95,
+  "box": "weapon",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aa7d0",
+  "offset": 698320,
+  "ptr": [
+   774924
+  ],
+  "encoding": "cp932",
+  "jp": "スコーピオン(右)",
+  "en": "",
+  "max": 19,
+  "box": "weapon",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aa7e4",
+  "offset": 698340,
+  "ptr": [
+   775080
+  ],
+  "encoding": "cp932",
+  "jp": "スコーピオン(両)",
+  "en": "",
+  "max": 19,
+  "box": "weapon",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aa7f8",
+  "offset": 698360,
+  "ptr": [
+   775236
+  ],
+  "encoding": "cp932",
+  "jp": "ガルム－４４",
+  "en": "",
+  "max": 15,
+  "box": "weapon",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aa808",
+  "offset": 698376,
+  "ptr": [
+   775240
+  ],
+  "encoding": "cp932",
+  "jp": "弾丸のほかに、ミ{br}サイルを発射でき{br}る射撃武装。{br}攻撃力は中程度。{br}右手に装備可能。",
+  "en": "",
+  "max": 83,
+  "box": "weapon",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aa85c",
+  "offset": 698460,
+  "ptr": [
+   775392
+  ],
+  "encoding": "cp932",
+  "jp": "ドラゴントゥース",
+  "en": "",
+  "max": 19,
+  "box": "weapon",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aa870",
+  "offset": 698480,
+  "ptr": [
+   775396
+  ],
+  "encoding": "cp932",
+  "jp": "大型で長距離射撃{br}が可能な狙撃銃。{br}最高レベルの破壊{br}力だが、陸上でし{br}か使えない。{br}右手に装備可能。",
+  "en": "",
+  "max": 99,
+  "box": "weapon",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aa8d4",
+  "offset": 698580,
+  "ptr": [
+   775548
+  ],
+  "encoding": "cp932",
+  "jp": "プラズマライフル(左)",
+  "en": "",
+  "max": 23,
+  "box": "weapon",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aa8ec",
+  "offset": 698604,
+  "ptr": [
+   775552,
+   775708,
+   775864
+  ],
+  "encoding": "cp932",
+  "jp": "プラズマを発射す{br}る射撃武装。{br}球形と線形の２種{br}類のプラズマを発{br}射できる。{br}両手に装備可能。",
+  "en": "",
+  "max": 91,
+  "box": "weapon",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aa948",
+  "offset": 698696,
+  "ptr": [
+   775704
+  ],
+  "encoding": "cp932",
+  "jp": "プラズマライフル(右)",
+  "en": "",
+  "max": 23,
+  "box": "weapon",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aa960",
+  "offset": 698720,
+  "ptr": [
+   775860
+  ],
+  "encoding": "cp932",
+  "jp": "プラズマライフル(両)",
+  "en": "",
+  "max": 23,
+  "box": "weapon",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aa978",
+  "offset": 698744,
+  "ptr": [
+   776016
+  ],
+  "encoding": "cp932",
+  "jp": "デュランダル(左)",
+  "en": "",
+  "max": 19,
+  "box": "weapon",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aa98c",
+  "offset": 698764,
+  "ptr": [
+   776020,
+   776176,
+   776332
+  ],
+  "encoding": "cp932",
+  "jp": "弾丸を発射する、{br}小型の射撃武装。{br}弾薬消費を抑える{br}３点バースト機構{br}を搭載している。{br}両腕に装備可能。",
+  "en": "",
+  "max": 103,
+  "box": "weapon",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aa9f4",
+  "offset": 698868,
+  "ptr": [
+   776172
+  ],
+  "encoding": "cp932",
+  "jp": "デュランダル(右)",
+  "en": "",
+  "max": 19,
+  "box": "weapon",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aaa08",
+  "offset": 698888,
+  "ptr": [
+   776328
+  ],
+  "encoding": "cp932",
+  "jp": "デュランダル(両)",
+  "en": "",
+  "max": 19,
+  "box": "weapon",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aaa1c",
+  "offset": 698908,
+  "ptr": [
+   776484
+  ],
+  "encoding": "cp932",
+  "jp": "次元砲",
+  "en": "",
+  "max": 7,
+  "box": "weapon",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aaa24",
+  "offset": 698916,
+  "ptr": [
+   776488
+  ],
+  "encoding": "cp932",
+  "jp": "ファフナーのコア{br}から直接エネルギ{br}ーを取り出して発{br}射する大型砲。{br}使用は１回限り。{br}右手に装備可能。",
+  "en": "",
+  "max": 99,
+  "box": "weapon",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aaa88",
+  "offset": 699016,
+  "ptr": [
+   776640
+  ],
+  "encoding": "cp932",
+  "jp": "ピラム(右)",
+  "en": "",
+  "max": 11,
+  "box": "weapon",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aaa94",
+  "offset": 699028,
+  "ptr": [
+   776644
+  ],
+  "encoding": "cp932",
+  "jp": "槍状の先端を発射{br}して、敵に突き刺{br}し、引き寄せるこ{br}とができる。{br}右手に装備可能。",
+  "en": "",
+  "max": 83,
+  "box": "weapon",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aaae8",
+  "offset": 699112,
+  "ptr": [
+   776800
+  ],
+  "encoding": "cp932",
+  "jp": "刃にプラズマを発{br}生して切断する格{br}闘用の武装。{br}弾数を気にせずに{br}使用できる。{br}右手に装備可能。",
+  "en": "",
+  "max": 95,
+  "box": "weapon",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aab48",
+  "offset": 699208,
+  "ptr": [
+   776952
+  ],
+  "encoding": "cp932",
+  "jp": "イージス",
+  "en": "",
+  "max": 11,
+  "box": "weapon",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aab54",
+  "offset": 699220,
+  "ptr": [
+   777108
+  ],
+  "encoding": "cp932",
+  "jp": "腕レーザー",
+  "en": "",
+  "max": 11,
+  "box": "weapon",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aab60",
+  "offset": 699232,
+  "ptr": [
+   777264
+  ],
+  "encoding": "cp932",
+  "jp": "肩レーザー",
+  "en": "",
+  "max": 11,
+  "box": "weapon",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aab6c",
+  "offset": 699244,
+  "ptr": [
+   777420
+  ],
+  "encoding": "cp932",
+  "jp": "衝撃波",
+  "en": "",
+  "max": 7,
+  "box": "weapon",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aab74",
+  "offset": 699252,
+  "ptr": [
+   777576
+  ],
+  "encoding": "cp932",
+  "jp": "アームブレード（ニヒト）",
+  "en": "",
+  "max": 27,
+  "box": "weapon",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aab90",
+  "offset": 699280,
+  "ptr": [
+   777732
+  ],
+  "encoding": "cp932",
+  "jp": "アームブレード",
+  "en": "",
+  "max": 15,
+  "box": "weapon",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aaba0",
+  "offset": 699296,
+  "ptr": [
+   777888
+  ],
+  "encoding": "cp932",
+  "jp": "格闘",
+  "en": "",
+  "max": 7,
+  "box": "weapon",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ab9b0",
+  "offset": 702896,
+  "ptr": [
+   780692
+  ],
+  "encoding": "cp932",
+  "jp": "はい",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ab9b8",
+  "offset": 702904,
+  "ptr": [
+   780696
+  ],
+  "encoding": "cp932",
+  "jp": "いいえ",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_abc10",
+  "offset": 703504,
+  "ptr": [
+   780888
+  ],
+  "encoding": "cp932",
+  "jp": "はい",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_abc18",
+  "offset": 703512,
+  "ptr": [
+   780892
+  ],
+  "encoding": "cp932",
+  "jp": "いいえ",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ad5b4",
+  "offset": 710068,
+  "ptr": [
+   781628
+  ],
+  "encoding": "cp932",
+  "jp": "ビルボード",
+  "en": "",
+  "max": 11,
+  "box": "debug",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ad5c0",
+  "offset": 710080,
+  "ptr": [
+   781640
+  ],
+  "encoding": "cp932",
+  "jp": "大爆発",
+  "en": "",
+  "max": 7,
+  "box": "debug",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ad5c8",
+  "offset": 710088,
+  "ptr": [
+   781652
+  ],
+  "encoding": "cp932",
+  "jp": "中爆発",
+  "en": "",
+  "max": 7,
+  "box": "debug",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ad5d0",
+  "offset": 710096,
+  "ptr": [
+   781664
+  ],
+  "encoding": "cp932",
+  "jp": "小爆発",
+  "en": "",
+  "max": 7,
+  "box": "debug",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ad5d8",
+  "offset": 710104,
+  "ptr": [
+   781676
+  ],
+  "encoding": "cp932",
+  "jp": "地上中爆発",
+  "en": "",
+  "max": 11,
+  "box": "debug",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ad5e4",
+  "offset": 710116,
+  "ptr": [
+   781688
+  ],
+  "encoding": "cp932",
+  "jp": "地上小爆発",
+  "en": "",
+  "max": 11,
+  "box": "debug",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ad5f0",
+  "offset": 710128,
+  "ptr": [
+   781700
+  ],
+  "encoding": "cp932",
+  "jp": "海上中爆発",
+  "en": "",
+  "max": 11,
+  "box": "debug",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ad5fc",
+  "offset": 710140,
+  "ptr": [
+   781712
+  ],
+  "encoding": "cp932",
+  "jp": "海上小爆発",
+  "en": "",
+  "max": 11,
+  "box": "debug",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ad608",
+  "offset": 710152,
+  "ptr": [
+   781724
+  ],
+  "encoding": "cp932",
+  "jp": "煙",
+  "en": "",
+  "max": 3,
+  "box": "debug",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ad60c",
+  "offset": 710156,
+  "ptr": [
+   781736
+  ],
+  "encoding": "cp932",
+  "jp": "晴れ",
+  "en": "",
+  "max": 7,
+  "box": "debug",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ad614",
+  "offset": 710164,
+  "ptr": [
+   781748
+  ],
+  "encoding": "cp932",
+  "jp": "砂嵐",
+  "en": "",
+  "max": 7,
+  "box": "debug",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ad61c",
+  "offset": 710172,
+  "ptr": [
+   781760
+  ],
+  "encoding": "cp932",
+  "jp": "雨",
+  "en": "",
+  "max": 3,
+  "box": "debug",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ad620",
+  "offset": 710176,
+  "ptr": [
+   781772
+  ],
+  "encoding": "cp932",
+  "jp": "エフェクトテスト",
+  "en": "",
+  "max": 19,
+  "box": "debug",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ad634",
+  "offset": 710196,
+  "ptr": [
+   781784
+  ],
+  "encoding": "cp932",
+  "jp": "デバッグ情報表示",
+  "en": "",
+  "max": 19,
+  "box": "debug",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ad648",
+  "offset": 710216,
+  "ptr": [
+   781796
+  ],
+  "encoding": "cp932",
+  "jp": "描画高速化",
+  "en": "",
+  "max": 11,
+  "box": "debug",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ad654",
+  "offset": 710228,
+  "ptr": [
+   781808
+  ],
+  "encoding": "cp932",
+  "jp": "無敵",
+  "en": "",
+  "max": 7,
+  "box": "debug",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ad65c",
+  "offset": 710236,
+  "ptr": [
+   781820
+  ],
+  "encoding": "cp932",
+  "jp": "ビュー変更",
+  "en": "",
+  "max": 11,
+  "box": "debug",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ad668",
+  "offset": 710248,
+  "ptr": [
+   781832
+  ],
+  "encoding": "cp932",
+  "jp": "カメラ変更",
+  "en": "",
+  "max": 11,
+  "box": "debug",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ad674",
+  "offset": 710260,
+  "ptr": [
+   781844
+  ],
+  "encoding": "cp932",
+  "jp": "インジケータ非表示",
+  "en": "",
+  "max": 19,
+  "box": "debug",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ad688",
+  "offset": 710280,
+  "ptr": [
+   781856
+  ],
+  "encoding": "cp932",
+  "jp": "スキル全オン・オフ",
+  "en": "",
+  "max": 19,
+  "box": "debug",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ad69c",
+  "offset": 710300,
+  "ptr": [
+   781868
+  ],
+  "encoding": "cp932",
+  "jp": "クリッピング表示",
+  "en": "",
+  "max": 19,
+  "box": "debug",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ad6b0",
+  "offset": 710320,
+  "ptr": [
+   781880
+  ],
+  "encoding": "cp932",
+  "jp": "フェストム瀕死",
+  "en": "",
+  "max": 15,
+  "box": "debug",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ad6c0",
+  "offset": 710336,
+  "ptr": [
+   781892
+  ],
+  "encoding": "cp932",
+  "jp": "弾リチャージ",
+  "en": "",
+  "max": 15,
+  "box": "debug",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ad6d0",
+  "offset": 710352,
+  "ptr": [
+   781904
+  ],
+  "encoding": "cp932",
+  "jp": "天候",
+  "en": "",
+  "max": 7,
+  "box": "debug",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ad6d8",
+  "offset": 710360,
+  "ptr": [
+   781916
+  ],
+  "encoding": "cp932",
+  "jp": "破壊モデル",
+  "en": "",
+  "max": 11,
+  "box": "debug",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ad9a0",
+  "offset": 711072,
+  "ptr": [
+   782156
+  ],
+  "encoding": "cp932",
+  "jp": "はい",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ad9a8",
+  "offset": 711080,
+  "ptr": [
+   782160
+  ],
+  "encoding": "cp932",
+  "jp": "いいえ",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ad9b0",
+  "offset": 711088,
+  "ptr": [
+   [
+    226244,
+    226248
+   ]
+  ],
+  "encoding": "cp932",
+  "jp": "%sが破壊されました",
+  "en": "",
+  "max": 19,
+  "box": "battle",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ada14",
+  "offset": 711188,
+  "ptr": [
+   [
+    237412,
+    237416
+   ]
+  ],
+  "encoding": "cp932",
+  "jp": "%sを破棄します",
+  "en": "",
+  "max": 15,
+  "box": "battle",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ada24",
+  "offset": 711204,
+  "ptr": [
+   [
+    237796,
+    237808
+   ]
+  ],
+  "encoding": "cp932",
+  "jp": "%sと%sを破棄します",
+  "en": "",
+  "max": 19,
+  "box": "battle",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_adaec",
+  "offset": 711404,
+  "ptr": [
+   782876,
+   782896
+  ],
+  "encoding": "cp932",
+  "jp": "攻撃",
+  "en": "",
+  "max": 7,
+  "box": "battle",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_adaf4",
+  "offset": 711412,
+  "ptr": [
+   782880
+  ],
+  "encoding": "cp932",
+  "jp": "全力",
+  "en": "",
+  "max": 7,
+  "box": "battle",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_adafc",
+  "offset": 711420,
+  "ptr": [
+   782884
+  ],
+  "encoding": "cp932",
+  "jp": "援護",
+  "en": "",
+  "max": 7,
+  "box": "battle",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_adb04",
+  "offset": 711428,
+  "ptr": [
+   782888
+  ],
+  "encoding": "cp932",
+  "jp": "回避",
+  "en": "",
+  "max": 7,
+  "box": "battle",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_adb0c",
+  "offset": 711436,
+  "ptr": [
+   782892
+  ],
+  "encoding": "cp932",
+  "jp": "待機",
+  "en": "",
+  "max": 7,
+  "box": "battle",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_adb14",
+  "offset": 711444,
+  "ptr": [
+   782900
+  ],
+  "encoding": "cp932",
+  "jp": "召喚",
+  "en": "",
+  "max": 7,
+  "box": "battle",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_adb1c",
+  "offset": 711452,
+  "ptr": [
+   [
+    247052,
+    247076
+   ]
+  ],
+  "encoding": "cp932",
+  "jp": "リンドブルム",
+  "en": "",
+  "max": 15,
+  "box": "battle",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_add18",
+  "offset": 711960,
+  "ptr": [
+   782904
+  ],
+  "encoding": "cp932",
+  "jp": "はい",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_add20",
+  "offset": 711968,
+  "ptr": [
+   782908
+  ],
+  "encoding": "cp932",
+  "jp": "いいえ",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aded0",
+  "offset": 712400,
+  "ptr": [
+   782912
+  ],
+  "encoding": "cp932",
+  "jp": "はい",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aded8",
+  "offset": 712408,
+  "ptr": [
+   782916
+  ],
+  "encoding": "cp932",
+  "jp": "いいえ",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ae038",
+  "offset": 712760,
+  "ptr": [
+   783036
+  ],
+  "encoding": "cp932",
+  "jp": "はい",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ae040",
+  "offset": 712768,
+  "ptr": [
+   783040
+  ],
+  "encoding": "cp932",
+  "jp": "いいえ",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ae054",
+  "offset": 712788,
+  "ptr": [
+   783332
+  ],
+  "encoding": "cp932",
+  "jp": "はい",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ae05c",
+  "offset": 712796,
+  "ptr": [
+   783336
+  ],
+  "encoding": "cp932",
+  "jp": "いいえ",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ae610",
+  "offset": 714256,
+  "ptr": [
+   783500
+  ],
+  "encoding": "cp932",
+  "jp": "マップ回転",
+  "en": "",
+  "max": 11,
+  "box": "briefing",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ae61c",
+  "offset": 714268,
+  "ptr": [
+   783508
+  ],
+  "encoding": "cp932",
+  "jp": "カメラズーム",
+  "en": "",
+  "max": 15,
+  "box": "briefing",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ae62c",
+  "offset": 714284,
+  "ptr": [
+   783536
+  ],
+  "encoding": "cp932",
+  "jp": "名称",
+  "en": "",
+  "max": 7,
+  "box": "briefing",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ae634",
+  "offset": 714292,
+  "ptr": [
+   783540
+  ],
+  "encoding": "cp932",
+  "jp": "タイプ",
+  "en": "",
+  "max": 7,
+  "box": "briefing",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ae63c",
+  "offset": 714300,
+  "ptr": [
+   783544
+  ],
+  "encoding": "cp932",
+  "jp": "攻撃力",
+  "en": "",
+  "max": 7,
+  "box": "briefing",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ae644",
+  "offset": 714308,
+  "ptr": [
+   783548
+  ],
+  "encoding": "cp932",
+  "jp": "装弾数",
+  "en": "",
+  "max": 7,
+  "box": "briefing",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ae64c",
+  "offset": 714316,
+  "ptr": [
+   783552,
+   [
+    283892,
+    283900
+   ],
+   [
+    285108,
+    285116
+   ],
+   [
+    286140,
+    286148
+   ],
+   [
+    287092,
+    287100
+   ],
+   [
+    288064,
+    288072
+   ]
+  ],
+  "encoding": "cp932",
+  "jp": "耐久力",
+  "en": "",
+  "max": 7,
+  "box": "briefing",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ae654",
+  "offset": 714324,
+  "ptr": [
+   783556
+  ],
+  "encoding": "cp932",
+  "jp": "右手",
+  "en": "",
+  "max": 7,
+  "box": "briefing",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ae65c",
+  "offset": 714332,
+  "ptr": [
+   783560
+  ],
+  "encoding": "cp932",
+  "jp": "左手",
+  "en": "",
+  "max": 7,
+  "box": "briefing",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ae664",
+  "offset": 714340,
+  "ptr": [
+   783564
+  ],
+  "encoding": "cp932",
+  "jp": "右腕",
+  "en": "",
+  "max": 7,
+  "box": "briefing",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ae66c",
+  "offset": 714348,
+  "ptr": [
+   783568
+  ],
+  "encoding": "cp932",
+  "jp": "左腕",
+  "en": "",
+  "max": 7,
+  "box": "briefing",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ae674",
+  "offset": 714356,
+  "ptr": [
+   783928
+  ],
+  "encoding": "cp932",
+  "jp": "僚機",
+  "en": "",
+  "max": 7,
+  "box": "briefing",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ae67c",
+  "offset": 714364,
+  "ptr": [
+   783932
+  ],
+  "encoding": "cp932",
+  "jp": "僚機２",
+  "en": "",
+  "max": 7,
+  "box": "briefing",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ae684",
+  "offset": 714372,
+  "ptr": [
+   783936
+  ],
+  "encoding": "cp932",
+  "jp": "僚機３",
+  "en": "",
+  "max": 7,
+  "box": "briefing",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ae68c",
+  "offset": 714380,
+  "ptr": [
+   783940
+  ],
+  "encoding": "cp932",
+  "jp": "情報確認",
+  "en": "",
+  "max": 11,
+  "box": "briefing",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ae698",
+  "offset": 714392,
+  "ptr": [
+   783944,
+   [
+    294916,
+    294924
+   ]
+  ],
+  "encoding": "cp932",
+  "jp": "勝利条件",
+  "en": "",
+  "max": 11,
+  "box": "briefing",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ae6a4",
+  "offset": 714404,
+  "ptr": [
+   783948
+  ],
+  "encoding": "cp932",
+  "jp": "装備変更",
+  "en": "",
+  "max": 11,
+  "box": "briefing",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ae6b0",
+  "offset": 714416,
+  "ptr": [
+   783952
+  ],
+  "encoding": "cp932",
+  "jp": "僚機選択 ",
+  "en": "",
+  "max": 11,
+  "box": "briefing",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ae6bc",
+  "offset": 714428,
+  "ptr": [
+   783956
+  ],
+  "encoding": "cp932",
+  "jp": "出撃",
+  "en": "",
+  "max": 7,
+  "box": "briefing",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ae6c4",
+  "offset": 714436,
+  "ptr": [
+   783960
+  ],
+  "encoding": "cp932",
+  "jp": "システム",
+  "en": "",
+  "max": 11,
+  "box": "briefing",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ae8dc",
+  "offset": 714972,
+  "ptr": [
+   [
+    281336,
+    281352
+   ],
+   [
+    281396,
+    281412
+   ],
+   [
+    281440,
+    281456
+   ],
+   [
+    281484,
+    281500
+   ],
+   [
+    297196,
+    297220
+   ]
+  ],
+  "encoding": "cp932",
+  "jp": "　",
+  "en": "",
+  "max": 3,
+  "box": "briefing",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ae8e0",
+  "offset": 714976,
+  "ptr": [
+   [
+    281676,
+    281680
+   ],
+   [
+    288860,
+    288864
+   ],
+   [
+    307276,
+    307280
+   ],
+   [
+    307600,
+    307816
+   ]
+  ],
+  "encoding": "cp932",
+  "jp": "－－－",
+  "en": "",
+  "max": 7,
+  "box": "briefing",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ae8e8",
+  "offset": 714984,
+  "ptr": [
+   [
+    281884,
+    281900
+   ]
+  ],
+  "encoding": "cp932",
+  "jp": "特殊",
+  "en": "",
+  "max": 7,
+  "box": "briefing",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ae8f0",
+  "offset": 714992,
+  "ptr": [
+   [
+    281824,
+    281880
+   ]
+  ],
+  "encoding": "cp932",
+  "jp": "射撃",
+  "en": "",
+  "max": 7,
+  "box": "briefing",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ae8f8",
+  "offset": 715000,
+  "ptr": [
+   [
+    281824,
+    281828
+   ]
+  ],
+  "encoding": "cp932",
+  "jp": "狙撃",
+  "en": "",
+  "max": 7,
+  "box": "briefing",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ae900",
+  "offset": 715008,
+  "ptr": [
+   [
+    281884,
+    281892
+   ]
+  ],
+  "encoding": "cp932",
+  "jp": "格闘",
+  "en": "",
+  "max": 7,
+  "box": "briefing",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ae908",
+  "offset": 715016,
+  "ptr": [
+   [
+    281904,
+    281912
+   ]
+  ],
+  "encoding": "cp932",
+  "jp": "－－",
+  "en": "",
+  "max": 7,
+  "box": "briefing",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ae910",
+  "offset": 715024,
+  "ptr": [
+   [
+    281952,
+    281956
+   ],
+   [
+    281952,
+    282040
+   ]
+  ],
+  "encoding": "cp932",
+  "jp": "－－－－",
+  "en": "",
+  "max": 11,
+  "box": "briefing",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ae95c",
+  "offset": 715100,
+  "ptr": [
+   [
+    282576,
+    282592
+   ]
+  ],
+  "encoding": "cp932",
+  "jp": "タイプ：%s",
+  "en": "",
+  "max": 11,
+  "box": "briefing",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ae968",
+  "offset": 715112,
+  "ptr": [
+   [
+    282672,
+    282688
+   ]
+  ],
+  "encoding": "cp932",
+  "jp": "装弾数：%s",
+  "en": "",
+  "max": 11,
+  "box": "briefing",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ae974",
+  "offset": 715124,
+  "ptr": [
+   [
+    283292,
+    283304
+   ]
+  ],
+  "encoding": "cp932",
+  "jp": "%sが開発された",
+  "en": "",
+  "max": 15,
+  "box": "briefing",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ae984",
+  "offset": 715140,
+  "ptr": [
+   [
+    283732,
+    283772
+   ],
+   [
+    284952,
+    284992
+   ]
+  ],
+  "encoding": "cp932",
+  "jp": "搭乗機",
+  "en": "",
+  "max": 7,
+  "box": "briefing",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ae98c",
+  "offset": 715148,
+  "ptr": [
+   [
+    284036,
+    284040
+   ],
+   [
+    285252,
+    285256
+   ],
+   [
+    287508,
+    287512
+   ],
+   [
+    288496,
+    288500
+   ]
+  ],
+  "encoding": "cp932",
+  "jp": "装備",
+  "en": "",
+  "max": 7,
+  "box": "briefing",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ae994",
+  "offset": 715156,
+  "ptr": [
+   [
+    284220,
+    284224
+   ],
+   [
+    285436,
+    285444
+   ],
+   [
+    307072,
+    307228
+   ]
+  ],
+  "encoding": "cp932",
+  "jp": "：",
+  "en": "",
+  "max": 3,
+  "box": "briefing",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ae998",
+  "offset": 715160,
+  "ptr": [
+   [
+    284532,
+    284540
+   ],
+   [
+    285696,
+    285704
+   ]
+  ],
+  "encoding": "cp932",
+  "jp": "スキル",
+  "en": "",
+  "max": 7,
+  "box": "briefing",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ae9a0",
+  "offset": 715168,
+  "ptr": [
+   [
+    286284,
+    286292
+   ]
+  ],
+  "encoding": "cp932",
+  "jp": "攻撃",
+  "en": "",
+  "max": 7,
+  "box": "briefing",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ae9a8",
+  "offset": 715176,
+  "ptr": [
+   [
+    286632,
+    286656
+   ]
+  ],
+  "encoding": "cp932",
+  "jp": "出現数",
+  "en": "",
+  "max": 7,
+  "box": "briefing",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ae9b0",
+  "offset": 715184,
+  "ptr": [
+   [
+    287300,
+    287324
+   ]
+  ],
+  "encoding": "cp932",
+  "jp": "配備数",
+  "en": "",
+  "max": 7,
+  "box": "briefing",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ae9b8",
+  "offset": 715192,
+  "ptr": [
+   [
+    288340,
+    288356
+   ]
+  ],
+  "encoding": "cp932",
+  "jp": "特性",
+  "en": "",
+  "max": 7,
+  "box": "briefing",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ae9c0",
+  "offset": 715200,
+  "ptr": [
+   [
+    288408,
+    288448
+   ]
+  ],
+  "encoding": "cp932",
+  "jp": "ファフナー装備交換",
+  "en": "",
+  "max": 19,
+  "box": "briefing",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ae9ec",
+  "offset": 715244,
+  "ptr": [
+   [
+    293204,
+    293212
+   ],
+   [
+    297164,
+    297176
+   ]
+  ],
+  "encoding": "cp932",
+  "jp": "%s：%s",
+  "en": "",
+  "max": 7,
+  "box": "briefing",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ae9f4",
+  "offset": 715252,
+  "ptr": [
+   [
+    293336,
+    293348
+   ]
+  ],
+  "encoding": "cp932",
+  "jp": "#%s：%s",
+  "en": "",
+  "max": 7,
+  "box": "briefing",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_ae9fc",
+  "offset": 715260,
+  "ptr": [
+   [
+    293400,
+    293408
+   ],
+   [
+    293400,
+    293500
+   ]
+  ],
+  "encoding": "cp932",
+  "jp": "#換装地点",
+  "en": "",
+  "max": 11,
+  "box": "briefing",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aea08",
+  "offset": 715272,
+  "ptr": [
+   [
+    293640,
+    293648
+   ]
+  ],
+  "encoding": "cp932",
+  "jp": "自機：%s",
+  "en": "",
+  "max": 11,
+  "box": "briefing",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aea38",
+  "offset": 715320,
+  "ptr": [
+   [
+    297324,
+    297332
+   ]
+  ],
+  "encoding": "cp932",
+  "jp": "!%s：%s",
+  "en": "",
+  "max": 7,
+  "box": "briefing",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aeae8",
+  "offset": 715496,
+  "ptr": [
+   [
+    300736,
+    300748
+   ]
+  ],
+  "encoding": "cp932",
+  "jp": "出撃しますか？",
+  "en": "",
+  "max": 15,
+  "box": "briefing",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aeba4",
+  "offset": 715684,
+  "ptr": [
+   784004,
+   784028
+  ],
+  "encoding": "cp932",
+  "jp": "選択",
+  "en": "",
+  "max": 7,
+  "box": "buttons",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aebac",
+  "offset": 715692,
+  "ptr": [
+   784012,
+   784036
+  ],
+  "encoding": "cp932",
+  "jp": "決定",
+  "en": "",
+  "max": 7,
+  "box": "buttons",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aebb4",
+  "offset": 715700,
+  "ptr": [
+   784020
+  ],
+  "encoding": "cp932",
+  "jp": "戻る",
+  "en": "",
+  "max": 7,
+  "box": "buttons",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aebbc",
+  "offset": 715708,
+  "ptr": [
+   784044
+  ],
+  "encoding": "cp932",
+  "jp": "キャンセル",
+  "en": "",
+  "max": 11,
+  "box": "buttons",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aecc0",
+  "offset": 715968,
+  "ptr": [
+   784048
+  ],
+  "encoding": "cp932",
+  "jp": "はい",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aecc8",
+  "offset": 715976,
+  "ptr": [
+   784052
+  ],
+  "encoding": "cp932",
+  "jp": "いいえ",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aecd0",
+  "offset": 715984,
+  "ptr": [
+   784060
+  ],
+  "encoding": "cp932",
+  "jp": "選択",
+  "en": "",
+  "max": 7,
+  "box": "buttons",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aecd8",
+  "offset": 715992,
+  "ptr": [
+   784068
+  ],
+  "encoding": "cp932",
+  "jp": "決定",
+  "en": "",
+  "max": 7,
+  "box": "buttons",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aee30",
+  "offset": 716336,
+  "ptr": [
+   784128
+  ],
+  "encoding": "cp932",
+  "jp": "廊下",
+  "en": "",
+  "max": 7,
+  "box": "interval",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aee38",
+  "offset": 716344,
+  "ptr": [
+   784148
+  ],
+  "encoding": "cp932",
+  "jp": "医務室",
+  "en": "",
+  "max": 7,
+  "box": "interval",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aee40",
+  "offset": 716352,
+  "ptr": [
+   784168
+  ],
+  "encoding": "cp932",
+  "jp": "休憩室",
+  "en": "",
+  "max": 7,
+  "box": "interval",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aee48",
+  "offset": 716360,
+  "ptr": [
+   784188
+  ],
+  "encoding": "cp932",
+  "jp": "トイレ",
+  "en": "",
+  "max": 7,
+  "box": "interval",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aee50",
+  "offset": 716368,
+  "ptr": [
+   784208
+  ],
+  "encoding": "cp932",
+  "jp": "ひとり山",
+  "en": "",
+  "max": 11,
+  "box": "interval",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aee5c",
+  "offset": 716380,
+  "ptr": [
+   784228
+  ],
+  "encoding": "cp932",
+  "jp": "校庭",
+  "en": "",
+  "max": 7,
+  "box": "interval",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aee64",
+  "offset": 716388,
+  "ptr": [
+   784248
+  ],
+  "encoding": "cp932",
+  "jp": "市街",
+  "en": "",
+  "max": 7,
+  "box": "interval",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aee6c",
+  "offset": 716396,
+  "ptr": [
+   784268
+  ],
+  "encoding": "cp932",
+  "jp": "要家道場",
+  "en": "",
+  "max": 11,
+  "box": "interval",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aee78",
+  "offset": 716408,
+  "ptr": [
+   784288
+  ],
+  "encoding": "cp932",
+  "jp": "浜辺",
+  "en": "",
+  "max": 7,
+  "box": "interval",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aee80",
+  "offset": 716416,
+  "ptr": [
+   784308
+  ],
+  "encoding": "cp932",
+  "jp": "海岸",
+  "en": "",
+  "max": 7,
+  "box": "interval",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aee88",
+  "offset": 716424,
+  "ptr": [
+   784328,
+   784388
+  ],
+  "encoding": "cp932",
+  "jp": "ブルク",
+  "en": "",
+  "max": 7,
+  "box": "interval",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aee90",
+  "offset": 716432,
+  "ptr": [
+   784348
+  ],
+  "encoding": "cp932",
+  "jp": "機内",
+  "en": "",
+  "max": 7,
+  "box": "interval",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aee98",
+  "offset": 716440,
+  "ptr": [
+   784368
+  ],
+  "encoding": "cp932",
+  "jp": "シェルター",
+  "en": "",
+  "max": 11,
+  "box": "interval",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aeea4",
+  "offset": 716452,
+  "ptr": [
+   784408
+  ],
+  "encoding": "cp932",
+  "jp": "新国連基地Ａ",
+  "en": "",
+  "max": 15,
+  "box": "interval",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aeeb4",
+  "offset": 716468,
+  "ptr": [
+   784428
+  ],
+  "encoding": "cp932",
+  "jp": "新国連基地Ｂ",
+  "en": "",
+  "max": 15,
+  "box": "interval",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aef2c",
+  "offset": 716588,
+  "ptr": [
+   784452
+  ],
+  "encoding": "cp932",
+  "jp": "システム",
+  "en": "",
+  "max": 11,
+  "box": "interval",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aef58",
+  "offset": 716632,
+  "ptr": [
+   784456
+  ],
+  "encoding": "cp932",
+  "jp": "はい",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_aef60",
+  "offset": 716640,
+  "ptr": [
+   784460
+  ],
+  "encoding": "cp932",
+  "jp": "いいえ",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_af3c0",
+  "offset": 717760,
+  "ptr": [
+   784656
+  ],
+  "encoding": "cp932",
+  "jp": "はい",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_af3c8",
+  "offset": 717768,
+  "ptr": [
+   784660
+  ],
+  "encoding": "cp932",
+  "jp": "いいえ",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_af950",
+  "offset": 719184,
+  "ptr": [
+   788104
+  ],
+  "encoding": "cp932",
+  "jp": "はい",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_af958",
+  "offset": 719192,
+  "ptr": [
+   788108
+  ],
+  "encoding": "cp932",
+  "jp": "いいえ",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_afd40",
+  "offset": 720192,
+  "ptr": [
+   [
+    352780,
+    352784
+   ]
+  ],
+  "encoding": "cp932",
+  "jp": "不明",
+  "en": "",
+  "max": 7,
+  "box": "message",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_afecc",
+  "offset": 720588,
+  "ptr": [
+   [
+    360768,
+    360788
+   ]
+  ],
+  "encoding": "cp932",
+  "jp": "スキル「%s」を習得した。",
+  "en": "",
+  "max": 27,
+  "box": "message",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b0380",
+  "offset": 721792,
+  "ptr": [
+   788152
+  ],
+  "encoding": "cp932",
+  "jp": "はい",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b0388",
+  "offset": 721800,
+  "ptr": [
+   788156
+  ],
+  "encoding": "cp932",
+  "jp": "いいえ",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b03fc",
+  "offset": 721916,
+  "ptr": [
+   788160
+  ],
+  "encoding": "cp932",
+  "jp": "はい",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b0404",
+  "offset": 721924,
+  "ptr": [
+   788164
+  ],
+  "encoding": "cp932",
+  "jp": "いいえ",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b08b4",
+  "offset": 723124,
+  "ptr": [
+   788372
+  ],
+  "encoding": "cp932",
+  "jp": "はい",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b08bc",
+  "offset": 723132,
+  "ptr": [
+   788376
+  ],
+  "encoding": "cp932",
+  "jp": "いいえ",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b09f8",
+  "offset": 723448,
+  "ptr": [
+   789436
+  ],
+  "encoding": "cp932",
+  "jp": "はい",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b0a00",
+  "offset": 723456,
+  "ptr": [
+   789440
+  ],
+  "encoding": "cp932",
+  "jp": "いいえ",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b0d84",
+  "offset": 724356,
+  "ptr": [
+   [
+    464760,
+    464772
+   ]
+  ],
+  "encoding": "cp932",
+  "jp": "タイプ",
+  "en": "",
+  "max": 7,
+  "box": "briefing",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b0d8c",
+  "offset": 724364,
+  "ptr": [
+   [
+    464824,
+    464836
+   ]
+  ],
+  "encoding": "cp932",
+  "jp": "攻撃力",
+  "en": "",
+  "max": 7,
+  "box": "briefing",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b0d94",
+  "offset": 724372,
+  "ptr": [
+   [
+    464888,
+    464900
+   ]
+  ],
+  "encoding": "cp932",
+  "jp": "装弾数",
+  "en": "",
+  "max": 7,
+  "box": "briefing",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b0f3c",
+  "offset": 724796,
+  "ptr": [
+   789552
+  ],
+  "encoding": "cp932",
+  "jp": "はい",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b0f44",
+  "offset": 724804,
+  "ptr": [
+   789556
+  ],
+  "encoding": "cp932",
+  "jp": "いいえ",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b0f4c",
+  "offset": 724812,
+  "ptr": [
+   789560
+  ],
+  "encoding": "cp932",
+  "jp": "テスト３",
+  "en": "",
+  "max": 11,
+  "box": "test",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b0f58",
+  "offset": 724824,
+  "ptr": [
+   789572
+  ],
+  "encoding": "cp932",
+  "jp": "テスト４",
+  "en": "",
+  "max": 11,
+  "box": "test",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b0f64",
+  "offset": 724836,
+  "ptr": [
+   789584
+  ],
+  "encoding": "cp932",
+  "jp": "テスト１",
+  "en": "",
+  "max": 11,
+  "box": "test",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b0f70",
+  "offset": 724848,
+  "ptr": [
+   789596
+  ],
+  "encoding": "cp932",
+  "jp": "テスト２",
+  "en": "",
+  "max": 11,
+  "box": "test",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b1274",
+  "offset": 725620,
+  "ptr": [
+   789676
+  ],
+  "encoding": "cp932",
+  "jp": "はい",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b127c",
+  "offset": 725628,
+  "ptr": [
+   789680
+  ],
+  "encoding": "cp932",
+  "jp": "いいえ",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b1c48",
+  "offset": 728136,
+  "ptr": [
+   790148
+  ],
+  "encoding": "cp932",
+  "jp": "はい",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b1c50",
+  "offset": 728144,
+  "ptr": [
+   790152
+  ],
+  "encoding": "cp932",
+  "jp": "いいえ",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b1c58",
+  "offset": 728152,
+  "ptr": [
+   790156
+  ],
+  "encoding": "utf-8",
+  "jp": "楽園 (ブリーフィング)",
+  "en": "",
+  "max": 31,
+  "box": "firmware",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b1c78",
+  "offset": 728184,
+  "ptr": [
+   790160
+  ],
+  "encoding": "utf-8",
+  "jp": "楽園 (インターバル)",
+  "en": "",
+  "max": 27,
+  "box": "firmware",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b1c94",
+  "offset": 728212,
+  "ptr": [
+   790164
+  ],
+  "encoding": "utf-8",
+  "jp": "楽園 (ステージタイトル)",
+  "en": "",
+  "max": 35,
+  "box": "firmware",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b1cb8",
+  "offset": 728248,
+  "ptr": [
+   790168
+  ],
+  "encoding": "utf-8",
+  "jp": "戦場 (ブリーフィング)",
+  "en": "",
+  "max": 31,
+  "box": "firmware",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b1cd8",
+  "offset": 728280,
+  "ptr": [
+   790172
+  ],
+  "encoding": "utf-8",
+  "jp": "戦場 (インターバル)",
+  "en": "",
+  "max": 27,
+  "box": "firmware",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b1cf4",
+  "offset": 728308,
+  "ptr": [
+   790176
+  ],
+  "encoding": "utf-8",
+  "jp": "戦場 (ステージタイトル)",
+  "en": "",
+  "max": 35,
+  "box": "firmware",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b1d18",
+  "offset": 728344,
+  "ptr": [
+   790180
+  ],
+  "encoding": "utf-8",
+  "jp": "リンドブルム (ブリーフィング)",
+  "en": "",
+  "max": 43,
+  "box": "firmware",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b1d44",
+  "offset": 728388,
+  "ptr": [
+   790184
+  ],
+  "encoding": "utf-8",
+  "jp": "リンドブルム (インターバル)",
+  "en": "",
+  "max": 39,
+  "box": "firmware",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b1d6c",
+  "offset": 728428,
+  "ptr": [
+   790188
+  ],
+  "encoding": "utf-8",
+  "jp": "リンドブルム (ステージタイトル)",
+  "en": "",
+  "max": 47,
+  "box": "firmware",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b1d9c",
+  "offset": 728476,
+  "ptr": [
+   790192
+  ],
+  "encoding": "utf-8",
+  "jp": "戦友 (ブリーフィング)",
+  "en": "",
+  "max": 31,
+  "box": "firmware",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b1dbc",
+  "offset": 728508,
+  "ptr": [
+   790196
+  ],
+  "encoding": "utf-8",
+  "jp": "戦友 (インターバル)",
+  "en": "",
+  "max": 27,
+  "box": "firmware",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b1dd8",
+  "offset": 728536,
+  "ptr": [
+   790200
+  ],
+  "encoding": "utf-8",
+  "jp": "戦友 (ステージタイトル)",
+  "en": "",
+  "max": 35,
+  "box": "firmware",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b1dfc",
+  "offset": 728572,
+  "ptr": [
+   790204
+  ],
+  "encoding": "utf-8",
+  "jp": "新手 (ブリーフィング)",
+  "en": "",
+  "max": 31,
+  "box": "firmware",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b1e1c",
+  "offset": 728604,
+  "ptr": [
+   790208
+  ],
+  "encoding": "utf-8",
+  "jp": "新手 (インターバル)",
+  "en": "",
+  "max": 27,
+  "box": "firmware",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b1e38",
+  "offset": 728632,
+  "ptr": [
+   790212
+  ],
+  "encoding": "utf-8",
+  "jp": "新手 (ステージタイトル)",
+  "en": "",
+  "max": 35,
+  "box": "firmware",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b1e5c",
+  "offset": 728668,
+  "ptr": [
+   790216
+  ],
+  "encoding": "utf-8",
+  "jp": "出発 (ブリーフィング)",
+  "en": "",
+  "max": 31,
+  "box": "firmware",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b1e7c",
+  "offset": 728700,
+  "ptr": [
+   790220
+  ],
+  "encoding": "utf-8",
+  "jp": "出発 (インターバル)",
+  "en": "",
+  "max": 27,
+  "box": "firmware",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b1e98",
+  "offset": 728728,
+  "ptr": [
+   790224
+  ],
+  "encoding": "utf-8",
+  "jp": "出発 (ステージタイトル)",
+  "en": "",
+  "max": 35,
+  "box": "firmware",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b1ebc",
+  "offset": 728764,
+  "ptr": [
+   790228
+  ],
+  "encoding": "utf-8",
+  "jp": "罠 (ブリーフィング)",
+  "en": "",
+  "max": 27,
+  "box": "firmware",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b1ed8",
+  "offset": 728792,
+  "ptr": [
+   790232
+  ],
+  "encoding": "utf-8",
+  "jp": "罠 (インターバル)",
+  "en": "",
+  "max": 27,
+  "box": "firmware",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b1ef4",
+  "offset": 728820,
+  "ptr": [
+   790236
+  ],
+  "encoding": "utf-8",
+  "jp": "罠 (ステージタイトル)",
+  "en": "",
+  "max": 31,
+  "box": "firmware",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b1f14",
+  "offset": 728852,
+  "ptr": [
+   790240
+  ],
+  "encoding": "utf-8",
+  "jp": "廃墟 (ブリーフィング)",
+  "en": "",
+  "max": 31,
+  "box": "firmware",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b1f34",
+  "offset": 728884,
+  "ptr": [
+   790244
+  ],
+  "encoding": "utf-8",
+  "jp": "廃墟 (インターバル)",
+  "en": "",
+  "max": 27,
+  "box": "firmware",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b1f50",
+  "offset": 728912,
+  "ptr": [
+   790248
+  ],
+  "encoding": "utf-8",
+  "jp": "廃墟 (ステージタイトル)",
+  "en": "",
+  "max": 35,
+  "box": "firmware",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b1f74",
+  "offset": 728948,
+  "ptr": [
+   790252
+  ],
+  "encoding": "utf-8",
+  "jp": "強襲 (ブリーフィング)",
+  "en": "",
+  "max": 31,
+  "box": "firmware",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b1f94",
+  "offset": 728980,
+  "ptr": [
+   790256,
+   790328
+  ],
+  "encoding": "utf-8",
+  "jp": "強襲 (インターバル)",
+  "en": "",
+  "max": 27,
+  "box": "firmware",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b1fb0",
+  "offset": 729008,
+  "ptr": [
+   790260,
+   790332
+  ],
+  "encoding": "utf-8",
+  "jp": "強襲 (ステージタイトル)",
+  "en": "",
+  "max": 35,
+  "box": "firmware",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b1fd4",
+  "offset": 729044,
+  "ptr": [
+   790264
+  ],
+  "encoding": "utf-8",
+  "jp": "ザイン (ブリーフィング)",
+  "en": "",
+  "max": 35,
+  "box": "firmware",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b1ff8",
+  "offset": 729080,
+  "ptr": [
+   790268
+  ],
+  "encoding": "utf-8",
+  "jp": "ザイン (インターバル)",
+  "en": "",
+  "max": 31,
+  "box": "firmware",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b2018",
+  "offset": 729112,
+  "ptr": [
+   790272
+  ],
+  "encoding": "utf-8",
+  "jp": "ザイン (ステージタイトル)",
+  "en": "",
+  "max": 39,
+  "box": "firmware",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b2040",
+  "offset": 729152,
+  "ptr": [
+   790276
+  ],
+  "encoding": "utf-8",
+  "jp": "帰還 (ブリーフィング)",
+  "en": "",
+  "max": 31,
+  "box": "firmware",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b2060",
+  "offset": 729184,
+  "ptr": [
+   790280
+  ],
+  "encoding": "utf-8",
+  "jp": "帰還 (インターバル)",
+  "en": "",
+  "max": 27,
+  "box": "firmware",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b207c",
+  "offset": 729212,
+  "ptr": [
+   790284
+  ],
+  "encoding": "utf-8",
+  "jp": "帰還 (ステージタイトル)",
+  "en": "",
+  "max": 35,
+  "box": "firmware",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b20a0",
+  "offset": 729248,
+  "ptr": [
+   790288
+  ],
+  "encoding": "utf-8",
+  "jp": "終焉 (ブリーフィング)",
+  "en": "",
+  "max": 31,
+  "box": "firmware",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b20c0",
+  "offset": 729280,
+  "ptr": [
+   790292
+  ],
+  "encoding": "utf-8",
+  "jp": "終焉 (インターバル)",
+  "en": "",
+  "max": 27,
+  "box": "firmware",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b20dc",
+  "offset": 729308,
+  "ptr": [
+   790296
+  ],
+  "encoding": "utf-8",
+  "jp": "終焉 (ステージタイトル)",
+  "en": "",
+  "max": 35,
+  "box": "firmware",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b2100",
+  "offset": 729344,
+  "ptr": [
+   790300
+  ],
+  "encoding": "utf-8",
+  "jp": "故郷 (ブリーフィング)",
+  "en": "",
+  "max": 31,
+  "box": "firmware",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b2120",
+  "offset": 729376,
+  "ptr": [
+   790304
+  ],
+  "encoding": "utf-8",
+  "jp": "故郷 (インターバル)",
+  "en": "",
+  "max": 27,
+  "box": "firmware",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b213c",
+  "offset": 729404,
+  "ptr": [
+   790308
+  ],
+  "encoding": "utf-8",
+  "jp": "故郷 (ステージタイトル)",
+  "en": "",
+  "max": 35,
+  "box": "firmware",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b2160",
+  "offset": 729440,
+  "ptr": [
+   790312
+  ],
+  "encoding": "utf-8",
+  "jp": "飛翔 (ブリーフィング)",
+  "en": "",
+  "max": 31,
+  "box": "firmware",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b2180",
+  "offset": 729472,
+  "ptr": [
+   790316
+  ],
+  "encoding": "utf-8",
+  "jp": "飛翔 (インターバル)",
+  "en": "",
+  "max": 27,
+  "box": "firmware",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b219c",
+  "offset": 729500,
+  "ptr": [
+   790320
+  ],
+  "encoding": "utf-8",
+  "jp": "飛翔 (ステージタイトル)",
+  "en": "",
+  "max": 35,
+  "box": "firmware",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b21c4",
+  "offset": 729540,
+  "ptr": [
+   790336
+  ],
+  "encoding": "utf-8",
+  "jp": "メモリースティック™が入っていません。セーブするには空き容量",
+  "en": "",
+  "max": 91,
+  "box": "firmware",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b2220",
+  "offset": 729632,
+  "ptr": [
+   790340
+  ],
+  "encoding": "utf-8",
+  "jp": "KB以上のメモリースティック™が必要です。",
+  "en": "",
+  "max": 59,
+  "box": "firmware",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b225c",
+  "offset": 729692,
+  "ptr": [
+   790344
+  ],
+  "encoding": "utf-8",
+  "jp": "メモリースティック™の空き容量が不足しています。セーブするには空き容量があと",
+  "en": "",
+  "max": 115,
+  "box": "firmware",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b22d0",
+  "offset": 729808,
+  "ptr": [
+   790348
+  ],
+  "encoding": "utf-8",
+  "jp": "KB以上必要です。",
+  "en": "",
+  "max": 23,
+  "box": "firmware",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b22e8",
+  "offset": 729832,
+  "ptr": [
+   790352
+  ],
+  "encoding": "utf-8",
+  "jp": "セーブが完了しました。",
+  "en": "",
+  "max": 35,
+  "box": "firmware",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b23ac",
+  "offset": 730028,
+  "ptr": [
+   790356
+  ],
+  "encoding": "utf-8",
+  "jp": "蒼穹のファフナー",
+  "en": "",
+  "max": 27,
+  "box": "firmware",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b23c8",
+  "offset": 730056,
+  "ptr": [
+   790360
+  ],
+  "encoding": "utf-8",
+  "jp": "セーブデータ",
+  "en": "",
+  "max": 19,
+  "box": "firmware",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b23dc",
+  "offset": 730076,
+  "ptr": [
+   790364
+  ],
+  "encoding": "utf-8",
+  "jp": "システムデータ",
+  "en": "",
+  "max": 23,
+  "box": "firmware",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b23f4",
+  "offset": 730100,
+  "ptr": [
+   790368
+  ],
+  "encoding": "utf-8",
+  "jp": "詳細情報なし",
+  "en": "",
+  "max": 19,
+  "box": "firmware",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b2408",
+  "offset": 730120,
+  "ptr": [
+   790372
+  ],
+  "encoding": "utf-8",
+  "jp": "新規作成データ",
+  "en": "",
+  "max": 23,
+  "box": "firmware",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b2468",
+  "offset": 730216,
+  "ptr": [
+   790376
+  ],
+  "encoding": "cp932",
+  "jp": "はい",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b2470",
+  "offset": 730224,
+  "ptr": [
+   790380
+  ],
+  "encoding": "cp932",
+  "jp": "いいえ",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b2490",
+  "offset": 730256,
+  "ptr": [
+   790400
+  ],
+  "encoding": "cp932",
+  "jp": "はい",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b2498",
+  "offset": 730264,
+  "ptr": [
+   790404
+  ],
+  "encoding": "cp932",
+  "jp": "いいえ",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b25e0",
+  "offset": 730592,
+  "ptr": [
+   790452
+  ],
+  "encoding": "cp932",
+  "jp": "音楽",
+  "en": "",
+  "max": 7,
+  "box": "system",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b25e8",
+  "offset": 730600,
+  "ptr": [
+   790456
+  ],
+  "encoding": "cp932",
+  "jp": "効果音",
+  "en": "",
+  "max": 7,
+  "box": "system",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b25f0",
+  "offset": 730608,
+  "ptr": [
+   790460
+  ],
+  "encoding": "cp932",
+  "jp": "音声",
+  "en": "",
+  "max": 7,
+  "box": "system",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b25f8",
+  "offset": 730616,
+  "ptr": [
+   790480,
+   790536,
+   791012
+  ],
+  "encoding": "cp932",
+  "jp": "選択",
+  "en": "",
+  "max": 7,
+  "box": "system",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b2600",
+  "offset": 730624,
+  "ptr": [
+   790488
+  ],
+  "encoding": "cp932",
+  "jp": "調整",
+  "en": "",
+  "max": 7,
+  "box": "system",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b2608",
+  "offset": 730632,
+  "ptr": [
+   790496
+  ],
+  "encoding": "cp932",
+  "jp": "音声テスト",
+  "en": "",
+  "max": 11,
+  "box": "system",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b2614",
+  "offset": 730644,
+  "ptr": [
+   790500
+  ],
+  "encoding": "cp932",
+  "jp": "セーブ",
+  "en": "",
+  "max": 7,
+  "box": "system",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b261c",
+  "offset": 730652,
+  "ptr": [
+   790504
+  ],
+  "encoding": "cp932",
+  "jp": "ロード",
+  "en": "",
+  "max": 7,
+  "box": "system",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b2624",
+  "offset": 730660,
+  "ptr": [
+   790508,
+   790524,
+   [
+    493924,
+    493932
+   ]
+  ],
+  "encoding": "cp932",
+  "jp": "サウンド設定",
+  "en": "",
+  "max": 15,
+  "box": "system",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b2634",
+  "offset": 730676,
+  "ptr": [
+   790512,
+   790556
+  ],
+  "encoding": "cp932",
+  "jp": "タイトルへ戻る",
+  "en": "",
+  "max": 15,
+  "box": "system",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b2644",
+  "offset": 730692,
+  "ptr": [
+   790516
+  ],
+  "encoding": "cp932",
+  "jp": "!セーブ",
+  "en": "",
+  "max": 7,
+  "box": "system",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b264c",
+  "offset": 730700,
+  "ptr": [
+   790520
+  ],
+  "encoding": "cp932",
+  "jp": "!ロード",
+  "en": "",
+  "max": 7,
+  "box": "system",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b2654",
+  "offset": 730708,
+  "ptr": [
+   790528,
+   790568
+  ],
+  "encoding": "cp932",
+  "jp": "終了",
+  "en": "",
+  "max": 7,
+  "box": "system",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b265c",
+  "offset": 730716,
+  "ptr": [
+   790544,
+   791020
+  ],
+  "encoding": "cp932",
+  "jp": "決定",
+  "en": "",
+  "max": 7,
+  "box": "system",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b2664",
+  "offset": 730724,
+  "ptr": [
+   790548,
+   790560
+  ],
+  "encoding": "cp932",
+  "jp": "カメラ切り替え",
+  "en": "",
+  "max": 15,
+  "box": "system",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b2674",
+  "offset": 730740,
+  "ptr": [
+   790552,
+   790564
+  ],
+  "encoding": "cp932",
+  "jp": "リトライ",
+  "en": "",
+  "max": 11,
+  "box": "system",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b2680",
+  "offset": 730752,
+  "ptr": [
+   790572
+  ],
+  "encoding": "cp932",
+  "jp": "リプレイ中断",
+  "en": "",
+  "max": 15,
+  "box": "system",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b2690",
+  "offset": 730768,
+  "ptr": [
+   790576
+  ],
+  "encoding": "cp932",
+  "jp": "ファフナー",
+  "en": "",
+  "max": 11,
+  "box": "bgm",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b269c",
+  "offset": 730780,
+  "ptr": [
+   790584
+  ],
+  "encoding": "cp932",
+  "jp": "偽りの楽園",
+  "en": "",
+  "max": 11,
+  "box": "bgm",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b26a8",
+  "offset": 730792,
+  "ptr": [
+   790592
+  ],
+  "encoding": "cp932",
+  "jp": "ナイトヘーレ開門",
+  "en": "",
+  "max": 19,
+  "box": "bgm",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b26bc",
+  "offset": 730812,
+  "ptr": [
+   790600
+  ],
+  "encoding": "cp932",
+  "jp": "ブリーフィング",
+  "en": "",
+  "max": 15,
+  "box": "bgm",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b26cc",
+  "offset": 730828,
+  "ptr": [
+   790608
+  ],
+  "encoding": "cp932",
+  "jp": "あなたはそこにいますか",
+  "en": "",
+  "max": 23,
+  "box": "bgm",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b26e4",
+  "offset": 730852,
+  "ptr": [
+   790616
+  ],
+  "encoding": "cp932",
+  "jp": "ＴＳＵＢＡＫＩ",
+  "en": "",
+  "max": 15,
+  "box": "bgm",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b26f4",
+  "offset": 730868,
+  "ptr": [
+   790624
+  ],
+  "encoding": "cp932",
+  "jp": "真実",
+  "en": "",
+  "max": 7,
+  "box": "bgm",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b26fc",
+  "offset": 730876,
+  "ptr": [
+   790632
+  ],
+  "encoding": "cp932",
+  "jp": "同化危機",
+  "en": "",
+  "max": 11,
+  "box": "bgm",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b2708",
+  "offset": 730888,
+  "ptr": [
+   790640
+  ],
+  "encoding": "cp932",
+  "jp": "触れ合い",
+  "en": "",
+  "max": 11,
+  "box": "bgm",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b2714",
+  "offset": 730900,
+  "ptr": [
+   790648
+  ],
+  "encoding": "cp932",
+  "jp": "Ｓｈａｎｇｒｉ－Ｌａ",
+  "en": "",
+  "max": 23,
+  "box": "bgm",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b272c",
+  "offset": 730924,
+  "ptr": [
+   790656
+  ],
+  "encoding": "cp932",
+  "jp": "Ｓｅｐａｒａｔｉｏｎ",
+  "en": "",
+  "max": 23,
+  "box": "bgm",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b2744",
+  "offset": 730948,
+  "ptr": [
+   790668
+  ],
+  "encoding": "cp932",
+  "jp": "ページ送り",
+  "en": "",
+  "max": 11,
+  "box": "buttons",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b2750",
+  "offset": 730960,
+  "ptr": [
+   790676
+  ],
+  "encoding": "cp932",
+  "jp": "拡大",
+  "en": "",
+  "max": 7,
+  "box": "buttons",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b2758",
+  "offset": 730968,
+  "ptr": [
+   790684
+  ],
+  "encoding": "cp932",
+  "jp": "戻る",
+  "en": "",
+  "max": 7,
+  "box": "buttons",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b2760",
+  "offset": 730976,
+  "ptr": [
+   790688
+  ],
+  "encoding": "cp932",
+  "jp": "ショコラを抱き上げる甲洋",
+  "en": "",
+  "max": 27,
+  "box": "album",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b27c0",
+  "offset": 731072,
+  "ptr": [
+   790700
+  ],
+  "encoding": "cp932",
+  "jp": "休憩室で眠る総士",
+  "en": "",
+  "max": 19,
+  "box": "album",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b2818",
+  "offset": 731160,
+  "ptr": [
+   790712
+  ],
+  "encoding": "cp932",
+  "jp": "入浴中にいきり立つ剣司",
+  "en": "",
+  "max": 23,
+  "box": "album",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b2874",
+  "offset": 731252,
+  "ptr": [
+   790724
+  ],
+  "encoding": "cp932",
+  "jp": "決意を固める衛",
+  "en": "",
+  "max": 15,
+  "box": "album",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b28c8",
+  "offset": 731336,
+  "ptr": [
+   790736
+  ],
+  "encoding": "cp932",
+  "jp": "再会を喜ぶ翔子",
+  "en": "",
+  "max": 15,
+  "box": "album",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b291c",
+  "offset": 731420,
+  "ptr": [
+   790748
+  ],
+  "encoding": "cp932",
+  "jp": "父を思い出して悲しむ咲良",
+  "en": "",
+  "max": 27,
+  "box": "album",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b297c",
+  "offset": 731516,
+  "ptr": [
+   790760
+  ],
+  "encoding": "cp932",
+  "jp": "一騎に抱きしめられる真矢",
+  "en": "",
+  "max": 27,
+  "box": "album",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b29dc",
+  "offset": 731612,
+  "ptr": [
+   790772
+  ],
+  "encoding": "cp932",
+  "jp": "エンディング・総士",
+  "en": "",
+  "max": 19,
+  "box": "album",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b2a34",
+  "offset": 731700,
+  "ptr": [
+   790784
+  ],
+  "encoding": "cp932",
+  "jp": "エンディング・真矢",
+  "en": "",
+  "max": 19,
+  "box": "album",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b2a8c",
+  "offset": 731788,
+  "ptr": [
+   790796
+  ],
+  "encoding": "cp932",
+  "jp": "エンディング・翔子",
+  "en": "",
+  "max": 19,
+  "box": "album",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b2ae4",
+  "offset": 731876,
+  "ptr": [
+   790808
+  ],
+  "encoding": "cp932",
+  "jp": "エンディング・咲良",
+  "en": "",
+  "max": 19,
+  "box": "album",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b2b3c",
+  "offset": 731964,
+  "ptr": [
+   790820
+  ],
+  "encoding": "cp932",
+  "jp": "エンディング・カノン",
+  "en": "",
+  "max": 23,
+  "box": "album",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b2b98",
+  "offset": 732056,
+  "ptr": [
+   790832
+  ],
+  "encoding": "cp932",
+  "jp": "エンディング・史彦",
+  "en": "",
+  "max": 19,
+  "box": "album",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b2bf0",
+  "offset": 732144,
+  "ptr": [
+   790844
+  ],
+  "encoding": "cp932",
+  "jp": "リザルト・一騎",
+  "en": "",
+  "max": 15,
+  "box": "album",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b2c48",
+  "offset": 732232,
+  "ptr": [
+   790856
+  ],
+  "encoding": "cp932",
+  "jp": "リザルト・真矢",
+  "en": "",
+  "max": 15,
+  "box": "album",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b2ca0",
+  "offset": 732320,
+  "ptr": [
+   790868
+  ],
+  "encoding": "cp932",
+  "jp": "リザルト・翔子",
+  "en": "",
+  "max": 15,
+  "box": "album",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b2cf8",
+  "offset": 732408,
+  "ptr": [
+   790880
+  ],
+  "encoding": "cp932",
+  "jp": "リザルト・甲洋",
+  "en": "",
+  "max": 15,
+  "box": "album",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b2d50",
+  "offset": 732496,
+  "ptr": [
+   790892
+  ],
+  "encoding": "cp932",
+  "jp": "リザルト・咲良",
+  "en": "",
+  "max": 15,
+  "box": "album",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b2da8",
+  "offset": 732584,
+  "ptr": [
+   790904
+  ],
+  "encoding": "cp932",
+  "jp": "リザルト・剣司",
+  "en": "",
+  "max": 15,
+  "box": "album",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b2e00",
+  "offset": 732672,
+  "ptr": [
+   790916
+  ],
+  "encoding": "cp932",
+  "jp": "リザルト・衛",
+  "en": "",
+  "max": 15,
+  "box": "album",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b2e58",
+  "offset": 732760,
+  "ptr": [
+   790928
+  ],
+  "encoding": "cp932",
+  "jp": "リザルト・道生",
+  "en": "",
+  "max": 15,
+  "box": "album",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b2eb0",
+  "offset": 732848,
+  "ptr": [
+   790940
+  ],
+  "encoding": "cp932",
+  "jp": "リザルト・カノン",
+  "en": "",
+  "max": 19,
+  "box": "album",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b2f0c",
+  "offset": 732940,
+  "ptr": [
+   790952
+  ],
+  "encoding": "cp932",
+  "jp": "リザルト・総士",
+  "en": "",
+  "max": 15,
+  "box": "album",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b2f64",
+  "offset": 733028,
+  "ptr": [
+   790964
+  ],
+  "encoding": "cp932",
+  "jp": "オープニングムービー",
+  "en": "",
+  "max": 23,
+  "box": "album",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b2fb8",
+  "offset": 733112,
+  "ptr": [
+   790976
+  ],
+  "encoding": "cp932",
+  "jp": "エンディングムービーＡ",
+  "en": "",
+  "max": 23,
+  "box": "album",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b300c",
+  "offset": 733196,
+  "ptr": [
+   790988
+  ],
+  "encoding": "cp932",
+  "jp": "エンディングムービーＢ",
+  "en": "",
+  "max": 23,
+  "box": "album",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b3060",
+  "offset": 733280,
+  "ptr": [
+   791000
+  ],
+  "encoding": "cp932",
+  "jp": "次へ進む",
+  "en": "",
+  "max": 11,
+  "box": "system",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b306c",
+  "offset": 733292,
+  "ptr": [
+   791004
+  ],
+  "encoding": "cp932",
+  "jp": "システム",
+  "en": "",
+  "max": 11,
+  "box": "system",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b3094",
+  "offset": 733332,
+  "ptr": [
+   [
+    492716,
+    492724
+   ],
+   [
+    503356,
+    503364
+   ]
+  ],
+  "encoding": "cp932",
+  "jp": "小",
+  "en": "",
+  "max": 3,
+  "box": "system",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b3098",
+  "offset": 733336,
+  "ptr": [
+   [
+    492832,
+    492836
+   ],
+   [
+    503396,
+    503404
+   ]
+  ],
+  "encoding": "cp932",
+  "jp": "大",
+  "en": "",
+  "max": 3,
+  "box": "system",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b30c0",
+  "offset": 733376,
+  "ptr": [
+   [
+    495172,
+    495180
+   ],
+   [
+    495988,
+    495996
+   ]
+  ],
+  "encoding": "cp932",
+  "jp": "終了しますか？",
+  "en": "",
+  "max": 15,
+  "box": "system",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b30d0",
+  "offset": 733392,
+  "ptr": [
+   [
+    495184,
+    495188
+   ],
+   [
+    496000,
+    496004
+   ]
+  ],
+  "encoding": "cp932",
+  "jp": "タイトルへ戻りますか？",
+  "en": "",
+  "max": 23,
+  "box": "system",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b30fc",
+  "offset": 733436,
+  "ptr": [
+   [
+    495904,
+    495908
+   ]
+  ],
+  "encoding": "cp932",
+  "jp": "初めからやり直しますか？",
+  "en": "",
+  "max": 27,
+  "box": "system",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b3118",
+  "offset": 733464,
+  "ptr": [
+   [
+    496056,
+    496060
+   ]
+  ],
+  "encoding": "cp932",
+  "jp": "リプレイを中断しますか？",
+  "en": "",
+  "max": 27,
+  "box": "system",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b329c",
+  "offset": 733852,
+  "ptr": [
+   [
+    508604,
+    508608
+   ]
+  ],
+  "encoding": "cp932",
+  "jp": "ゲームをクリアした情報を、{br}システムデータに保存します。{br}よろしいですか？",
+  "en": "",
+  "max": 75,
+  "box": "message",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b3374",
+  "offset": 734068,
+  "ptr": [
+   791208
+  ],
+  "encoding": "cp932",
+  "jp": "はい",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b337c",
+  "offset": 734076,
+  "ptr": [
+   791212
+  ],
+  "encoding": "cp932",
+  "jp": "いいえ",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b3384",
+  "offset": 734084,
+  "ptr": [
+   791216
+  ],
+  "encoding": "cp932",
+  "jp": "はい",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b338c",
+  "offset": 734092,
+  "ptr": [
+   791220
+  ],
+  "encoding": "cp932",
+  "jp": "いいえ",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b33ac",
+  "offset": 734124,
+  "ptr": [
+   791224
+  ],
+  "encoding": "cp932",
+  "jp": "はい",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_b33b4",
+  "offset": 734132,
+  "ptr": [
+   791228
+  ],
+  "encoding": "cp932",
+  "jp": "いいえ",
+  "en": "",
+  "max": 7,
+  "box": "choice",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_bf65c",
+  "offset": 783964,
+  "ptr": [
+   [
+    281532,
+    281540
+   ]
+  ],
+  "encoding": "cp932",
+  "jp": "装備解除",
+  "en": "",
+  "max": 11,
+  "box": "briefing",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_bf668",
+  "offset": 783976,
+  "ptr": [
+   [
+    292988,
+    293000
+   ]
+  ],
+  "encoding": "cp932",
+  "jp": "未選択",
+  "en": "",
+  "max": 7,
+  "box": "briefing",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_c11f0",
+  "offset": 791024,
+  "ptr": [
+   [
+    492248,
+    492288
+   ],
+   [
+    492456,
+    492492
+   ]
+  ],
+  "encoding": "cp932",
+  "jp": "ゲームのデータを{br}削除しますか？",
+  "en": "",
+  "max": 31,
+  "box": "message",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_c1210",
+  "offset": 791056,
+  "ptr": [
+   [
+    492360,
+    492376
+   ]
+  ],
+  "encoding": "cp932",
+  "jp": "システムデータを{br}セーブ中です。{br}メモリースティック＠を{br}抜かないでください。",
+  "en": "",
+  "max": 75,
+  "box": "message",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "eboot_c125c",
+  "offset": 791132,
+  "ptr": [
+   [
+    492640,
+    492652
+   ],
+   [
+    504852,
+    504864
+   ],
+   [
+    508556,
+    508952
+   ]
+  ],
+  "encoding": "cp932",
+  "jp": "システムデータを{br}ロード中です。{br}メモリースティック＠を{br}抜かないでください。",
+  "en": "",
+  "max": 75,
+  "box": "message",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

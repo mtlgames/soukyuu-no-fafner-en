@@ -1,0 +1,10194 @@
+[
+ {
+  "id": "s05_111b",
+  "offset": 25383,
+  "ptr": [
+   834
+  ],
+  "encoding": "cp932",
+  "jp": "…新国連からの通信の内容は{br}今見てもらった通りだ。",
+  "en": "",
+  "max": 49,
+  "box": "dialogue",
+  "speaker": "FMI",
+  "voice": "S5-FMI-0001",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_1159",
+  "offset": 25445,
+  "ptr": [
+   844
+  ],
+  "encoding": "cp932",
+  "jp": "君たちはどう思う？",
+  "en": "",
+  "max": 18,
+  "box": "dialogue",
+  "speaker": "FMI",
+  "voice": "S5-FMI-0002",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_1178",
+  "offset": 25476,
+  "ptr": [
+   866
+  ],
+  "encoding": "cp932",
+  "jp": "今までの彼らからは考えられないほど{br}態度を軟化させていますね。",
+  "en": "",
+  "max": 61,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0001",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_11c2",
+  "offset": 25550,
+  "ptr": [
+   876
+  ],
+  "encoding": "cp932",
+  "jp": "軟化というよりはむしろ…{br}実質的には救援要請です。",
+  "en": "",
+  "max": 49,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0002",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_1200",
+  "offset": 25612,
+  "ptr": [
+   898
+  ],
+  "encoding": "cp932",
+  "jp": "そうだな。彼らが我々に助けを{br}求めてくるとは思えんが…",
+  "en": "",
+  "max": 53,
+  "box": "dialogue",
+  "speaker": "FMI",
+  "voice": "S5-FMI-0003",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_1242",
+  "offset": 25678,
+  "ptr": [
+   908
+  ],
+  "encoding": "cp932",
+  "jp": "我々が隠れている間に新国連に変化が{br}あったのか、それとも…",
+  "en": "",
+  "max": 57,
+  "box": "dialogue",
+  "speaker": "FMI",
+  "voice": "S5-FMI-0004",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_1288",
+  "offset": 25748,
+  "ptr": [
+   930
+  ],
+  "encoding": "cp932",
+  "jp": "罠…か。",
+  "en": "",
+  "max": 8,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0003",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_129d",
+  "offset": 25769,
+  "ptr": [
+   952
+  ],
+  "encoding": "cp932",
+  "jp": "それは考えすぎでは？",
+  "en": "",
+  "max": 20,
+  "box": "dialogue",
+  "speaker": "YKI",
+  "voice": "S5-YKI-0001",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_12be",
+  "offset": 25802,
+  "ptr": [
+   974
+  ],
+  "encoding": "cp932",
+  "jp": "そうですか？",
+  "en": "",
+  "max": 12,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0004",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_12d7",
+  "offset": 25827,
+  "ptr": [
+   996
+  ],
+  "encoding": "cp932",
+  "jp": "単に彼らは、我々と共にフェストゥムと{br}戦いたいと言って来ただけでしょう？",
+  "en": "",
+  "max": 71,
+  "box": "dialogue",
+  "speaker": "YKI",
+  "voice": "S5-YKI-0002",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_132b",
+  "offset": 25911,
+  "ptr": [
+   1018
+  ],
+  "encoding": "cp932",
+  "jp": "それを罠だなどというのは…{br}明らかに勘ぐりすぎです。",
+  "en": "",
+  "max": 51,
+  "box": "dialogue",
+  "speaker": "YKI",
+  "voice": "S5-YKI-0003",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_136b",
+  "offset": 25975,
+  "ptr": [
+   1040
+  ],
+  "encoding": "cp932",
+  "jp": "司令。彼らと交渉のテーブルに{br}つくべきだと思います。",
+  "en": "",
+  "max": 51,
+  "box": "dialogue",
+  "speaker": "YKI",
+  "voice": "S5-YKI-0004",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_13ab",
+  "offset": 26039,
+  "ptr": [
+   1062
+  ],
+  "encoding": "cp932",
+  "jp": "狩谷先生、妙に新国連の肩を持ちますね。",
+  "en": "",
+  "max": 38,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0005",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_13de",
+  "offset": 26090,
+  "ptr": [
+   1084
+  ],
+  "encoding": "cp932",
+  "jp": "皆城くん、何が言いたいのかしら？",
+  "en": "",
+  "max": 32,
+  "box": "dialogue",
+  "speaker": "YKI",
+  "voice": "S5-YKI-0005",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_140b",
+  "offset": 26135,
+  "ptr": [
+   1106
+  ],
+  "encoding": "cp932",
+  "jp": "先生はまるで新国連の人間みたいだと{br}言ってるんですよ。",
+  "en": "",
+  "max": 53,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0006",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_144e",
+  "offset": 26202,
+  "ptr": [
+   1128
+  ],
+  "encoding": "cp932",
+  "jp": "！！",
+  "en": "",
+  "max": 4,
+  "box": "dialogue",
+  "speaker": "YKI",
+  "voice": "#S5-YKI-0006",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_145f",
+  "offset": 26219,
+  "ptr": [
+   1150
+  ],
+  "encoding": "cp932",
+  "jp": "お気に障りましたか？{br}でしたら謝りますよ。",
+  "en": "",
+  "max": 41,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0007",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_1495",
+  "offset": 26273,
+  "ptr": [
+   1172
+  ],
+  "encoding": "cp932",
+  "jp": "総士くん。もういい。{br}私の腹は決まっている。",
+  "en": "",
+  "max": 43,
+  "box": "dialogue",
+  "speaker": "FMI",
+  "voice": "S5-FMI-0005",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_14cd",
+  "offset": 26329,
+  "ptr": [
+   1194
+  ],
+  "encoding": "cp932",
+  "jp": "どうするおつもりですか？",
+  "en": "",
+  "max": 24,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0008",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_14f2",
+  "offset": 26366,
+  "ptr": [
+   1216
+  ],
+  "encoding": "cp932",
+  "jp": "彼らの話に乗ってみようじゃないか。",
+  "en": "",
+  "max": 34,
+  "box": "dialogue",
+  "speaker": "FMI",
+  "voice": "S5-FMI-0006",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_1521",
+  "offset": 26413,
+  "ptr": [
+   1226
+  ],
+  "encoding": "cp932",
+  "jp": "向こうの基地で交渉したいと言うなら{br}その通りにしてみよう。",
+  "en": "",
+  "max": 57,
+  "box": "dialogue",
+  "speaker": "FMI",
+  "voice": "S5-FMI-0007",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_1567",
+  "offset": 26483,
+  "ptr": [
+   1248
+  ],
+  "encoding": "cp932",
+  "jp": "危険です！",
+  "en": "",
+  "max": 10,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0009",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_157e",
+  "offset": 26506,
+  "ptr": [
+   1270
+  ],
+  "encoding": "cp932",
+  "jp": "危険は承知だ。だが、逆にとんでもない{br}収穫が得られるかもしれない。",
+  "en": "",
+  "max": 65,
+  "box": "dialogue",
+  "speaker": "FMI",
+  "voice": "S5-FMI-0008",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_15cc",
+  "offset": 26584,
+  "ptr": [
+   1292
+  ],
+  "encoding": "cp932",
+  "jp": "虎穴に入らずんば虎子を得ず、{br}というではないか。",
+  "en": "",
+  "max": 47,
+  "box": "dialogue",
+  "speaker": "FMI",
+  "voice": "S5-FMI-0009",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_1608",
+  "offset": 26644,
+  "ptr": [
+   1314
+  ],
+  "encoding": "cp932",
+  "jp": "わかりました。{br}ではファフナー１機を護衛につけます。",
+  "en": "",
+  "max": 51,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0010",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_1648",
+  "offset": 26708,
+  "ptr": [
+   1336
+  ],
+  "encoding": "cp932",
+  "jp": "そんなことで島の戦力を割いて{br}大丈夫なのか？",
+  "en": "",
+  "max": 43,
+  "box": "dialogue",
+  "speaker": "FMI",
+  "voice": "S5-FMI-0010",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_1680",
+  "offset": 26764,
+  "ptr": [
+   1358
+  ],
+  "encoding": "cp932",
+  "jp": "大丈夫です。{br}パイロットの人数も増えています。",
+  "en": "",
+  "max": 45,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0011",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_16ba",
+  "offset": 26822,
+  "ptr": [
+   1368
+  ],
+  "encoding": "cp932",
+  "jp": "戦力的には問題ありません。",
+  "en": "",
+  "max": 26,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0012",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_16e1",
+  "offset": 26861,
+  "ptr": [
+   1390
+  ],
+  "encoding": "cp932",
+  "jp": "そうか。それではよろしく頼む。",
+  "en": "",
+  "max": 30,
+  "box": "dialogue",
+  "speaker": "FMI",
+  "voice": "S5-FMI-0011",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_170c",
+  "offset": 26904,
+  "ptr": [
+   1400
+  ],
+  "encoding": "cp932",
+  "jp": "特に問題がなければこれで解散だ。",
+  "en": "",
+  "max": 32,
+  "box": "dialogue",
+  "speaker": "FMI",
+  "voice": "S5-FMI-0012",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_1739",
+  "offset": 26949,
+  "ptr": [
+   1452
+  ],
+  "encoding": "cp932",
+  "jp": "私が一騎くんのおじさん…{br}いえ、真壁司令の護衛をするの！？",
+  "en": "",
+  "max": 57,
+  "box": "dialogue",
+  "speaker": "SYO",
+  "voice": "S5-SYO-0001",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_177f",
+  "offset": 27019,
+  "ptr": [
+   1474
+  ],
+  "encoding": "cp932",
+  "jp": "そうだ。よろしく頼む。",
+  "en": "",
+  "max": 22,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0013",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_17a2",
+  "offset": 27054,
+  "ptr": [
+   1496
+  ],
+  "encoding": "cp932",
+  "jp": "で、でも私…この間はじめて{br}ファフナーに乗ったばかりで…",
+  "en": "",
+  "max": 55,
+  "box": "dialogue",
+  "speaker": "SYO",
+  "voice": "S5-SYO-0002",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_17e6",
+  "offset": 27122,
+  "ptr": [
+   1518
+  ],
+  "encoding": "cp932",
+  "jp": "今回の任務には飛行ユニットのついた{br}マークゼクスが必要だ。",
+  "en": "",
+  "max": 57,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0014",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_182c",
+  "offset": 27192,
+  "ptr": [
+   1528
+  ],
+  "encoding": "cp932",
+  "jp": "測定値や実際の搭乗記録を見ると{br}君がマークゼクス搭乗に最適任だ。",
+  "en": "",
+  "max": 63,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0015",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_1878",
+  "offset": 27268,
+  "ptr": [
+   1538
+  ],
+  "encoding": "cp932",
+  "jp": "羽佐間。やってくれるな？",
+  "en": "",
+  "max": 24,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0016",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_189d",
+  "offset": 27305,
+  "ptr": [
+   1560
+  ],
+  "encoding": "cp932",
+  "jp": "本当に私で役に立てるの？",
+  "en": "",
+  "max": 24,
+  "box": "dialogue",
+  "speaker": "SYO",
+  "voice": "S5-SYO-0003",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_18c2",
+  "offset": 27342,
+  "ptr": [
+   1582
+  ],
+  "encoding": "cp932",
+  "jp": "君にしかマークゼクスは使いこなせない。",
+  "en": "",
+  "max": 38,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0017",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_18f5",
+  "offset": 27393,
+  "ptr": [
+   1604
+  ],
+  "encoding": "cp932",
+  "jp": "わかった！私、やります。",
+  "en": "",
+  "max": 24,
+  "box": "dialogue",
+  "speaker": "SYO",
+  "voice": "S5-SYO-0004",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_191a",
+  "offset": 27430,
+  "ptr": [
+   1626
+  ],
+  "encoding": "cp932",
+  "jp": "ありがとう。よろしく頼む。",
+  "en": "",
+  "max": 26,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0018",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_1941",
+  "offset": 27469,
+  "ptr": [
+   1648
+  ],
+  "encoding": "cp932",
+  "jp": "私…がんばる。",
+  "en": "",
+  "max": 14,
+  "box": "dialogue",
+  "speaker": "SYO",
+  "voice": "S5-SYO-0005",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_195c",
+  "offset": 27496,
+  "ptr": [
+   1720
+  ],
+  "encoding": "cp932",
+  "jp": "ぷっはぁ～！やっぱ訓練の後の{br}でっかい風呂ってのは極楽だぁね～！",
+  "en": "",
+  "max": 63,
+  "box": "dialogue",
+  "speaker": "KEN",
+  "voice": "S5-KEN-0001",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_19a8",
+  "offset": 27572,
+  "ptr": [
+   1742
+  ],
+  "encoding": "cp932",
+  "jp": "こういう時は、衛のウチが風呂屋で{br}よかったと思うよなぁ。",
+  "en": "",
+  "max": 55,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0001",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_19ec",
+  "offset": 27640,
+  "ptr": [
+   1764
+  ],
+  "encoding": "cp932",
+  "jp": "ま、よかったらいつでも入ってってよ。",
+  "en": "",
+  "max": 36,
+  "box": "dialogue",
+  "speaker": "MAM",
+  "voice": "S5-MAM-0001",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_1a1d",
+  "offset": 27689,
+  "ptr": [
+   1786
+  ],
+  "encoding": "cp932",
+  "jp": "あ～、風呂はいい！いいねえ！{br}ただなぁ…",
+  "en": "",
+  "max": 39,
+  "box": "dialogue",
+  "speaker": "KEN",
+  "voice": "S5-KEN-0002",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_1a51",
+  "offset": 27741,
+  "ptr": [
+   1808
+  ],
+  "encoding": "cp932",
+  "jp": "「ただ」なんだい？",
+  "en": "",
+  "max": 18,
+  "box": "dialogue",
+  "speaker": "MAM",
+  "voice": "S5-MAM-0002",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_1a70",
+  "offset": 27772,
+  "ptr": [
+   1830
+  ],
+  "encoding": "cp932",
+  "jp": "周りを見渡しても男の裸ばかり…{br}というのはいかがなものかと。",
+  "en": "",
+  "max": 59,
+  "box": "dialogue",
+  "speaker": "KEN",
+  "voice": "S5-KEN-0003",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_1ab8",
+  "offset": 27844,
+  "ptr": [
+   1852
+  ],
+  "encoding": "cp932",
+  "jp": "って言われても、ここ、男湯だし。",
+  "en": "",
+  "max": 32,
+  "box": "dialogue",
+  "speaker": "MAM",
+  "voice": "S5-MAM-0003",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_1ae5",
+  "offset": 27889,
+  "ptr": [
+   1874
+  ],
+  "encoding": "cp932",
+  "jp": "そりゃまあ、そうなんだけどよ。{br}あまりに華のない光景だよなぁ…",
+  "en": "",
+  "max": 61,
+  "box": "dialogue",
+  "speaker": "KEN",
+  "voice": "S5-KEN-0004",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_1b2f",
+  "offset": 27963,
+  "ptr": [
+   1896
+  ],
+  "encoding": "cp932",
+  "jp": "せめて女の子の一人もいてくれたらなー。{br}二年生の芹ちゃんとか…",
+  "en": "",
+  "max": 61,
+  "box": "dialogue",
+  "speaker": "KEN",
+  "voice": "S5-KEN-0005",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_1b79",
+  "offset": 28037,
+  "ptr": [
+   1918
+  ],
+  "encoding": "cp932",
+  "jp": "それ、この間デートに誘って{br}フラれた子だっけ？",
+  "en": "",
+  "max": 45,
+  "box": "dialogue",
+  "speaker": "MAM",
+  "voice": "S5-MAM-0004",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_1bb4",
+  "offset": 28096,
+  "ptr": [
+   1940
+  ],
+  "encoding": "cp932",
+  "jp": "うっせえな！！",
+  "en": "",
+  "max": 14,
+  "box": "dialogue",
+  "speaker": "KEN",
+  "voice": "S5-KEN-0006a",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_1bd0",
+  "offset": 28124,
+  "ptr": [
+   1962
+  ],
+  "encoding": "cp932",
+  "jp": "あとは保健室の弓子先生もいいなぁ…",
+  "en": "",
+  "max": 34,
+  "box": "dialogue",
+  "speaker": "KEN",
+  "voice": "S5-KEN-0006b",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_1bff",
+  "offset": 28171,
+  "ptr": [
+   1984
+  ],
+  "encoding": "cp932",
+  "jp": "それからウチのクラスの蔵前とかさァ！",
+  "en": "",
+  "max": 36,
+  "box": "dialogue",
+  "speaker": "KEN",
+  "voice": "S5-KEN-0007",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_1c30",
+  "offset": 28220,
+  "ptr": [
+   2006
+  ],
+  "encoding": "cp932",
+  "jp": "よーするに誰でもいいの？",
+  "en": "",
+  "max": 24,
+  "box": "dialogue",
+  "speaker": "MAM",
+  "voice": "S5-MAM-0005",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_1c55",
+  "offset": 28257,
+  "ptr": [
+   2028
+  ],
+  "encoding": "cp932",
+  "jp": "いや、そんなことはないぞ！{br}やはりある程度のレベルの子でないと！",
+  "en": "",
+  "max": 63,
+  "box": "dialogue",
+  "speaker": "KEN",
+  "voice": "S5-KEN-0008",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_1ca1",
+  "offset": 28333,
+  "ptr": [
+   2050
+  ],
+  "encoding": "cp932",
+  "jp": "はぁ…",
+  "en": "",
+  "max": 6,
+  "box": "dialogue",
+  "speaker": "MAM",
+  "voice": "S5-MAM-0006",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_1cb4",
+  "offset": 28352,
+  "ptr": [
+   2072
+  ],
+  "encoding": "cp932",
+  "jp": "っていうか、衛は誰がいいと思うんだよ！",
+  "en": "",
+  "max": 38,
+  "box": "dialogue",
+  "speaker": "KEN",
+  "voice": "S5-KEN-0009",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_1ce7",
+  "offset": 28403,
+  "ptr": [
+   2094
+  ],
+  "encoding": "cp932",
+  "jp": "え？え？僕？{br}えーと…んーと……",
+  "en": "",
+  "max": 31,
+  "box": "dialogue",
+  "speaker": "MAM",
+  "voice": "S5-MAM-0007",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_1d13",
+  "offset": 28447,
+  "ptr": [
+   2116
+  ],
+  "encoding": "cp932",
+  "jp": "ハッキリしねえヤツだなぁ。{br}そうだ！咲良の姉御なんかどうだ？",
+  "en": "",
+  "max": 59,
+  "box": "dialogue",
+  "speaker": "KEN",
+  "voice": "S5-KEN-0010",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_1d5b",
+  "offset": 28519,
+  "ptr": [
+   2138
+  ],
+  "encoding": "cp932",
+  "jp": "ええっ！？でも…姉御は…その{br}すごく乱暴にするから…痛いし…",
+  "en": "",
+  "max": 59,
+  "box": "dialogue",
+  "speaker": "MAM",
+  "voice": "S5-MAM-0008",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_1da4",
+  "offset": 28592,
+  "ptr": [
+   2160
+  ],
+  "encoding": "cp932",
+  "jp": "はぁ！？",
+  "en": "",
+  "max": 8,
+  "box": "dialogue",
+  "speaker": "KEN",
+  "voice": "#S5-KEN-0011",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_1db9",
+  "offset": 28613,
+  "ptr": [
+   2182
+  ],
+  "encoding": "cp932",
+  "jp": "足腰立たなくなるまでやるんだもん。{br}僕、体が持たないよ。",
+  "en": "",
+  "max": 55,
+  "box": "dialogue",
+  "speaker": "MAM",
+  "voice": "S5-MAM-0009",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_1dfd",
+  "offset": 28681,
+  "ptr": [
+   2204
+  ],
+  "encoding": "cp932",
+  "jp": "な、ななななんだよ衛！{br}お前、姉御と何してるんだ！？",
+  "en": "",
+  "max": 51,
+  "box": "dialogue",
+  "speaker": "KEN",
+  "voice": "S5-KEN-0012",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_1e3d",
+  "offset": 28745,
+  "ptr": [
+   2226
+  ],
+  "encoding": "cp932",
+  "jp": "え？要流柔術の稽古だよ？{br}剣司も付き合わされてるだろ？",
+  "en": "",
+  "max": 53,
+  "box": "dialogue",
+  "speaker": "MAM",
+  "voice": "S5-MAM-0010",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_1e80",
+  "offset": 28812,
+  "ptr": [
+   2248
+  ],
+  "encoding": "cp932",
+  "jp": "ああ、なんだ…",
+  "en": "",
+  "max": 14,
+  "box": "dialogue",
+  "speaker": "KEN",
+  "voice": "S5-KEN-0013a",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_1e9c",
+  "offset": 28840,
+  "ptr": [
+   2270
+  ],
+  "encoding": "cp932",
+  "jp": "…って、衛！",
+  "en": "",
+  "max": 12,
+  "box": "dialogue",
+  "speaker": "KEN",
+  "voice": "S5-KEN-0013b",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_1eb5",
+  "offset": 28865,
+  "ptr": [
+   2292
+  ],
+  "encoding": "cp932",
+  "jp": "お前…今、聞きようによってはすごく{br}危険な発言したのに気付いてるか？",
+  "en": "",
+  "max": 67,
+  "box": "dialogue",
+  "speaker": "KEN",
+  "voice": "S5-KEN-0014",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_1f06",
+  "offset": 28946,
+  "ptr": [
+   2314
+  ],
+  "encoding": "cp932",
+  "jp": "？",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "speaker": "MAM",
+  "voice": "#S5-MAM-0011",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_1f15",
+  "offset": 28961,
+  "ptr": [
+   2336
+  ],
+  "encoding": "cp932",
+  "jp": "まあいいか…{br}それより一騎！問題はお前だ！",
+  "en": "",
+  "max": 41,
+  "box": "dialogue",
+  "speaker": "KEN",
+  "voice": "S5-KEN-0015",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_1f4b",
+  "offset": 29015,
+  "ptr": [
+   2358
+  ],
+  "encoding": "cp932",
+  "jp": "お、俺！？",
+  "en": "",
+  "max": 10,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0002",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_1f62",
+  "offset": 29038,
+  "ptr": [
+   2380
+  ],
+  "encoding": "cp932",
+  "jp": "そうだよ！お前だよ！{br}さっきから何一人でスカシてんだよ！",
+  "en": "",
+  "max": 55,
+  "box": "dialogue",
+  "speaker": "KEN",
+  "voice": "S5-KEN-0016",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_1fa6",
+  "offset": 29106,
+  "ptr": [
+   2390
+  ],
+  "encoding": "cp932",
+  "jp": "お前は誰がいいんだ！？{br}いや、もっとハッキリ言えばだなぁ…",
+  "en": "",
+  "max": 57,
+  "box": "dialogue",
+  "speaker": "KEN",
+  "voice": "S5-KEN-0017",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_1fec",
+  "offset": 29176,
+  "ptr": [
+   2400
+  ],
+  "encoding": "cp932",
+  "jp": "遠見と羽佐間、どっちがいいんだよ！",
+  "en": "",
+  "max": 34,
+  "box": "dialogue",
+  "speaker": "KEN",
+  "voice": "S5-KEN-0018",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_201b",
+  "offset": 29223,
+  "ptr": [
+   2422
+  ],
+  "encoding": "cp932",
+  "jp": "何でいきなりその二人なんだよ！",
+  "en": "",
+  "max": 30,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0003",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_2046",
+  "offset": 29266,
+  "ptr": [
+   2444
+  ],
+  "encoding": "cp932",
+  "jp": "わかってねえなぁ…{br}あの二人、絶対お前に気があるぞ。",
+  "en": "",
+  "max": 51,
+  "box": "dialogue",
+  "speaker": "KEN",
+  "voice": "S5-KEN-0019",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_2086",
+  "offset": 29330,
+  "ptr": [
+   2466
+  ],
+  "encoding": "cp932",
+  "jp": "そんなことないよ！",
+  "en": "",
+  "max": 18,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0004",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_20a5",
+  "offset": 29361,
+  "ptr": [
+   2488
+  ],
+  "encoding": "cp932",
+  "jp": "いいや！俺の目に狂いはない！{br}さあ！お前はどっちを選ぶんだ！",
+  "en": "",
+  "max": 59,
+  "box": "dialogue",
+  "speaker": "KEN",
+  "voice": "S5-KEN-0020",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_20ed",
+  "offset": 29433,
+  "ptr": [
+   2510
+  ],
+  "encoding": "cp932",
+  "jp": "いや…その…俺は…",
+  "en": "",
+  "max": 18,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0005",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_210d",
+  "offset": 29465,
+  "ptr": [
+   2558
+  ],
+  "encoding": "cp932",
+  "jp": "島民のみなさんに{br}アルヴィスよりお知らせです。",
+  "en": "",
+  "max": 45,
+  "box": "dialogue",
+  "speaker": "YMI",
+  "voice": "#S5-YMI-0001",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_2148",
+  "offset": 29524,
+  "ptr": [
+   2568
+  ],
+  "encoding": "cp932",
+  "jp": "ただいま警戒警報が発令されました。",
+  "en": "",
+  "max": 34,
+  "box": "dialogue",
+  "speaker": "YMI",
+  "voice": "#S5-YMI-0002",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_2178",
+  "offset": 29572,
+  "ptr": [
+   2578
+  ],
+  "encoding": "cp932",
+  "jp": "ＣＤＣ要員とパイロットは{br}直ちに担当部署へお戻り下さい。",
+  "en": "",
+  "max": 55,
+  "box": "dialogue",
+  "speaker": "YMI",
+  "voice": "#S5-YMI-0003",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_21bc",
+  "offset": 29640,
+  "ptr": [
+   2604
+  ],
+  "encoding": "cp932",
+  "jp": "！！すぐ戻らないと！",
+  "en": "",
+  "max": 20,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0006",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_21dd",
+  "offset": 29673,
+  "ptr": [
+   2626
+  ],
+  "encoding": "cp932",
+  "jp": "おう！行くぞ！衛！",
+  "en": "",
+  "max": 18,
+  "box": "dialogue",
+  "speaker": "KEN",
+  "voice": "S5-KEN-0021",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_21fc",
+  "offset": 29704,
+  "ptr": [
+   2648
+  ],
+  "encoding": "cp932",
+  "jp": "え？なんで剣司と衛が？{br}……？",
+  "en": "",
+  "max": 29,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0007",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_2226",
+  "offset": 29746,
+  "ptr": [
+   2670
+  ],
+  "encoding": "cp932",
+  "jp": "ふっふっふ…一騎。",
+  "en": "",
+  "max": 18,
+  "box": "dialogue",
+  "speaker": "KEN",
+  "voice": "S5-KEN-0022",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_2245",
+  "offset": 29777,
+  "ptr": [
+   2692
+  ],
+  "encoding": "cp932",
+  "jp": "いつまでもお前だけがいいカッコ{br}していられると思ったら大間違いだぞ！",
+  "en": "",
+  "max": 67,
+  "box": "dialogue",
+  "speaker": "KEN",
+  "voice": "S5-KEN-0023",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_2295",
+  "offset": 29857,
+  "ptr": [
+   2714
+  ],
+  "encoding": "cp932",
+  "jp": "俺たちも本日付で正式にファフナーの{br}パイロットに任命されたのだーっ！！",
+  "en": "",
+  "max": 69,
+  "box": "dialogue",
+  "speaker": "KEN",
+  "voice": "S5-KEN-0024",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_22e7",
+  "offset": 29939,
+  "ptr": [
+   2736
+  ],
+  "encoding": "cp932",
+  "jp": "ええっ！？",
+  "en": "",
+  "max": 10,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0008",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_22fe",
+  "offset": 29962,
+  "ptr": [
+   2780
+  ],
+  "encoding": "cp932",
+  "jp": "どうだ！これでナンパの成功率{br}大幅アップまちがいなしだぜ！",
+  "en": "",
+  "max": 57,
+  "box": "dialogue",
+  "speaker": "KEN",
+  "voice": "S5-KEN-0025",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_2344",
+  "offset": 30032,
+  "ptr": [
+   2790
+  ],
+  "encoding": "cp932",
+  "jp": "結局それか…",
+  "en": "",
+  "max": 12,
+  "box": "dialogue",
+  "speaker": "MAM",
+  "voice": "S5-MAM-0012",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_235d",
+  "offset": 30057,
+  "ptr": [
+   2846
+  ],
+  "encoding": "cp932",
+  "jp": "非常呼集ですか？",
+  "en": "",
+  "max": 16,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0009",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_237a",
+  "offset": 30086,
+  "ptr": [
+   2868
+  ],
+  "encoding": "cp932",
+  "jp": "敵が迫ってる。",
+  "en": "",
+  "max": 14,
+  "box": "dialogue",
+  "speaker": "SAK",
+  "voice": "S5-SAK-0001",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_2395",
+  "offset": 30113,
+  "ptr": [
+   2890
+  ],
+  "encoding": "cp932",
+  "jp": "咲良もパイロットになったのか？",
+  "en": "",
+  "max": 30,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0010",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_23c0",
+  "offset": 30156,
+  "ptr": [
+   2912
+  ],
+  "encoding": "cp932",
+  "jp": "まあね。{br}そこの二人だけじゃ、頼りないだろ？",
+  "en": "",
+  "max": 43,
+  "box": "dialogue",
+  "speaker": "SAK",
+  "voice": "S5-SAK-0002",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_23f8",
+  "offset": 30212,
+  "ptr": [
+   2934
+  ],
+  "encoding": "cp932",
+  "jp": "大丈夫だ！ゴウバインに任せておけ！",
+  "en": "",
+  "max": 34,
+  "box": "dialogue",
+  "speaker": "MAM",
+  "voice": "S5-MAM-0013",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_2427",
+  "offset": 30259,
+  "ptr": [
+   2956
+  ],
+  "encoding": "cp932",
+  "jp": "衛…あんたねぇ…",
+  "en": "",
+  "max": 16,
+  "box": "dialogue",
+  "speaker": "SAK",
+  "voice": "S5-SAK-0003",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_2444",
+  "offset": 30288,
+  "ptr": [
+   2978
+  ],
+  "encoding": "cp932",
+  "jp": "みんなそろったようだな。{br}その前に…衛。",
+  "en": "",
+  "max": 39,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0019",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_2478",
+  "offset": 30340,
+  "ptr": [
+   3000
+  ],
+  "encoding": "cp932",
+  "jp": "そのヘルメットを外すんだ。",
+  "en": "",
+  "max": 26,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0020",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_249f",
+  "offset": 30379,
+  "ptr": [
+   3022
+  ],
+  "encoding": "cp932",
+  "jp": "それはできない！このヘルメットは{br}俺の心に燃える正義の証！",
+  "en": "",
+  "max": 57,
+  "box": "dialogue",
+  "speaker": "MAM",
+  "voice": "S5-MAM-0014",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_24e5",
+  "offset": 30449,
+  "ptr": [
+   3044
+  ],
+  "encoding": "cp932",
+  "jp": "…まあ、あとでいい。{br}状況を説明する。",
+  "en": "",
+  "max": 37,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0021",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_2517",
+  "offset": 30499,
+  "ptr": [
+   3070
+  ],
+  "encoding": "cp932",
+  "jp": "まず、君たちに言っておかなければ{br}ならないことがある。",
+  "en": "",
+  "max": 53,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0022",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_2559",
+  "offset": 30565,
+  "ptr": [
+   3080
+  ],
+  "encoding": "cp932",
+  "jp": "今回の敵はフェストゥムではない。{br}人間だ。",
+  "en": "",
+  "max": 41,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0023",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_258f",
+  "offset": 30619,
+  "ptr": [
+   3106
+  ],
+  "encoding": "cp932",
+  "jp": "人間！？",
+  "en": "",
+  "max": 8,
+  "box": "dialogue",
+  "speaker": "SAK",
+  "voice": "S5-SAK-0004",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_25a4",
+  "offset": 30640,
+  "ptr": [
+   3128
+  ],
+  "encoding": "cp932",
+  "jp": "そうだ。島の外には「新国連」という{br}アルヴィスとは別の組織が存在する。",
+  "en": "",
+  "max": 69,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0024",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_25f6",
+  "offset": 30722,
+  "ptr": [
+   3138
+  ],
+  "encoding": "cp932",
+  "jp": "フェストゥム及び人類からをも{br}身を隠すプロジェクトの性質から…",
+  "en": "",
+  "max": 61,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0025",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_2640",
+  "offset": 30796,
+  "ptr": [
+   3148
+  ],
+  "encoding": "cp932",
+  "jp": "また、過去の経緯からも彼らには{br}この島の存在を知られたくはなかった。",
+  "en": "",
+  "max": 67,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0026",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_2690",
+  "offset": 30876,
+  "ptr": [
+   3158
+  ],
+  "encoding": "cp932",
+  "jp": "しかし、とうとう島の位置を{br}嗅ぎつけられてしまった。",
+  "en": "",
+  "max": 51,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0027",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_26d0",
+  "offset": 30940,
+  "ptr": [
+   3168
+  ],
+  "encoding": "cp932",
+  "jp": "彼らはまず、我々に接触を求めてきた。",
+  "en": "",
+  "max": 36,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0028",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_2701",
+  "offset": 30989,
+  "ptr": [
+   3178
+  ],
+  "encoding": "cp932",
+  "jp": "フェストゥムに対して共同戦線を{br}張るために協議したいという話だった。",
+  "en": "",
+  "max": 67,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0029",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_2751",
+  "offset": 31069,
+  "ptr": [
+   3200
+  ],
+  "encoding": "cp932",
+  "jp": "真壁司令はその交渉のために{br}彼らの基地に出向いたが…",
+  "en": "",
+  "max": 51,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0030",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_2791",
+  "offset": 31133,
+  "ptr": [
+   3210
+  ],
+  "encoding": "cp932",
+  "jp": "そこから先の消息がつかめない。",
+  "en": "",
+  "max": 30,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0031",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_27bc",
+  "offset": 31176,
+  "ptr": [
+   3232
+  ],
+  "encoding": "cp932",
+  "jp": "父さんが！？",
+  "en": "",
+  "max": 12,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0011",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_27d5",
+  "offset": 31201,
+  "ptr": [
+   3254
+  ],
+  "encoding": "cp932",
+  "jp": "そうだ。護衛として同行した{br}羽佐間共々行方がわからない。",
+  "en": "",
+  "max": 55,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0032",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_2819",
+  "offset": 31269,
+  "ptr": [
+   3276
+  ],
+  "encoding": "cp932",
+  "jp": "羽佐間だって？父さんの護衛に{br}羽佐間をつけたのか！？",
+  "en": "",
+  "max": 51,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0012",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_2859",
+  "offset": 31333,
+  "ptr": [
+   3298
+  ],
+  "encoding": "cp932",
+  "jp": "そうだ。護衛任務には飛行ユニットの{br}ついたファフナーが必要だ。",
+  "en": "",
+  "max": 61,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0033",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_28a3",
+  "offset": 31407,
+  "ptr": [
+   3308
+  ],
+  "encoding": "cp932",
+  "jp": "となれば、遠見のマークジーベンか{br}羽佐間のマークゼクスしかない。",
+  "en": "",
+  "max": 63,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0034",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_28ef",
+  "offset": 31483,
+  "ptr": [
+   3330
+  ],
+  "encoding": "cp932",
+  "jp": "だからってどうして羽佐間を！？{br}彼女は体が弱いんだぞ！",
+  "en": "",
+  "max": 53,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0013",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_2931",
+  "offset": 31549,
+  "ptr": [
+   3352
+  ],
+  "encoding": "cp932",
+  "jp": "一騎！落ち着きな！",
+  "en": "",
+  "max": 18,
+  "box": "dialogue",
+  "speaker": "SAK",
+  "voice": "S5-SAK-0005",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_2950",
+  "offset": 31580,
+  "ptr": [
+   3374
+  ],
+  "encoding": "cp932",
+  "jp": "だけど…",
+  "en": "",
+  "max": 8,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0014",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_2965",
+  "offset": 31601,
+  "ptr": [
+   3396
+  ],
+  "encoding": "cp932",
+  "jp": "翔子だって立派なパイロットなんだ。{br}危険は承知のはずだよ。",
+  "en": "",
+  "max": 57,
+  "box": "dialogue",
+  "speaker": "SAK",
+  "voice": "S5-SAK-0006",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_29ac",
+  "offset": 31672,
+  "ptr": [
+   3418
+  ],
+  "encoding": "cp932",
+  "jp": "……",
+  "en": "",
+  "max": 4,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "#S5-KAZ-0015",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_29bd",
+  "offset": 31689,
+  "ptr": [
+   3440
+  ],
+  "encoding": "cp932",
+  "jp": "まだ二人が死んだとは限らないんだ。{br}今は黙って総士の話を聞きな。",
+  "en": "",
+  "max": 63,
+  "box": "dialogue",
+  "speaker": "SAK",
+  "voice": "S5-SAK-0007",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_2a09",
+  "offset": 31765,
+  "ptr": [
+   3462
+  ],
+  "encoding": "cp932",
+  "jp": "わかった…{br}総士、続きを頼む。",
+  "en": "",
+  "max": 29,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0016",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_2a33",
+  "offset": 31807,
+  "ptr": [
+   3484
+  ],
+  "encoding": "cp932",
+  "jp": "悪い知らせはこれだけじゃない。",
+  "en": "",
+  "max": 30,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0035",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_2a5e",
+  "offset": 31850,
+  "ptr": [
+   3494
+  ],
+  "encoding": "cp932",
+  "jp": "新国連軍の武装艦隊が竜宮島に向かって{br}来ている。",
+  "en": "",
+  "max": 47,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0036",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_2a9a",
+  "offset": 31910,
+  "ptr": [
+   3516
+  ],
+  "encoding": "cp932",
+  "jp": "なんで私たちの島がそいつらに{br}狙われなきゃならないのさ！",
+  "en": "",
+  "max": 55,
+  "box": "dialogue",
+  "speaker": "SAK",
+  "voice": "S5-SAK-0008",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_2ade",
+  "offset": 31978,
+  "ptr": [
+   3526
+  ],
+  "encoding": "cp932",
+  "jp": "この島以外の人間もフェストゥムと{br}戦ってるんじゃないの！？",
+  "en": "",
+  "max": 57,
+  "box": "dialogue",
+  "speaker": "SAK",
+  "voice": "S5-SAK-0009",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_2b24",
+  "offset": 32048,
+  "ptr": [
+   3548
+  ],
+  "encoding": "cp932",
+  "jp": "フェストゥムと戦うにもいろいろと{br}立場の違いがあるということだ。",
+  "en": "",
+  "max": 63,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0037",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_2b70",
+  "offset": 32124,
+  "ptr": [
+   3570
+  ],
+  "encoding": "cp932",
+  "jp": "連中の狙いは、おそらくこちらの{br}ファフナーだ。",
+  "en": "",
+  "max": 45,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0038",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_2baa",
+  "offset": 32182,
+  "ptr": [
+   3580
+  ],
+  "encoding": "cp932",
+  "jp": "当然ファフナーを連中に渡すわけには{br}いかない。",
+  "en": "",
+  "max": 45,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0039",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_2be4",
+  "offset": 32240,
+  "ptr": [
+   3590
+  ],
+  "encoding": "cp932",
+  "jp": "彼らと戦うしかない。",
+  "en": "",
+  "max": 20,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0040",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_2c05",
+  "offset": 32273,
+  "ptr": [
+   3612
+  ],
+  "encoding": "cp932",
+  "jp": "戦うのか？父さんと羽佐間を{br}危険にさらす事になるんじゃないのか？",
+  "en": "",
+  "max": 63,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0017",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_2c51",
+  "offset": 32349,
+  "ptr": [
+   3622
+  ],
+  "encoding": "cp932",
+  "jp": "それに相手はフェストゥムじゃなく{br}人間なんだろ！？",
+  "en": "",
+  "max": 49,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0018",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_2c8f",
+  "offset": 32411,
+  "ptr": [
+   3644
+  ],
+  "encoding": "cp932",
+  "jp": "こんな時に人間同士で争って{br}いったい何の意味があるんだよ！",
+  "en": "",
+  "max": 57,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0019",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_2cd5",
+  "offset": 32481,
+  "ptr": [
+   3654
+  ],
+  "encoding": "cp932",
+  "jp": "俺は嫌だ！どうしてこんな…",
+  "en": "",
+  "max": 26,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0020",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_2cfc",
+  "offset": 32520,
+  "ptr": [
+   3676
+  ],
+  "encoding": "cp932",
+  "jp": "一騎。僕たちの任務を忘れないでくれ。{br}僕たちは島を守る為にいるんだ。",
+  "en": "",
+  "max": 67,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0041",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_2d4c",
+  "offset": 32600,
+  "ptr": [
+   3686
+  ],
+  "encoding": "cp932",
+  "jp": "相手がフェストゥムだろうと人間だろうと{br}島を襲う敵は撃退しなければならない。",
+  "en": "",
+  "max": 75,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0042",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_2da4",
+  "offset": 32688,
+  "ptr": [
+   3708
+  ],
+  "encoding": "cp932",
+  "jp": "話し合いで解決できないのか？",
+  "en": "",
+  "max": 28,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0021",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_2dcd",
+  "offset": 32729,
+  "ptr": [
+   3730
+  ],
+  "encoding": "cp932",
+  "jp": "可能ならば僕もそうしたい。",
+  "en": "",
+  "max": 26,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0043",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_2df4",
+  "offset": 32768,
+  "ptr": [
+   3740
+  ],
+  "encoding": "cp932",
+  "jp": "だが、現在の行動を見る限り{br}相手にその気はなさそうだ。",
+  "en": "",
+  "max": 53,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0044",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_2e36",
+  "offset": 32834,
+  "ptr": [
+   3750
+  ],
+  "encoding": "cp932",
+  "jp": "話し合いを持つにしても…",
+  "en": "",
+  "max": 24,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0045",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_2e5b",
+  "offset": 32871,
+  "ptr": [
+   3760
+  ],
+  "encoding": "cp932",
+  "jp": "力で島を制圧しようという相手の意図を{br}挫かなければならない。",
+  "en": "",
+  "max": 59,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0046",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_2ea3",
+  "offset": 32943,
+  "ptr": [
+   3770
+  ],
+  "encoding": "cp932",
+  "jp": "つまり、この戦闘に勝たないことには{br}話し合いすらできないということだ。",
+  "en": "",
+  "max": 69,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0047",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_2ef6",
+  "offset": 33026,
+  "ptr": [
+   3792
+  ],
+  "encoding": "cp932",
+  "jp": "……",
+  "en": "",
+  "max": 4,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "#S5-KAZ-0022",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_2f07",
+  "offset": 33043,
+  "ptr": [
+   3814
+  ],
+  "encoding": "cp932",
+  "jp": "敵は目の前だ。{br}出撃の準備にかかってくれ。",
+  "en": "",
+  "max": 41,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0048",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_2f49",
+  "offset": 33109,
+  "ptr": [
+   3878
+  ],
+  "encoding": "cp932",
+  "jp": "真壁。よくできました。上出来よ。",
+  "en": "",
+  "max": 32,
+  "box": "dialogue",
+  "speaker": "YKI",
+  "voice": "S5-YKI-0016",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_2f76",
+  "offset": 33154,
+  "ptr": [
+   3900
+  ],
+  "encoding": "cp932",
+  "jp": "ありがとうございます。",
+  "en": "",
+  "max": 22,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0023",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_2f99",
+  "offset": 33189,
+  "ptr": [
+   3922
+  ],
+  "encoding": "cp932",
+  "jp": "この調子なら島の外に出ても大丈夫ね。",
+  "en": "",
+  "max": 36,
+  "box": "dialogue",
+  "speaker": "YKI",
+  "voice": "S5-YKI-0017",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_2fca",
+  "offset": 33238,
+  "ptr": [
+   3944
+  ],
+  "encoding": "cp932",
+  "jp": "はい？",
+  "en": "",
+  "max": 6,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0024",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_2fdd",
+  "offset": 33257,
+  "ptr": [
+   3966
+  ],
+  "encoding": "cp932",
+  "jp": "そのことはあとで皆城くんから{br}説明があると思うわ。",
+  "en": "",
+  "max": 49,
+  "box": "dialogue",
+  "speaker": "YKI",
+  "voice": "S5-YKI-0018",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_301b",
+  "offset": 33319,
+  "ptr": [
+   3988
+  ],
+  "encoding": "cp932",
+  "jp": "今は戻って休みなさい。",
+  "en": "",
+  "max": 22,
+  "box": "dialogue",
+  "speaker": "YKI",
+  "voice": "S5-YKI-0019",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_304c",
+  "offset": 33368,
+  "ptr": [
+   4048
+  ],
+  "encoding": "cp932",
+  "jp": "真壁、ご苦労様。よくやったわ。",
+  "en": "",
+  "max": 30,
+  "box": "dialogue",
+  "speaker": "YKI",
+  "voice": "S5-YKI-0020",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3077",
+  "offset": 33411,
+  "ptr": [
+   4058
+  ],
+  "encoding": "cp932",
+  "jp": "ただ、味方の損害が多すぎよ。",
+  "en": "",
+  "max": 28,
+  "box": "dialogue",
+  "speaker": "YKI",
+  "voice": "S5-YKI-0021",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_30a0",
+  "offset": 33452,
+  "ptr": [
+   4068
+  ],
+  "encoding": "cp932",
+  "jp": "この調子で無駄遣いされては、{br}島の物資が持たないわ。",
+  "en": "",
+  "max": 51,
+  "box": "dialogue",
+  "speaker": "YKI",
+  "voice": "S5-YKI-0022",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_30e0",
+  "offset": 33516,
+  "ptr": [
+   4078
+  ],
+  "encoding": "cp932",
+  "jp": "もう少し損害を抑えることも考えなさい。",
+  "en": "",
+  "max": 38,
+  "box": "dialogue",
+  "speaker": "YKI",
+  "voice": "S5-YKI-0023",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3113",
+  "offset": 33567,
+  "ptr": [
+   4100
+  ],
+  "encoding": "cp932",
+  "jp": "はい。",
+  "en": "",
+  "max": 6,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0025",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3126",
+  "offset": 33586,
+  "ptr": [
+   4122
+  ],
+  "encoding": "cp932",
+  "jp": "以上よ。",
+  "en": "",
+  "max": 8,
+  "box": "dialogue",
+  "speaker": "YKI",
+  "voice": "S5-YKI-0024",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3146",
+  "offset": 33618,
+  "ptr": [
+   4182
+  ],
+  "encoding": "cp932",
+  "jp": "真壁。何か言いたいことは？",
+  "en": "",
+  "max": 26,
+  "box": "dialogue",
+  "speaker": "YKI",
+  "voice": "S5-YKI-0025",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_316d",
+  "offset": 33657,
+  "ptr": [
+   4204
+  ],
+  "encoding": "cp932",
+  "jp": "……いえ。",
+  "en": "",
+  "max": 10,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0026",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3184",
+  "offset": 33680,
+  "ptr": [
+   4226
+  ],
+  "encoding": "cp932",
+  "jp": "出撃に消極的だったのは知ってるわ。{br}でも出たからには精一杯やりなさい！",
+  "en": "",
+  "max": 69,
+  "box": "dialogue",
+  "speaker": "YKI",
+  "voice": "S5-YKI-0026",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_31d6",
+  "offset": 33762,
+  "ptr": [
+   4248
+  ],
+  "encoding": "cp932",
+  "jp": "そんなつもりじゃ…！",
+  "en": "",
+  "max": 20,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0027",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_31f7",
+  "offset": 33795,
+  "ptr": [
+   4270
+  ],
+  "encoding": "cp932",
+  "jp": "まぁいいわ。戻って休みなさい。",
+  "en": "",
+  "max": 30,
+  "box": "dialogue",
+  "speaker": "YKI",
+  "voice": "S5-YKI-0027",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3222",
+  "offset": 33838,
+  "ptr": [
+   4292
+  ],
+  "encoding": "cp932",
+  "jp": "はい。",
+  "en": "",
+  "max": 6,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0028",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_323e",
+  "offset": 33866,
+  "ptr": [
+   4360
+  ],
+  "encoding": "cp932",
+  "jp": "昨夜捕虜にした敵パイロットから{br}真壁司令たちの居場所を聞き出した。",
+  "en": "",
+  "max": 65,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0049",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_328c",
+  "offset": 33944,
+  "ptr": [
+   4382
+  ],
+  "encoding": "cp932",
+  "jp": "ほんとか？羽佐間は無事か！？{br}どこにいるんだ！！",
+  "en": "",
+  "max": 47,
+  "box": "dialogue",
+  "speaker": "KOU",
+  "voice": "S5-KOU-0001",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_32c8",
+  "offset": 34004,
+  "ptr": [
+   4404
+  ],
+  "encoding": "cp932",
+  "jp": "今のところ二人とも無事だ。{br}人類軍の基地に囚われている。",
+  "en": "",
+  "max": 55,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0050",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_330c",
+  "offset": 34072,
+  "ptr": [
+   4426
+  ],
+  "encoding": "cp932",
+  "jp": "よ、よし！すぐに助けに行こう！",
+  "en": "",
+  "max": 30,
+  "box": "dialogue",
+  "speaker": "KOU",
+  "voice": "S5-KOU-0002",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3337",
+  "offset": 34115,
+  "ptr": [
+   4448
+  ],
+  "encoding": "cp932",
+  "jp": "落ち着け甲洋。{br}もちろん羽佐間の救出には行く。",
+  "en": "",
+  "max": 45,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0051",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3371",
+  "offset": 34173,
+  "ptr": [
+   4458
+  ],
+  "encoding": "cp932",
+  "jp": "だが、第一の目的は司令を{br}救出することだ。",
+  "en": "",
+  "max": 41,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0052",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_33a7",
+  "offset": 34227,
+  "ptr": [
+   4480
+  ],
+  "encoding": "cp932",
+  "jp": "何だよそれ！{br}羽佐間は見殺しにするって言うのか！？",
+  "en": "",
+  "max": 49,
+  "box": "dialogue",
+  "speaker": "KOU",
+  "voice": "S5-KOU-0003",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_33e5",
+  "offset": 34289,
+  "ptr": [
+   4502
+  ],
+  "encoding": "cp932",
+  "jp": "見殺しにはしない。だが場合によっては{br}司令の救出を優先する。",
+  "en": "",
+  "max": 59,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0053",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_342d",
+  "offset": 34361,
+  "ptr": [
+   4524
+  ],
+  "encoding": "cp932",
+  "jp": "なんでだよ！！",
+  "en": "",
+  "max": 14,
+  "box": "dialogue",
+  "speaker": "KOU",
+  "voice": "S5-KOU-0004",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3448",
+  "offset": 34388,
+  "ptr": [
+   4546
+  ],
+  "encoding": "cp932",
+  "jp": "竜宮島のためだ。",
+  "en": "",
+  "max": 16,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0054",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3465",
+  "offset": 34417,
+  "ptr": [
+   4556
+  ],
+  "encoding": "cp932",
+  "jp": "この基地をきちんと機能させるには{br}真壁司令が必要だ。",
+  "en": "",
+  "max": 51,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0055",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_34a5",
+  "offset": 34481,
+  "ptr": [
+   4566
+  ],
+  "encoding": "cp932",
+  "jp": "今回はそれがよくわかったよ…",
+  "en": "",
+  "max": 28,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0056",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_34ce",
+  "offset": 34522,
+  "ptr": [
+   4588
+  ],
+  "encoding": "cp932",
+  "jp": "甲洋…大丈夫だ。俺たちの手で{br}必ず羽佐間を助けだそう。",
+  "en": "",
+  "max": 53,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0029",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3510",
+  "offset": 34588,
+  "ptr": [
+   4610
+  ],
+  "encoding": "cp932",
+  "jp": "それに、父さんはああ見えても{br}しっかりしたところがあるんだ。",
+  "en": "",
+  "max": 59,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0030",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3558",
+  "offset": 34660,
+  "ptr": [
+   4620
+  ],
+  "encoding": "cp932",
+  "jp": "父さんが一緒なら{br}きっと羽佐間も元気でいるさ。",
+  "en": "",
+  "max": 45,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0031",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3592",
+  "offset": 34718,
+  "ptr": [
+   4642
+  ],
+  "encoding": "cp932",
+  "jp": "そうだな…そうだよ！{br}必ず助け出そう！な！",
+  "en": "",
+  "max": 41,
+  "box": "dialogue",
+  "speaker": "KOU",
+  "voice": "S5-KOU-0005",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_35c8",
+  "offset": 34772,
+  "ptr": [
+   4664
+  ],
+  "encoding": "cp932",
+  "jp": "現在滑走路で巨大輸送機の発進準備が{br}進んでいるわ。",
+  "en": "",
+  "max": 49,
+  "box": "dialogue",
+  "speaker": "YKI",
+  "voice": "S5-YKI-0028",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3606",
+  "offset": 34834,
+  "ptr": [
+   4674
+  ],
+  "encoding": "cp932",
+  "jp": "ファフナーとジークフリード・システムの{br}積み込みも順調よ。",
+  "en": "",
+  "max": 57,
+  "box": "dialogue",
+  "speaker": "YKI",
+  "voice": "S5-YKI-0029",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_364c",
+  "offset": 34904,
+  "ptr": [
+   4684
+  ],
+  "encoding": "cp932",
+  "jp": "予定通り明朝には出発できるでしょう。",
+  "en": "",
+  "max": 36,
+  "box": "dialogue",
+  "speaker": "YKI",
+  "voice": "S5-YKI-0030",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_367d",
+  "offset": 34953,
+  "ptr": [
+   4706
+  ],
+  "encoding": "cp932",
+  "jp": "わかりました、狩谷先生。",
+  "en": "",
+  "max": 24,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0057",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_36a2",
+  "offset": 34990,
+  "ptr": [
+   4716
+  ],
+  "encoding": "cp932",
+  "jp": "パイロットのみんなも今のうちに{br}準備を済ませてくれ。",
+  "en": "",
+  "max": 51,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0058",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_36e2",
+  "offset": 35054,
+  "ptr": [
+   4726
+  ],
+  "encoding": "cp932",
+  "jp": "夜明けと共に出発だ。",
+  "en": "",
+  "max": 20,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0059",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3703",
+  "offset": 35087,
+  "ptr": [
+   4770
+  ],
+  "encoding": "cp932",
+  "jp": "羽佐間…必ず助けてやるからな！",
+  "en": "",
+  "max": 30,
+  "box": "dialogue",
+  "speaker": "KOU",
+  "voice": "S5-KOU-0006",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_373d",
+  "offset": 35145,
+  "ptr": [
+   4846
+  ],
+  "encoding": "cp932",
+  "jp": "作業が予定より２７分も遅れています！{br}急いで下さい！",
+  "en": "",
+  "max": 51,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0060",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_377d",
+  "offset": 35209,
+  "ptr": [
+   4868
+  ],
+  "encoding": "cp932",
+  "jp": "忙しそうだな、総士。",
+  "en": "",
+  "max": 20,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0032",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_379e",
+  "offset": 35242,
+  "ptr": [
+   4890
+  ],
+  "encoding": "cp932",
+  "jp": "ああ。ファフナーとジークフリードを{br}輸送機に積み込む作業中なんだ。",
+  "en": "",
+  "max": 65,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0061",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_37ec",
+  "offset": 35320,
+  "ptr": [
+   4912
+  ],
+  "encoding": "cp932",
+  "jp": "ぶつけないで！そっと動かして下さい！",
+  "en": "",
+  "max": 36,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0062",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_381d",
+  "offset": 35369,
+  "ptr": [
+   4934
+  ],
+  "encoding": "cp932",
+  "jp": "ジャマしちゃ悪いから、俺はもう行くよ。",
+  "en": "",
+  "max": 38,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0033",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3850",
+  "offset": 35420,
+  "ptr": [
+   4956
+  ],
+  "encoding": "cp932",
+  "jp": "ああ…一騎、悪いな。",
+  "en": "",
+  "max": 20,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "S5-SOU-0063",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3871",
+  "offset": 35453,
+  "ptr": [
+   4978
+  ],
+  "encoding": "cp932",
+  "jp": "総士、がんばれよ。",
+  "en": "",
+  "max": 18,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0034",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3898",
+  "offset": 35492,
+  "ptr": [
+   5050
+  ],
+  "encoding": "cp932",
+  "jp": "……",
+  "en": "",
+  "max": 4,
+  "box": "dialogue",
+  "speaker": "",
+  "voice": "empty",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_38a9",
+  "offset": 35509,
+  "ptr": [
+   5072
+  ],
+  "encoding": "cp932",
+  "jp": "遠見、岩登りか？",
+  "en": "",
+  "max": 16,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0035",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_38c6",
+  "offset": 35538,
+  "ptr": [
+   5094
+  ],
+  "encoding": "cp932",
+  "jp": "あ、一騎くん。うん、ちょっとね。{br}一騎くんは登山道から？",
+  "en": "",
+  "max": 55,
+  "box": "dialogue",
+  "speaker": "MYA",
+  "voice": "S5-MYA-0002",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_390a",
+  "offset": 35606,
+  "ptr": [
+   5116
+  ],
+  "encoding": "cp932",
+  "jp": "ああ。なんだか島の景色を{br}見ておきたくなって。",
+  "en": "",
+  "max": 45,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0036",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3944",
+  "offset": 35664,
+  "ptr": [
+   5138
+  ],
+  "encoding": "cp932",
+  "jp": "私も。{br}それで景色を見ながら考えてたんだ。",
+  "en": "",
+  "max": 41,
+  "box": "dialogue",
+  "speaker": "MYA",
+  "voice": "S5-MYA-0003",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_397a",
+  "offset": 35718,
+  "ptr": [
+   5160
+  ],
+  "encoding": "cp932",
+  "jp": "何を？",
+  "en": "",
+  "max": 6,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0037",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_398d",
+  "offset": 35737,
+  "ptr": [
+   5182
+  ],
+  "encoding": "cp932",
+  "jp": "私たち、この島の外に行くんだよね？",
+  "en": "",
+  "max": 34,
+  "box": "dialogue",
+  "speaker": "MYA",
+  "voice": "S5-MYA-0004",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_39bc",
+  "offset": 35784,
+  "ptr": [
+   5204
+  ],
+  "encoding": "cp932",
+  "jp": "これまで私、この島の外には…",
+  "en": "",
+  "max": 28,
+  "box": "dialogue",
+  "speaker": "MYA",
+  "voice": "S5-MYA-0005",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_39e5",
+  "offset": 35825,
+  "ptr": [
+   5214
+  ],
+  "encoding": "cp932",
+  "jp": "みんなこの島の人たちみたいに普通に{br}暮らしてるって思ってた。",
+  "en": "",
+  "max": 59,
+  "box": "dialogue",
+  "speaker": "MYA",
+  "voice": "S5-MYA-0006",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3a2d",
+  "offset": 35897,
+  "ptr": [
+   5224
+  ],
+  "encoding": "cp932",
+  "jp": "いつか島の外に行ってみたいなぁって。",
+  "en": "",
+  "max": 36,
+  "box": "dialogue",
+  "speaker": "MYA",
+  "voice": "S5-MYA-0007",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3a5e",
+  "offset": 35946,
+  "ptr": [
+   5246
+  ],
+  "encoding": "cp932",
+  "jp": "だけど…今はそうじゃないって{br}わかっちゃったから…",
+  "en": "",
+  "max": 49,
+  "box": "dialogue",
+  "speaker": "MYA",
+  "voice": "S5-MYA-0008",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3a9c",
+  "offset": 36008,
+  "ptr": [
+   5268
+  ],
+  "encoding": "cp932",
+  "jp": "島から出て行くのが、ちょっと怖いんだ…",
+  "en": "",
+  "max": 38,
+  "box": "dialogue",
+  "speaker": "MYA",
+  "voice": "S5-MYA-0009",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3ad0",
+  "offset": 36060,
+  "ptr": [
+   5290
+  ],
+  "encoding": "cp932",
+  "jp": "……",
+  "en": "",
+  "max": 4,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "#S5-KAZ-0038",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3ae1",
+  "offset": 36077,
+  "ptr": [
+   5312
+  ],
+  "encoding": "cp932",
+  "jp": "この島の外はどんな世界に{br}なってるんだろう？",
+  "en": "",
+  "max": 43,
+  "box": "dialogue",
+  "speaker": "MYA",
+  "voice": "S5-MYA-0010",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3b19",
+  "offset": 36133,
+  "ptr": [
+   5334
+  ],
+  "encoding": "cp932",
+  "jp": "わからない…{br}でも、行くしかない…",
+  "en": "",
+  "max": 33,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0039",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3b47",
+  "offset": 36179,
+  "ptr": [
+   5356
+  ],
+  "encoding": "cp932",
+  "jp": "そうだね…",
+  "en": "",
+  "max": 10,
+  "box": "dialogue",
+  "speaker": "MYA",
+  "voice": "S5-MYA-0011",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3b6e",
+  "offset": 36218,
+  "ptr": [
+   5412
+  ],
+  "encoding": "cp932",
+  "jp": "でりゃぁあっ！",
+  "en": "",
+  "max": 14,
+  "box": "dialogue",
+  "speaker": "SAK",
+  "voice": "S5-SAK-0010",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3b89",
+  "offset": 36245,
+  "ptr": [
+   5456
+  ],
+  "encoding": "cp932",
+  "jp": "うぎょっ！！！",
+  "en": "",
+  "max": 14,
+  "box": "dialogue",
+  "speaker": "MAM",
+  "voice": "S5-MAM-0018",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3ba4",
+  "offset": 36272,
+  "ptr": [
+   5466
+  ],
+  "encoding": "cp932",
+  "jp": "どうしたぁ！{br}もう終わりなの！？",
+  "en": "",
+  "max": 31,
+  "box": "dialogue",
+  "speaker": "SAK",
+  "voice": "S5-SAK-0011",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3bd0",
+  "offset": 36316,
+  "ptr": [
+   5476
+  ],
+  "encoding": "cp932",
+  "jp": "あ、姉御ぉ…{br}も、もう許して…",
+  "en": "",
+  "max": 29,
+  "box": "dialogue",
+  "speaker": "MAM",
+  "voice": "S5-MAM-0019",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3bfa",
+  "offset": 36358,
+  "ptr": [
+   5498
+  ],
+  "encoding": "cp932",
+  "jp": "今日の稽古は一段と激しいな…{br}どうしたっていうんだ？",
+  "en": "",
+  "max": 51,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0040",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3c3a",
+  "offset": 36422,
+  "ptr": [
+   5520
+  ],
+  "encoding": "cp932",
+  "jp": "次ッ！一騎！来な！",
+  "en": "",
+  "max": 18,
+  "box": "dialogue",
+  "speaker": "SAK",
+  "voice": "S5-SAK-0012",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3c59",
+  "offset": 36453,
+  "ptr": [
+   5542
+  ],
+  "encoding": "cp932",
+  "jp": "お、俺！？",
+  "en": "",
+  "max": 10,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0041",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3c70",
+  "offset": 36476,
+  "ptr": [
+   5564
+  ],
+  "encoding": "cp932",
+  "jp": "モタモタするなっ！{br}でやぁああーっ！",
+  "en": "",
+  "max": 35,
+  "box": "dialogue",
+  "speaker": "SAK",
+  "voice": "S5-SAK-0013",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3ca0",
+  "offset": 36524,
+  "ptr": [
+   5586
+  ],
+  "encoding": "cp932",
+  "jp": "うわぁぁっ！？",
+  "en": "",
+  "max": 14,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0042",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3cbb",
+  "offset": 36551,
+  "ptr": [
+   5630
+  ],
+  "encoding": "cp932",
+  "jp": "わっ！？",
+  "en": "",
+  "max": 8,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0043",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3cd0",
+  "offset": 36572,
+  "ptr": [
+   5652
+  ],
+  "encoding": "cp932",
+  "jp": "まだまだぁ！",
+  "en": "",
+  "max": 12,
+  "box": "dialogue",
+  "speaker": "SAK",
+  "voice": "S5-SAK-0014",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3ce9",
+  "offset": 36597,
+  "ptr": [
+   5696
+  ],
+  "encoding": "cp932",
+  "jp": "うっ！",
+  "en": "",
+  "max": 6,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0044",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3cfc",
+  "offset": 36616,
+  "ptr": [
+   5718
+  ],
+  "encoding": "cp932",
+  "jp": "もういっちょ！",
+  "en": "",
+  "max": 14,
+  "box": "dialogue",
+  "speaker": "SAK",
+  "voice": "S5-SAK-0015",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3d17",
+  "offset": 36643,
+  "ptr": [
+   5762
+  ],
+  "encoding": "cp932",
+  "jp": "うわっ！",
+  "en": "",
+  "max": 8,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0045",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3d2c",
+  "offset": 36664,
+  "ptr": [
+   5784
+  ],
+  "encoding": "cp932",
+  "jp": "どうした！一騎！{br}もう降参か！？",
+  "en": "",
+  "max": 31,
+  "box": "dialogue",
+  "speaker": "SAK",
+  "voice": "S5-SAK-0016",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3d58",
+  "offset": 36708,
+  "ptr": [
+   5806
+  ],
+  "encoding": "cp932",
+  "jp": "も、もうダメだ…",
+  "en": "",
+  "max": 16,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0046",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3d75",
+  "offset": 36737,
+  "ptr": [
+   5828
+  ],
+  "encoding": "cp932",
+  "jp": "だらしないね！{br}どいつもこいつも！",
+  "en": "",
+  "max": 33,
+  "box": "dialogue",
+  "speaker": "SAK",
+  "voice": "S5-SAK-0017",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3da3",
+  "offset": 36783,
+  "ptr": [
+   5850
+  ],
+  "encoding": "cp932",
+  "jp": "…咲良、どうしたんだ？{br}今日はずいぶん荒れてないか？",
+  "en": "",
+  "max": 51,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0047",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3de3",
+  "offset": 36847,
+  "ptr": [
+   5872
+  ],
+  "encoding": "cp932",
+  "jp": "……なんでもないよ！",
+  "en": "",
+  "max": 20,
+  "box": "dialogue",
+  "speaker": "SAK",
+  "voice": "S5-SAK-0018",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3e05",
+  "offset": 36881,
+  "ptr": [
+   5898
+  ],
+  "encoding": "cp932",
+  "jp": "…どうしてフェストゥムでもない{br}相手と戦わなきゃならないの…？",
+  "en": "",
+  "max": 61,
+  "box": "dialogue",
+  "speaker": "SAK",
+  "voice": "#S5-SAK-0019",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3e50",
+  "offset": 36956,
+  "ptr": [
+   5920
+  ],
+  "encoding": "cp932",
+  "jp": "父さんの仇でもない相手と{br}戦ってるヒマなんかないのに！",
+  "en": "",
+  "max": 53,
+  "box": "dialogue",
+  "speaker": "SAK",
+  "voice": "#S5-SAK-0020",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3eb1",
+  "offset": 37053,
+  "ptr": [
+   6028
+  ],
+  "encoding": "cp932",
+  "jp": "！！",
+  "en": "",
+  "max": 4,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "#S5-KAZ-0048",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3ec2",
+  "offset": 37070,
+  "ptr": [
+   6038
+  ],
+  "encoding": "cp932",
+  "jp": "な、なんだ、今の…？{br}間違いなく誰かがいた！！",
+  "en": "",
+  "max": 45,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0049",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3efc",
+  "offset": 37128,
+  "ptr": [
+   6060
+  ],
+  "encoding": "cp932",
+  "jp": "こっちか？？",
+  "en": "",
+  "max": 12,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0050",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3f22",
+  "offset": 37166,
+  "ptr": [
+   6142
+  ],
+  "encoding": "cp932",
+  "jp": "いた！こっちか？？",
+  "en": "",
+  "max": 18,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0051",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3f41",
+  "offset": 37197,
+  "ptr": [
+   6194
+  ],
+  "encoding": "cp932",
+  "jp": "…見失ったか。{br}…あれ？",
+  "en": "",
+  "max": 23,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0052",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3f65",
+  "offset": 37233,
+  "ptr": [
+   6204
+  ],
+  "encoding": "cp932",
+  "jp": "こんなところに階段なんてあったっけ…？",
+  "en": "",
+  "max": 38,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0053",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3f98",
+  "offset": 37284,
+  "ptr": [
+   6248
+  ],
+  "encoding": "cp932",
+  "jp": "まだか？",
+  "en": "",
+  "max": 8,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0054",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3fad",
+  "offset": 37305,
+  "ptr": [
+   6268
+  ],
+  "encoding": "cp932",
+  "jp": "…ずいぶん長いな。",
+  "en": "",
+  "max": 18,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0055",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3fcc",
+  "offset": 37336,
+  "ptr": [
+   6312
+  ],
+  "encoding": "cp932",
+  "jp": "ここが終点か？{br}長い階段だったな…",
+  "en": "",
+  "max": 33,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0056",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_3ffa",
+  "offset": 37382,
+  "ptr": [
+   6334
+  ],
+  "encoding": "cp932",
+  "jp": "うわっ！！",
+  "en": "",
+  "max": 10,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0057",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_4011",
+  "offset": 37405,
+  "ptr": [
+   6378
+  ],
+  "encoding": "cp932",
+  "jp": "これは！？",
+  "en": "",
+  "max": 10,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0058",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_402f",
+  "offset": 37435,
+  "ptr": [
+   6446
+  ],
+  "encoding": "cp932",
+  "jp": "これは…何なんだ？{br}カプセルの中に人が…！？",
+  "en": "",
+  "max": 43,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0059",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_4067",
+  "offset": 37491,
+  "ptr": [
+   6456
+  ],
+  "encoding": "cp932",
+  "jp": "この中にいるのは…誰なんだ？",
+  "en": "",
+  "max": 28,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0060",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_4090",
+  "offset": 37532,
+  "ptr": [
+   6466
+  ],
+  "encoding": "cp932",
+  "jp": "この基地は一体どうなってるんだ…",
+  "en": "",
+  "max": 32,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "S5-KAZ-0061",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_40c6",
+  "offset": 37586,
+  "ptr": [
+   6514
+  ],
+  "encoding": "cp932",
+  "jp": "人類軍はグノーシスモデルという{br}機体を使っているわ。",
+  "en": "",
+  "max": 51,
+  "box": "dialogue",
+  "speaker": "YKI",
+  "voice": "S5-YKI-0007",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_4106",
+  "offset": 37650,
+  "ptr": [
+   6586
+  ],
+  "encoding": "cp932",
+  "jp": "性能はファフナーのほうが数段上よ。{br}だからといって油断はしないで。",
+  "en": "",
+  "max": 65,
+  "box": "dialogue",
+  "speaker": "YKI",
+  "voice": "S5-YKI-0008",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_4154",
+  "offset": 37728,
+  "ptr": [
+   6596
+  ],
+  "encoding": "cp932",
+  "jp": "外は台風による悪天候の状態にあるわ。",
+  "en": "",
+  "max": 36,
+  "box": "dialogue",
+  "speaker": "YKI",
+  "voice": "S5-YKI-0009",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_4185",
+  "offset": 37777,
+  "ptr": [
+   6660
+  ],
+  "encoding": "cp932",
+  "jp": "敵はこの悪天候にまぎれて{br}強襲をかけてくるでしょう。",
+  "en": "",
+  "max": 51,
+  "box": "dialogue",
+  "speaker": "YKI",
+  "voice": "S5-YKI-0010",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_41c5",
+  "offset": 37841,
+  "ptr": [
+   6732
+  ],
+  "encoding": "cp932",
+  "jp": "荒天の中で行動することになるわね。{br}思うように動けないかも知れないわ。",
+  "en": "",
+  "max": 69,
+  "box": "dialogue",
+  "speaker": "YKI",
+  "voice": "S5-YKI-0011",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_4217",
+  "offset": 37923,
+  "ptr": [
+   6826
+  ],
+  "encoding": "cp932",
+  "jp": "それから…小楯。{br}そのふざけたヘルメットを外しなさい。",
+  "en": "",
+  "max": 53,
+  "box": "dialogue",
+  "speaker": "YKI",
+  "voice": "S5-YKI-0012",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_4259",
+  "offset": 37989,
+  "ptr": [
+   6848
+  ],
+  "encoding": "cp932",
+  "jp": "それはできません！",
+  "en": "",
+  "max": 18,
+  "box": "dialogue",
+  "speaker": "MAM",
+  "voice": "S5-MAM-0015",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_4278",
+  "offset": 38020,
+  "ptr": [
+   6870
+  ],
+  "encoding": "cp932",
+  "jp": "外しなさい。",
+  "en": "",
+  "max": 12,
+  "box": "dialogue",
+  "speaker": "YKI",
+  "voice": "S5-YKI-0013",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_4291",
+  "offset": 38045,
+  "ptr": [
+   6892
+  ],
+  "encoding": "cp932",
+  "jp": "このメットは俺の心に燃える…",
+  "en": "",
+  "max": 28,
+  "box": "dialogue",
+  "speaker": "MAM",
+  "voice": "S5-MAM-0016",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_42ba",
+  "offset": 38086,
+  "ptr": [
+   6914
+  ],
+  "encoding": "cp932",
+  "jp": "３秒だけ待つわ。外しなさい。",
+  "en": "",
+  "max": 28,
+  "box": "dialogue",
+  "speaker": "YKI",
+  "voice": "S5-YKI-0014",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_42dd",
+  "offset": 38121,
+  "ptr": [
+   6936
+  ],
+  "encoding": "cp932",
+  "jp": "・",
+  "en": "",
+  "max": 2,
+  "box": "dialogue",
+  "speaker": "",
+  "voice": "empty",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_42e6",
+  "offset": 38130,
+  "ptr": [
+   6946
+  ],
+  "encoding": "cp932",
+  "jp": "・・",
+  "en": "",
+  "max": 4,
+  "box": "dialogue",
+  "speaker": "",
+  "voice": "empty",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_42f1",
+  "offset": 38141,
+  "ptr": [
+   6956
+  ],
+  "encoding": "cp932",
+  "jp": "・・・",
+  "en": "",
+  "max": 6,
+  "box": "dialogue",
+  "speaker": "",
+  "voice": "empty",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_4305",
+  "offset": 38161,
+  "ptr": [
+   6978
+  ],
+  "encoding": "cp932",
+  "jp": "はい…",
+  "en": "",
+  "max": 6,
+  "box": "dialogue",
+  "speaker": "MAM",
+  "voice": "#S5-MAM-0017",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_4318",
+  "offset": 38180,
+  "ptr": [
+   7000
+  ],
+  "encoding": "cp932",
+  "jp": "真壁。出撃よ。このおバカを{br}使うかどうかはあなたに任せるわ。",
+  "en": "",
+  "max": 59,
+  "box": "dialogue",
+  "speaker": "YKI",
+  "voice": "S5-YKI-0015",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_4374",
+  "offset": 38272,
+  "ptr": [
+   7042
+  ],
+  "encoding": "cp932",
+  "jp": "うおおおお！",
+  "en": "",
+  "max": 12,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "B1-KAZ-0015",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_438d",
+  "offset": 38297,
+  "ptr": [
+   7086
+  ],
+  "encoding": "cp932",
+  "jp": "落ち着け一騎！{br}ヤツはおまえを同化しようとしている！",
+  "en": "",
+  "max": 51,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B1-SOU-0043",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_43cd",
+  "offset": 38361,
+  "ptr": [
+   7100
+  ],
+  "encoding": "cp932",
+  "jp": "完全に同化される前にそいつから離れろ！",
+  "en": "",
+  "max": 38,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B1-SOU-0044",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_440d",
+  "offset": 38425,
+  "ptr": [
+   7142
+  ],
+  "encoding": "cp932",
+  "jp": "照準の中心に{br}敵が映っているな。",
+  "en": "",
+  "max": 31,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B2-SOU-0040",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_4439",
+  "offset": 38469,
+  "ptr": [
+   7156
+  ],
+  "encoding": "cp932",
+  "jp": "敵の移動先を{br}予測して照準を{br}合わせるんだ。",
+  "en": "",
+  "max": 42,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B2-SOU-0041",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_4464",
+  "offset": 38512,
+  "ptr": [
+   7182
+  ],
+  "encoding": "cp932",
+  "jp": "照準を敵に合わせて、○ボタンで発射。",
+  "en": "",
+  "max": 36,
+  "box": "tutorial",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_44a2",
+  "offset": 38574,
+  "ptr": [
+   7208
+  ],
+  "encoding": "cp932",
+  "jp": "敵を閉じ込めた！？",
+  "en": "",
+  "max": 18,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "B2-KAZ-0008",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_44c1",
+  "offset": 38605,
+  "ptr": [
+   7248
+  ],
+  "encoding": "cp932",
+  "jp": "一騎、今だ！{br}ノルンが足止めしている間に攻撃しろ！",
+  "en": "",
+  "max": 49,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B2-SOU-0008",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_44ff",
+  "offset": 38667,
+  "ptr": [
+   7288
+  ],
+  "encoding": "cp932",
+  "jp": "わかった！",
+  "en": "",
+  "max": 10,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "B2-KAZ-0009",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_4527",
+  "offset": 38707,
+  "ptr": [
+   7316
+  ],
+  "encoding": "cp932",
+  "jp": "マインブレードは{br}常に内蔵されている{br}接近戦用の武器だ。",
+  "en": "",
+  "max": 54,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B1-SOU-0047",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_456a",
+  "offset": 38774,
+  "ptr": [
+   7330
+  ],
+  "encoding": "cp932",
+  "jp": "相手を捉えて{br}攻撃する時は{br}同化に気をつけろ。",
+  "en": "",
+  "max": 44,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B1-SOU-0050",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_4597",
+  "offset": 38819,
+  "ptr": [
+   7358
+  ],
+  "encoding": "cp932",
+  "jp": "ロックオン状態で敵に近づいて{br}□ボタンを押すと敵をホールドします。",
+  "en": "",
+  "max": 65,
+  "box": "tutorial",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_45f4",
+  "offset": 38912,
+  "ptr": [
+   7384
+  ],
+  "encoding": "cp932",
+  "jp": "レールガンは電磁力{br}を使って弾丸を{br}撃ち出す射撃武器だ。",
+  "en": "",
+  "max": 54,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B1-SOU-0048",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_4637",
+  "offset": 38979,
+  "ptr": [
+   7398
+  ],
+  "encoding": "cp932",
+  "jp": "高速で威力も高いが{br}弾数は少ない。{br}落ち着いて狙え。",
+  "en": "",
+  "max": 50,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B1-SOU-0049",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_4689",
+  "offset": 39061,
+  "ptr": [
+   7426
+  ],
+  "encoding": "cp932",
+  "jp": "ドラゴントゥースは{br}望遠スコープを備え{br}た狙撃銃だ。",
+  "en": "",
+  "max": 50,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B2-SOU-0035",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_46c8",
+  "offset": 39124,
+  "ptr": [
+   7440
+  ],
+  "encoding": "cp932",
+  "jp": "高速で威力も高いが{br}弾数は少ない。",
+  "en": "",
+  "max": 33,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B2-SOU-0037",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_46f6",
+  "offset": 39170,
+  "ptr": [
+   7454
+  ],
+  "encoding": "cp932",
+  "jp": "狙撃体勢時は無防備{br}になる。敵が複数い{br}る時は気をつけろ。",
+  "en": "",
+  "max": 56,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B2-SOU-0038",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_4748",
+  "offset": 39252,
+  "ptr": [
+   7482
+  ],
+  "encoding": "cp932",
+  "jp": "ロングソードは{br}長い間合いを持つ{br}接近戦用の刀だ。",
+  "en": "",
+  "max": 48,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B2-SOU-0036",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_4785",
+  "offset": 39313,
+  "ptr": [
+   7496
+  ],
+  "encoding": "cp932",
+  "jp": "使い手の技術次第{br}で、強力な攻撃力{br}を発揮する。",
+  "en": "",
+  "max": 46,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B2-SOU-0039",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_47cd",
+  "offset": 39385,
+  "ptr": [
+   7524
+  ],
+  "encoding": "cp932",
+  "jp": "ピラムは伸縮性のあ{br}る刀身を持つ{br}接近戦用の武器だ。",
+  "en": "",
+  "max": 50,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B4-SOU-0050",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_480c",
+  "offset": 39448,
+  "ptr": [
+   7538
+  ],
+  "encoding": "cp932",
+  "jp": "突き刺した相手を{br}引き寄せる事が{br}できる。",
+  "en": "",
+  "max": 40,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B4-SOU-0051",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_4853",
+  "offset": 39519,
+  "ptr": [
+   7566
+  ],
+  "encoding": "cp932",
+  "jp": "ルガーランスは{br}敵を突き刺す{br}接近戦用の槍だ。",
+  "en": "",
+  "max": 44,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B3-SOU-0038",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_488c",
+  "offset": 39576,
+  "ptr": [
+   7580
+  ],
+  "encoding": "cp932",
+  "jp": "中心部にはプラズマ{br}を発射する機構を{br}備えている。",
+  "en": "",
+  "max": 48,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B3-SOU-0039",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_48d9",
+  "offset": 39653,
+  "ptr": [
+   7608
+  ],
+  "encoding": "cp932",
+  "jp": "デュランダルは{br}携帯性に優れた{br}小型の拳銃だ。",
+  "en": "",
+  "max": 44,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B3-SOU-0040",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_4912",
+  "offset": 39710,
+  "ptr": [
+   7622
+  ],
+  "encoding": "cp932",
+  "jp": "予備兵装として{br}開発されたものだ。{br}威力は期待するな。",
+  "en": "",
+  "max": 52,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B3-SOU-0041",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_4961",
+  "offset": 39789,
+  "ptr": [
+   7650
+  ],
+  "encoding": "cp932",
+  "jp": "ゲーグナーは自動で{br}エネルギーチャージ{br}される射撃武器だ。",
+  "en": "",
+  "max": 56,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B4-SOU-0052",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_49a6",
+  "offset": 39858,
+  "ptr": [
+   7664
+  ],
+  "encoding": "cp932",
+  "jp": "威力は低めだが{br}連射性が高く、{br}弾切れも無い。",
+  "en": "",
+  "max": 44,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B4-SOU-0053",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_49df",
+  "offset": 39915,
+  "ptr": [
+   7678
+  ],
+  "encoding": "cp932",
+  "jp": "全てのエネルギーを{br}一度に集約して放つ{br}事も可能だ。",
+  "en": "",
+  "max": 50,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B4-SOU-0055",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_4a2d",
+  "offset": 39993,
+  "ptr": [
+   7706
+  ],
+  "encoding": "cp932",
+  "jp": "ガルム-44は通常弾{br}の他に誘導ミサイル{br}を備えた突撃銃だ。",
+  "en": "",
+  "max": 55,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B4-SOU-0054",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_4a71",
+  "offset": 40061,
+  "ptr": [
+   7720
+  ],
+  "encoding": "cp932",
+  "jp": "ミサイルは弾数が{br}少ない。無駄撃ちに{br}気をつけろ。",
+  "en": "",
+  "max": 48,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B4-SOU-0056",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_4aa2",
+  "offset": 40110,
+  "ptr": [
+   7748
+  ],
+  "encoding": "cp932",
+  "jp": "○ボタンで通常弾を、{br}□ボタンで誘導ミサイルを撃ちます。",
+  "en": "",
+  "max": 55,
+  "box": "tutorial",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_4af7",
+  "offset": 40195,
+  "ptr": [
+   7774
+  ],
+  "encoding": "cp932",
+  "jp": "スコーピオンは{br}連射性能の高い{br}サブマシンガンだ。",
+  "en": "",
+  "max": 48,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B10-SOU-0042",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_4b35",
+  "offset": 40257,
+  "ptr": [
+   7788
+  ],
+  "encoding": "cp932",
+  "jp": "弾の消費が早いから{br}残弾数には{br}気をつけろ。",
+  "en": "",
+  "max": 42,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B10-SOU-0043",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_4b80",
+  "offset": 40332,
+  "ptr": [
+   7816
+  ],
+  "encoding": "cp932",
+  "jp": "プラズマライフルは{br}２種類のプラズマ弾{br}を発射可能な銃だ。",
+  "en": "",
+  "max": 56,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B10-SOU-0044",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_4bc6",
+  "offset": 40402,
+  "ptr": [
+   7830
+  ],
+  "encoding": "cp932",
+  "jp": "特殊弾の方はエネル{br}ギー消費を多くして{br}威力を高めている。",
+  "en": "",
+  "max": 56,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B10-SOU-0045",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_4bff",
+  "offset": 40459,
+  "ptr": [
+   7858
+  ],
+  "encoding": "cp932",
+  "jp": "○ボタンで球状のプラズマを、{br}□ボタンで長めのプラズマを発射します。",
+  "en": "",
+  "max": 67,
+  "box": "tutorial",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_4c61",
+  "offset": 40557,
+  "ptr": [
+   7884
+  ],
+  "encoding": "cp932",
+  "jp": "次元砲は、{br}まだ研究段階にある{br}試作武器だ。",
+  "en": "",
+  "max": 42,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B14-SOU-0046",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_4c99",
+  "offset": 40613,
+  "ptr": [
+   7898
+  ],
+  "encoding": "cp932",
+  "jp": "一発の発射で砲身が{br}崩壊してしまう。{br}よく狙って撃て。",
+  "en": "",
+  "max": 52,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B14-SOU-0047",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_4ce8",
+  "offset": 40692,
+  "ptr": [
+   7948
+  ],
+  "encoding": "cp932",
+  "jp": "遠見を敵の攻撃に{br}回せないか。",
+  "en": "",
+  "max": 29,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "FC-KAZ-01",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_4d10",
+  "offset": 40732,
+  "ptr": [
+   7974
+  ],
+  "encoding": "cp932",
+  "jp": "マークジーベン、{br}敵の攻撃に移れ。",
+  "en": "",
+  "max": 33,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "FC-SOU-01",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_4d3c",
+  "offset": 40776,
+  "ptr": [
+   8000
+  ],
+  "encoding": "cp932",
+  "jp": "わかった！",
+  "en": "",
+  "max": 10,
+  "box": "battle_text",
+  "speaker": "MYA",
+  "voice": "FT-MYA-01",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_4d51",
+  "offset": 40797,
+  "ptr": [
+   8032
+  ],
+  "encoding": "cp932",
+  "jp": "遠見を敵の攻撃に{br}向わせてくれ。",
+  "en": "",
+  "max": 31,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "FC-KAZ-02",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_4d7b",
+  "offset": 40839,
+  "ptr": [
+   8058
+  ],
+  "encoding": "cp932",
+  "jp": "マークジーベン、{br}攻撃態勢に移れ。",
+  "en": "",
+  "max": 33,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "FC-SOU-02",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_4da7",
+  "offset": 40883,
+  "ptr": [
+   8084
+  ],
+  "encoding": "cp932",
+  "jp": "任せて！",
+  "en": "",
+  "max": 8,
+  "box": "battle_text",
+  "speaker": "MYA",
+  "voice": "FT-MYA-02",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_4dca",
+  "offset": 40918,
+  "ptr": [
+   8136
+  ],
+  "encoding": "cp932",
+  "jp": "敵を一気に{br}片付けるぞ。",
+  "en": "",
+  "max": 23,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "FC-KAZ-03",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_4dec",
+  "offset": 40952,
+  "ptr": [
+   8162
+  ],
+  "encoding": "cp932",
+  "jp": "マークジーベン、{br}全力で敵を{br}攻撃しろ。",
+  "en": "",
+  "max": 38,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "FC-SOU-03",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_4e1d",
+  "offset": 41001,
+  "ptr": [
+   8188
+  ],
+  "encoding": "cp932",
+  "jp": "わかった！",
+  "en": "",
+  "max": 10,
+  "box": "battle_text",
+  "speaker": "MYA",
+  "voice": "FT-MYA-03",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_4e32",
+  "offset": 41022,
+  "ptr": [
+   8220
+  ],
+  "encoding": "cp932",
+  "jp": "一気に{br}畳み掛けるぞ！",
+  "en": "",
+  "max": 21,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "FC-KAZ-04",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_4e52",
+  "offset": 41054,
+  "ptr": [
+   8246
+  ],
+  "encoding": "cp932",
+  "jp": "マークジーベン、{br}全力で敵に向かえ！",
+  "en": "",
+  "max": 35,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "FC-SOU-04",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_4e80",
+  "offset": 41100,
+  "ptr": [
+   8272
+  ],
+  "encoding": "cp932",
+  "jp": "了解！！",
+  "en": "",
+  "max": 8,
+  "box": "battle_text",
+  "speaker": "MYA",
+  "voice": "FT-MYA-04",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_4ea1",
+  "offset": 41133,
+  "ptr": [
+   8324
+  ],
+  "encoding": "cp932",
+  "jp": "一人ではさばき{br}きれないな。",
+  "en": "",
+  "max": 27,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "FC-KAZ-05",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_4ec7",
+  "offset": 41171,
+  "ptr": [
+   8350
+  ],
+  "encoding": "cp932",
+  "jp": "遠見、一騎の{br}援護に回れ。",
+  "en": "",
+  "max": 25,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "FC-SOU-05",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_4eeb",
+  "offset": 41207,
+  "ptr": [
+   8376
+  ],
+  "encoding": "cp932",
+  "jp": "一騎くん、{br}今行くよ！",
+  "en": "",
+  "max": 21,
+  "box": "battle_text",
+  "speaker": "MYA",
+  "voice": "FT-MYA-05",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_4f0b",
+  "offset": 41239,
+  "ptr": [
+   8408
+  ],
+  "encoding": "cp932",
+  "jp": "遠見の手助けが{br}必要だ。",
+  "en": "",
+  "max": 23,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "FC-KAZ-06",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_4f2d",
+  "offset": 41273,
+  "ptr": [
+   8434
+  ],
+  "encoding": "cp932",
+  "jp": "遠見、一騎の{br}援護に当たれ。",
+  "en": "",
+  "max": 27,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "FC-SOU-06",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_4f53",
+  "offset": 41311,
+  "ptr": [
+   8460
+  ],
+  "encoding": "cp932",
+  "jp": "一騎くん、{br}よろしく！",
+  "en": "",
+  "max": 21,
+  "box": "battle_text",
+  "speaker": "MYA",
+  "voice": "FT-MYA-06",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_4f83",
+  "offset": 41359,
+  "ptr": [
+   8512
+  ],
+  "encoding": "cp932",
+  "jp": "遠見を敵に{br}近づけないでくれ。",
+  "en": "",
+  "max": 29,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "FC-KAZ-07",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_4fab",
+  "offset": 41399,
+  "ptr": [
+   8538
+  ],
+  "encoding": "cp932",
+  "jp": "マークジーベン、{br}回避行動に移れ。",
+  "en": "",
+  "max": 33,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "FC-SOU-07",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_4fd7",
+  "offset": 41443,
+  "ptr": [
+   8564
+  ],
+  "encoding": "cp932",
+  "jp": "少し下がってる。",
+  "en": "",
+  "max": 16,
+  "box": "battle_text",
+  "speaker": "MYA",
+  "voice": "FT-MYA-07",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_4ff2",
+  "offset": 41470,
+  "ptr": [
+   8596
+  ],
+  "encoding": "cp932",
+  "jp": "遠見に敵を{br}回避するよう{br}伝えてくれ。",
+  "en": "",
+  "max": 36,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "FC-KAZ-08",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5021",
+  "offset": 41517,
+  "ptr": [
+   8622
+  ],
+  "encoding": "cp932",
+  "jp": "マークジーベン、{br}敵を回避するんだ。",
+  "en": "",
+  "max": 35,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "FC-SOU-08",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_504f",
+  "offset": 41563,
+  "ptr": [
+   8648
+  ],
+  "encoding": "cp932",
+  "jp": "そうする！",
+  "en": "",
+  "max": 10,
+  "box": "battle_text",
+  "speaker": "MYA",
+  "voice": "FT-MYA-08",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5072",
+  "offset": 41598,
+  "ptr": [
+   8700
+  ],
+  "encoding": "cp932",
+  "jp": "遠見をそこで{br}待機させてくれ。",
+  "en": "",
+  "max": 29,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "FC-KAZ-09",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_509a",
+  "offset": 41638,
+  "ptr": [
+   8726
+  ],
+  "encoding": "cp932",
+  "jp": "マークジーベン、{br}その場で待機だ。",
+  "en": "",
+  "max": 33,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "FC-SOU-09",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_50c6",
+  "offset": 41682,
+  "ptr": [
+   8752
+  ],
+  "encoding": "cp932",
+  "jp": "ここで迎え{br}撃つのね。",
+  "en": "",
+  "max": 21,
+  "box": "battle_text",
+  "speaker": "MYA",
+  "voice": "FT-MYA-09",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_50e6",
+  "offset": 41714,
+  "ptr": [
+   8784
+  ],
+  "encoding": "cp932",
+  "jp": "遠見はその場で{br}待機してくれ！",
+  "en": "",
+  "max": 29,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "FC-KAZ-10",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_510e",
+  "offset": 41754,
+  "ptr": [
+   8810
+  ],
+  "encoding": "cp932",
+  "jp": "マークジーベン、{br}待機していろ。",
+  "en": "",
+  "max": 31,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "FC-SOU-10",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5138",
+  "offset": 41796,
+  "ptr": [
+   8836
+  ],
+  "encoding": "cp932",
+  "jp": "ここは任せて！",
+  "en": "",
+  "max": 14,
+  "box": "battle_text",
+  "speaker": "MYA",
+  "voice": "FT-MYA-10",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5161",
+  "offset": 41837,
+  "ptr": [
+   8888
+  ],
+  "encoding": "cp932",
+  "jp": "甲洋を敵の攻撃に{br}回せないか。",
+  "en": "",
+  "max": 29,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "FC-KAZ-21",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5189",
+  "offset": 41877,
+  "ptr": [
+   8914
+  ],
+  "encoding": "cp932",
+  "jp": "マークフィアー、{br}敵の攻撃に移れ。",
+  "en": "",
+  "max": 33,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "FC-SOU-21",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_51b5",
+  "offset": 41921,
+  "ptr": [
+   8940
+  ],
+  "encoding": "cp932",
+  "jp": "わかった！",
+  "en": "",
+  "max": 10,
+  "box": "battle_text",
+  "speaker": "KOU",
+  "voice": "FT-KOU-01",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_51ca",
+  "offset": 41942,
+  "ptr": [
+   8972
+  ],
+  "encoding": "cp932",
+  "jp": "甲洋を敵の攻撃に{br}向わせてくれ。",
+  "en": "",
+  "max": 31,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "FC-KAZ-22",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_51f4",
+  "offset": 41984,
+  "ptr": [
+   8998
+  ],
+  "encoding": "cp932",
+  "jp": "マークフィアー、{br}攻撃態勢に移れ。",
+  "en": "",
+  "max": 33,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "FC-SOU-22",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5220",
+  "offset": 42028,
+  "ptr": [
+   9024
+  ],
+  "encoding": "cp932",
+  "jp": "よし、攻撃だな。",
+  "en": "",
+  "max": 16,
+  "box": "battle_text",
+  "speaker": "KOU",
+  "voice": "FT-KOU-02",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_524b",
+  "offset": 42071,
+  "ptr": [
+   9076
+  ],
+  "encoding": "cp932",
+  "jp": "敵を一気に{br}片付けるぞ。",
+  "en": "",
+  "max": 23,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "FC-KAZ-23",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_526d",
+  "offset": 42105,
+  "ptr": [
+   9102
+  ],
+  "encoding": "cp932",
+  "jp": "マークフィアー、{br}全力で敵を{br}攻撃しろ。",
+  "en": "",
+  "max": 38,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "FC-SOU-23",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_529e",
+  "offset": 42154,
+  "ptr": [
+   9128
+  ],
+  "encoding": "cp932",
+  "jp": "わかった！",
+  "en": "",
+  "max": 10,
+  "box": "battle_text",
+  "speaker": "KOU",
+  "voice": "FT-KOU-03",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_52b3",
+  "offset": 42175,
+  "ptr": [
+   9160
+  ],
+  "encoding": "cp932",
+  "jp": "一気に{br}畳み掛けるぞ！",
+  "en": "",
+  "max": 21,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "FC-KAZ-24",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_52d3",
+  "offset": 42207,
+  "ptr": [
+   9186
+  ],
+  "encoding": "cp932",
+  "jp": "マークフィアー、{br}全力で敵に向かえ！",
+  "en": "",
+  "max": 35,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "FC-SOU-24",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5301",
+  "offset": 42253,
+  "ptr": [
+   9212
+  ],
+  "encoding": "cp932",
+  "jp": "よーし、行くぞ！",
+  "en": "",
+  "max": 16,
+  "box": "battle_text",
+  "speaker": "KOU",
+  "voice": "FT-KOU-04",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_532a",
+  "offset": 42294,
+  "ptr": [
+   9264
+  ],
+  "encoding": "cp932",
+  "jp": "一人ではさばき{br}きれないな。",
+  "en": "",
+  "max": 27,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "FC-KAZ-25",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5350",
+  "offset": 42332,
+  "ptr": [
+   9290
+  ],
+  "encoding": "cp932",
+  "jp": "甲洋、一騎の{br}援護に回れ。",
+  "en": "",
+  "max": 25,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "FC-SOU-25",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5374",
+  "offset": 42368,
+  "ptr": [
+   9316
+  ],
+  "encoding": "cp932",
+  "jp": "わかった。{br}そっちだな。",
+  "en": "",
+  "max": 23,
+  "box": "battle_text",
+  "speaker": "KOU",
+  "voice": "FT-KOU-05",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5396",
+  "offset": 42402,
+  "ptr": [
+   9348
+  ],
+  "encoding": "cp932",
+  "jp": "甲洋の手助けが{br}必要だ。",
+  "en": "",
+  "max": 23,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "FC-KAZ-26",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_53b8",
+  "offset": 42436,
+  "ptr": [
+   9374
+  ],
+  "encoding": "cp932",
+  "jp": "甲洋、一騎の{br}援護に当たれ。",
+  "en": "",
+  "max": 27,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "FC-SOU-26",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_53de",
+  "offset": 42474,
+  "ptr": [
+   9400
+  ],
+  "encoding": "cp932",
+  "jp": "よし、今行く。",
+  "en": "",
+  "max": 14,
+  "box": "battle_text",
+  "speaker": "KOU",
+  "voice": "FT-KOU-06",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5407",
+  "offset": 42515,
+  "ptr": [
+   9452
+  ],
+  "encoding": "cp932",
+  "jp": "甲洋を敵に{br}近づけないでくれ。",
+  "en": "",
+  "max": 29,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "FC-KAZ-27",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_542f",
+  "offset": 42555,
+  "ptr": [
+   9478
+  ],
+  "encoding": "cp932",
+  "jp": "マークフィアー、{br}回避行動に移れ。",
+  "en": "",
+  "max": 33,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "FC-SOU-27",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_545b",
+  "offset": 42599,
+  "ptr": [
+   9504
+  ],
+  "encoding": "cp932",
+  "jp": "少し下がってるよ。",
+  "en": "",
+  "max": 18,
+  "box": "battle_text",
+  "speaker": "KOU",
+  "voice": "FT-KOU-07",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5478",
+  "offset": 42628,
+  "ptr": [
+   9536
+  ],
+  "encoding": "cp932",
+  "jp": "甲洋に敵を{br}回避するよう{br}伝えてくれ。",
+  "en": "",
+  "max": 36,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "FC-KAZ-28",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_54a7",
+  "offset": 42675,
+  "ptr": [
+   9562
+  ],
+  "encoding": "cp932",
+  "jp": "マークフィアー、{br}敵を回避するんだ。",
+  "en": "",
+  "max": 35,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "FC-SOU-28",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_54d5",
+  "offset": 42721,
+  "ptr": [
+   9588
+  ],
+  "encoding": "cp932",
+  "jp": "そうするよ。",
+  "en": "",
+  "max": 12,
+  "box": "battle_text",
+  "speaker": "KOU",
+  "voice": "FT-KOU-08",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_54fa",
+  "offset": 42758,
+  "ptr": [
+   9640
+  ],
+  "encoding": "cp932",
+  "jp": "甲洋をそこで{br}待機させてくれ。",
+  "en": "",
+  "max": 29,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "FC-KAZ-29",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5522",
+  "offset": 42798,
+  "ptr": [
+   9666
+  ],
+  "encoding": "cp932",
+  "jp": "マークフィアー、{br}その場で待機だ。",
+  "en": "",
+  "max": 33,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "FC-SOU-29",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_554e",
+  "offset": 42842,
+  "ptr": [
+   9692
+  ],
+  "encoding": "cp932",
+  "jp": "ここでいいんだな。",
+  "en": "",
+  "max": 18,
+  "box": "battle_text",
+  "speaker": "KOU",
+  "voice": "FT-KOU-09",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_556b",
+  "offset": 42871,
+  "ptr": [
+   9724
+  ],
+  "encoding": "cp932",
+  "jp": "甲洋はその場で{br}待機してくれ！",
+  "en": "",
+  "max": 29,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "FC-KAZ-30",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5593",
+  "offset": 42911,
+  "ptr": [
+   9750
+  ],
+  "encoding": "cp932",
+  "jp": "マークフィアー、{br}待機していろ。",
+  "en": "",
+  "max": 31,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "FC-SOU-30",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_55bd",
+  "offset": 42953,
+  "ptr": [
+   9776
+  ],
+  "encoding": "cp932",
+  "jp": "よし、わかった。",
+  "en": "",
+  "max": 16,
+  "box": "battle_text",
+  "speaker": "KOU",
+  "voice": "FT-KOU-10",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_55ea",
+  "offset": 42998,
+  "ptr": [
+   9828
+  ],
+  "encoding": "cp932",
+  "jp": "咲良を敵の攻撃に{br}回せないか。",
+  "en": "",
+  "max": 29,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "FC-KAZ-51",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5612",
+  "offset": 43038,
+  "ptr": [
+   9854
+  ],
+  "encoding": "cp932",
+  "jp": "マークドライ、{br}敵の攻撃に移れ。",
+  "en": "",
+  "max": 31,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "FC-SOU-51",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_563c",
+  "offset": 43080,
+  "ptr": [
+   9880
+  ],
+  "encoding": "cp932",
+  "jp": "わかったわ！",
+  "en": "",
+  "max": 12,
+  "box": "battle_text",
+  "speaker": "SAK",
+  "voice": "FT-SAK-01",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5653",
+  "offset": 43103,
+  "ptr": [
+   9912
+  ],
+  "encoding": "cp932",
+  "jp": "咲良を敵の攻撃に{br}向わせてくれ。",
+  "en": "",
+  "max": 31,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "FC-KAZ-52",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_567d",
+  "offset": 43145,
+  "ptr": [
+   9938
+  ],
+  "encoding": "cp932",
+  "jp": "マークドライ、{br}攻撃態勢に移れ。",
+  "en": "",
+  "max": 31,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "FC-SOU-52",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_56a7",
+  "offset": 43187,
+  "ptr": [
+   9964
+  ],
+  "encoding": "cp932",
+  "jp": "任せて！",
+  "en": "",
+  "max": 8,
+  "box": "battle_text",
+  "speaker": "SAK",
+  "voice": "FT-SAK-02",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_56cc",
+  "offset": 43224,
+  "ptr": [
+   10016
+  ],
+  "encoding": "cp932",
+  "jp": "敵を一気に{br}片付けるぞ。",
+  "en": "",
+  "max": 23,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "FC-KAZ-53",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_56ee",
+  "offset": 43258,
+  "ptr": [
+   10042
+  ],
+  "encoding": "cp932",
+  "jp": "マークドライ、{br}全力で敵を{br}攻撃しろ。",
+  "en": "",
+  "max": 36,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "FC-SOU-53",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_571d",
+  "offset": 43305,
+  "ptr": [
+   10068
+  ],
+  "encoding": "cp932",
+  "jp": "行くわよ！",
+  "en": "",
+  "max": 10,
+  "box": "battle_text",
+  "speaker": "SAK",
+  "voice": "FT-SAK-03",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5732",
+  "offset": 43326,
+  "ptr": [
+   10100
+  ],
+  "encoding": "cp932",
+  "jp": "一気に{br}畳み掛けるぞ！",
+  "en": "",
+  "max": 21,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "FC-KAZ-54",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5752",
+  "offset": 43358,
+  "ptr": [
+   10126
+  ],
+  "encoding": "cp932",
+  "jp": "マークドライ、{br}全力で敵に向かえ！",
+  "en": "",
+  "max": 33,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "FC-SOU-54",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_577e",
+  "offset": 43402,
+  "ptr": [
+   10152
+  ],
+  "encoding": "cp932",
+  "jp": "わかったわ！",
+  "en": "",
+  "max": 12,
+  "box": "battle_text",
+  "speaker": "SAK",
+  "voice": "FT-SAK-04",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_57a5",
+  "offset": 43441,
+  "ptr": [
+   10204
+  ],
+  "encoding": "cp932",
+  "jp": "一人ではさばき{br}きれないな。",
+  "en": "",
+  "max": 27,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "FC-KAZ-55",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_57cb",
+  "offset": 43479,
+  "ptr": [
+   10230
+  ],
+  "encoding": "cp932",
+  "jp": "要、一騎の{br}援護に回れ。",
+  "en": "",
+  "max": 23,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "FC-SOU-55",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_57ed",
+  "offset": 43513,
+  "ptr": [
+   10256
+  ],
+  "encoding": "cp932",
+  "jp": "なにやってんのよ、{br}一騎！",
+  "en": "",
+  "max": 25,
+  "box": "battle_text",
+  "speaker": "SAK",
+  "voice": "FT-SAK-05",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5811",
+  "offset": 43549,
+  "ptr": [
+   10288
+  ],
+  "encoding": "cp932",
+  "jp": "総士、咲良の{br}手助けが必要だ。",
+  "en": "",
+  "max": 29,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "FC-KAZ-56",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5839",
+  "offset": 43589,
+  "ptr": [
+   10314
+  ],
+  "encoding": "cp932",
+  "jp": "要、一騎の{br}援護に当たれ。",
+  "en": "",
+  "max": 25,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "FC-SOU-56",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_585d",
+  "offset": 43625,
+  "ptr": [
+   10340
+  ],
+  "encoding": "cp932",
+  "jp": "情けないわね、{br}一騎！",
+  "en": "",
+  "max": 21,
+  "box": "battle_text",
+  "speaker": "SAK",
+  "voice": "FT-SAK-06",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_588f",
+  "offset": 43675,
+  "ptr": [
+   10392
+  ],
+  "encoding": "cp932",
+  "jp": "咲良を敵に{br}近づけないでくれ。",
+  "en": "",
+  "max": 29,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "FC-KAZ-57",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_58b7",
+  "offset": 43715,
+  "ptr": [
+   10418
+  ],
+  "encoding": "cp932",
+  "jp": "マークドライ、{br}回避行動に移れ。",
+  "en": "",
+  "max": 31,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "FC-SOU-57",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_58e1",
+  "offset": 43757,
+  "ptr": [
+   10444
+  ],
+  "encoding": "cp932",
+  "jp": "仕方ないわね。",
+  "en": "",
+  "max": 14,
+  "box": "battle_text",
+  "speaker": "SAK",
+  "voice": "FT-SAK-07",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_58fa",
+  "offset": 43782,
+  "ptr": [
+   10476
+  ],
+  "encoding": "cp932",
+  "jp": "咲良に敵を{br}回避するよう{br}伝えてくれ。",
+  "en": "",
+  "max": 36,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "FC-KAZ-58",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5929",
+  "offset": 43829,
+  "ptr": [
+   10502
+  ],
+  "encoding": "cp932",
+  "jp": "マークドライ、{br}敵を回避するんだ。",
+  "en": "",
+  "max": 33,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "FC-SOU-58",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5955",
+  "offset": 43873,
+  "ptr": [
+   10528
+  ],
+  "encoding": "cp932",
+  "jp": "少し下がるわ。",
+  "en": "",
+  "max": 14,
+  "box": "battle_text",
+  "speaker": "SAK",
+  "voice": "FT-SAK-08",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_597e",
+  "offset": 43914,
+  "ptr": [
+   10584
+  ],
+  "encoding": "cp932",
+  "jp": "咲良をそこで{br}待機させてくれ。",
+  "en": "",
+  "max": 29,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "FC-KAZ-59",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_59a6",
+  "offset": 43954,
+  "ptr": [
+   10610
+  ],
+  "encoding": "cp932",
+  "jp": "マークドライ、{br}その場で待機だ。",
+  "en": "",
+  "max": 31,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "FC-SOU-59",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_59d0",
+  "offset": 43996,
+  "ptr": [
+   10636
+  ],
+  "encoding": "cp932",
+  "jp": "ここで敵を{br}迎え撃つのね！",
+  "en": "",
+  "max": 25,
+  "box": "battle_text",
+  "speaker": "SAK",
+  "voice": "FT-SAK-09",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_59f4",
+  "offset": 44032,
+  "ptr": [
+   10668
+  ],
+  "encoding": "cp932",
+  "jp": "咲良はその場で{br}待機してくれ！",
+  "en": "",
+  "max": 29,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "FC-KAZ-60",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5a1c",
+  "offset": 44072,
+  "ptr": [
+   10694
+  ],
+  "encoding": "cp932",
+  "jp": "マークドライ、{br}待機していろ。",
+  "en": "",
+  "max": 29,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "FC-SOU-60",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5a44",
+  "offset": 44112,
+  "ptr": [
+   10720
+  ],
+  "encoding": "cp932",
+  "jp": "ここは任せな！",
+  "en": "",
+  "max": 14,
+  "box": "battle_text",
+  "speaker": "SAK",
+  "voice": "FT-SAK-10",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5a6f",
+  "offset": 44155,
+  "ptr": [
+   10776
+  ],
+  "encoding": "cp932",
+  "jp": "衛を敵の攻撃に{br}回せないか。",
+  "en": "",
+  "max": 27,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "FC-KAZ-41",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5a95",
+  "offset": 44193,
+  "ptr": [
+   10802
+  ],
+  "encoding": "cp932",
+  "jp": "マークフュンフ、{br}敵の攻撃に移れ。",
+  "en": "",
+  "max": 33,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "FC-SOU-41",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5ac1",
+  "offset": 44237,
+  "ptr": [
+   10828
+  ],
+  "encoding": "cp932",
+  "jp": "了解！",
+  "en": "",
+  "max": 6,
+  "box": "battle_text",
+  "speaker": "MAM",
+  "voice": "FT-MAM-01",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5ad2",
+  "offset": 44254,
+  "ptr": [
+   10860
+  ],
+  "encoding": "cp932",
+  "jp": "衛を敵の攻撃に{br}向わせてくれ。",
+  "en": "",
+  "max": 29,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "FC-KAZ-42",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5afa",
+  "offset": 44294,
+  "ptr": [
+   10886
+  ],
+  "encoding": "cp932",
+  "jp": "マークフュンフ、{br}攻撃態勢に移れ。",
+  "en": "",
+  "max": 33,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "FC-SOU-42",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5b26",
+  "offset": 44338,
+  "ptr": [
+   10912
+  ],
+  "encoding": "cp932",
+  "jp": "おう！任せろ！",
+  "en": "",
+  "max": 14,
+  "box": "battle_text",
+  "speaker": "MAM",
+  "voice": "FT-MAM-02",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5b51",
+  "offset": 44381,
+  "ptr": [
+   10964
+  ],
+  "encoding": "cp932",
+  "jp": "敵を一気に{br}片付けるぞ。",
+  "en": "",
+  "max": 23,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "FC-KAZ-43",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5b73",
+  "offset": 44415,
+  "ptr": [
+   10990
+  ],
+  "encoding": "cp932",
+  "jp": "マークフュンフ、{br}全力で敵を{br}攻撃しろ。",
+  "en": "",
+  "max": 38,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "FC-SOU-43",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5ba4",
+  "offset": 44464,
+  "ptr": [
+   11016
+  ],
+  "encoding": "cp932",
+  "jp": "了解！{br}フルパワーで{br}いくぜ！",
+  "en": "",
+  "max": 28,
+  "box": "battle_text",
+  "speaker": "MAM",
+  "voice": "FT-MAM-03",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5bcb",
+  "offset": 44503,
+  "ptr": [
+   11048
+  ],
+  "encoding": "cp932",
+  "jp": "一気に{br}畳み掛けるぞ！",
+  "en": "",
+  "max": 21,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "FC-KAZ-44",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5beb",
+  "offset": 44535,
+  "ptr": [
+   11074
+  ],
+  "encoding": "cp932",
+  "jp": "マークフュンフ、{br}全力で敵に向かえ！",
+  "en": "",
+  "max": 35,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "FC-SOU-44",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5c19",
+  "offset": 44581,
+  "ptr": [
+   11100
+  ],
+  "encoding": "cp932",
+  "jp": "おうよ！{br}力の限り戦うぜ！",
+  "en": "",
+  "max": 25,
+  "box": "battle_text",
+  "speaker": "MAM",
+  "voice": "FT-MAM-04",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5c4d",
+  "offset": 44633,
+  "ptr": [
+   11152
+  ],
+  "encoding": "cp932",
+  "jp": "一人ではさばき{br}きれないな。",
+  "en": "",
+  "max": 27,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "FC-KAZ-45",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5c73",
+  "offset": 44671,
+  "ptr": [
+   11178
+  ],
+  "encoding": "cp932",
+  "jp": "衛、一騎の{br}援護に回れ。",
+  "en": "",
+  "max": 23,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "FC-SOU-45",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5c95",
+  "offset": 44705,
+  "ptr": [
+   11204
+  ],
+  "encoding": "cp932",
+  "jp": "今行くぜ、一騎！",
+  "en": "",
+  "max": 16,
+  "box": "battle_text",
+  "speaker": "MAM",
+  "voice": "FT-MAM-05",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5cb0",
+  "offset": 44732,
+  "ptr": [
+   11236
+  ],
+  "encoding": "cp932",
+  "jp": "総士、衛の手助けが{br}必要だ。",
+  "en": "",
+  "max": 27,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "FC-KAZ-46",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5cd6",
+  "offset": 44770,
+  "ptr": [
+   11262
+  ],
+  "encoding": "cp932",
+  "jp": "衛、一騎の{br}援護に当たれ。",
+  "en": "",
+  "max": 25,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "FC-SOU-46",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5cfa",
+  "offset": 44806,
+  "ptr": [
+   11288
+  ],
+  "encoding": "cp932",
+  "jp": "わかった！一騎、{br}助太刀するぜ！",
+  "en": "",
+  "max": 31,
+  "box": "battle_text",
+  "speaker": "MAM",
+  "voice": "FT-MAM-06",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5d36",
+  "offset": 44866,
+  "ptr": [
+   11340
+  ],
+  "encoding": "cp932",
+  "jp": "衛を敵に{br}近づけないでくれ。",
+  "en": "",
+  "max": 27,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "FC-KAZ-47",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5d5c",
+  "offset": 44904,
+  "ptr": [
+   11366
+  ],
+  "encoding": "cp932",
+  "jp": "マークフュンフ、{br}回避行動に移れ。",
+  "en": "",
+  "max": 33,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "FC-SOU-47",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5d88",
+  "offset": 44948,
+  "ptr": [
+   11392
+  ],
+  "encoding": "cp932",
+  "jp": "くっ、ひとまず{br}引き下がるか！",
+  "en": "",
+  "max": 29,
+  "box": "battle_text",
+  "speaker": "MAM",
+  "voice": "FT-MAM-07",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5db0",
+  "offset": 44988,
+  "ptr": [
+   11424
+  ],
+  "encoding": "cp932",
+  "jp": "衛に敵を{br}回避するよう{br}伝えてくれ。",
+  "en": "",
+  "max": 34,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "FC-KAZ-48",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5ddd",
+  "offset": 45033,
+  "ptr": [
+   11450
+  ],
+  "encoding": "cp932",
+  "jp": "マークフュンフ、{br}敵を回避するんだ。",
+  "en": "",
+  "max": 35,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "FC-SOU-48",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5e0b",
+  "offset": 45079,
+  "ptr": [
+   11476
+  ],
+  "encoding": "cp932",
+  "jp": "そうだな！{br}少し身を引くぜ！",
+  "en": "",
+  "max": 27,
+  "box": "battle_text",
+  "speaker": "MAM",
+  "voice": "FT-MAM-08",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5e41",
+  "offset": 45133,
+  "ptr": [
+   11528
+  ],
+  "encoding": "cp932",
+  "jp": "総士。衛をそこで{br}待機させてくれ。",
+  "en": "",
+  "max": 33,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "FC-KAZ-49",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5e6d",
+  "offset": 45177,
+  "ptr": [
+   11554
+  ],
+  "encoding": "cp932",
+  "jp": "マークフュンフ、{br}その場で待機だ。",
+  "en": "",
+  "max": 33,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "FC-SOU-49",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5e99",
+  "offset": 45221,
+  "ptr": [
+   11580
+  ],
+  "encoding": "cp932",
+  "jp": "よし、ここで{br}敵を迎え撃つぜ！",
+  "en": "",
+  "max": 29,
+  "box": "battle_text",
+  "speaker": "MAM",
+  "voice": "FT-MAM-09",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5ec1",
+  "offset": 45261,
+  "ptr": [
+   11612
+  ],
+  "encoding": "cp932",
+  "jp": "衛はその場で{br}待機してくれ！",
+  "en": "",
+  "max": 27,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "FC-KAZ-50",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5ee7",
+  "offset": 45299,
+  "ptr": [
+   11638
+  ],
+  "encoding": "cp932",
+  "jp": "マークフュンフ、{br}待機しろ。",
+  "en": "",
+  "max": 27,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "FC-SOU-50",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5f0d",
+  "offset": 45337,
+  "ptr": [
+   11664
+  ],
+  "encoding": "cp932",
+  "jp": "わかった！{br}こっちは俺に{br}任せとけ！",
+  "en": "",
+  "max": 34,
+  "box": "battle_text",
+  "speaker": "MAM",
+  "voice": "FT-MAM-10",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5f4b",
+  "offset": 45399,
+  "ptr": [
+   11716
+  ],
+  "encoding": "cp932",
+  "jp": "剣司を敵の攻撃に{br}回せないか。",
+  "en": "",
+  "max": 29,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "FC-KAZ-31",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5f73",
+  "offset": 45439,
+  "ptr": [
+   11742
+  ],
+  "encoding": "cp932",
+  "jp": "マークアハト、{br}敵の攻撃に移れ。",
+  "en": "",
+  "max": 31,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "FC-SOU-31",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5f9d",
+  "offset": 45481,
+  "ptr": [
+   11768
+  ],
+  "encoding": "cp932",
+  "jp": "わ、わかったよ…",
+  "en": "",
+  "max": 16,
+  "box": "battle_text",
+  "speaker": "KEN",
+  "voice": "FT-KEN-01",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5fb8",
+  "offset": 45508,
+  "ptr": [
+   11800
+  ],
+  "encoding": "cp932",
+  "jp": "剣司を敵の攻撃に{br}向わせてくれ。",
+  "en": "",
+  "max": 31,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "FC-KAZ-32",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_5fe2",
+  "offset": 45550,
+  "ptr": [
+   11826
+  ],
+  "encoding": "cp932",
+  "jp": "マークアハト、{br}攻撃態勢に移れ。",
+  "en": "",
+  "max": 31,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "FC-SOU-32",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_600c",
+  "offset": 45592,
+  "ptr": [
+   11852
+  ],
+  "encoding": "cp932",
+  "jp": "お、おう。{br}敵を攻撃{br}するんだな…",
+  "en": "",
+  "max": 32,
+  "box": "battle_text",
+  "speaker": "KEN",
+  "voice": "FT-KEN-02",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_6048",
+  "offset": 45652,
+  "ptr": [
+   11904
+  ],
+  "encoding": "cp932",
+  "jp": "敵を一気に{br}片付けるぞ。",
+  "en": "",
+  "max": 23,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "FC-KAZ-33",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_606a",
+  "offset": 45686,
+  "ptr": [
+   11930
+  ],
+  "encoding": "cp932",
+  "jp": "マークアハト、{br}全力で敵を{br}攻撃しろ。",
+  "en": "",
+  "max": 36,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "FC-SOU-33",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_6099",
+  "offset": 45733,
+  "ptr": [
+   11956
+  ],
+  "encoding": "cp932",
+  "jp": "わ、わかったよ…{br}攻撃すりゃ{br}いいんだろ…",
+  "en": "",
+  "max": 40,
+  "box": "battle_text",
+  "speaker": "KEN",
+  "voice": "FT-KEN-03",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_60cc",
+  "offset": 45784,
+  "ptr": [
+   11988
+  ],
+  "encoding": "cp932",
+  "jp": "一気に{br}畳み掛けるぞ！",
+  "en": "",
+  "max": 21,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "FC-KAZ-34",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_60ec",
+  "offset": 45816,
+  "ptr": [
+   12014
+  ],
+  "encoding": "cp932",
+  "jp": "マークアハト、{br}全力で敵に向かえ！",
+  "en": "",
+  "max": 33,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "FC-SOU-34",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_6118",
+  "offset": 45860,
+  "ptr": [
+   12040
+  ],
+  "encoding": "cp932",
+  "jp": "キツイこと{br}言ってくれるなぁ…",
+  "en": "",
+  "max": 29,
+  "box": "battle_text",
+  "speaker": "KEN",
+  "voice": "FT-KEN-04",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_614f",
+  "offset": 45915,
+  "ptr": [
+   12092
+  ],
+  "encoding": "cp932",
+  "jp": "一人ではさばき{br}きれないな。",
+  "en": "",
+  "max": 27,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "FC-KAZ-35",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_6175",
+  "offset": 45953,
+  "ptr": [
+   12118
+  ],
+  "encoding": "cp932",
+  "jp": "剣司、一騎の{br}援護に回れ。",
+  "en": "",
+  "max": 25,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "FC-SOU-35",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_6199",
+  "offset": 45989,
+  "ptr": [
+   12144
+  ],
+  "encoding": "cp932",
+  "jp": "わ、わかった。",
+  "en": "",
+  "max": 14,
+  "box": "battle_text",
+  "speaker": "KEN",
+  "voice": "FT-KEN-05",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_61b2",
+  "offset": 46014,
+  "ptr": [
+   12176
+  ],
+  "encoding": "cp932",
+  "jp": "総士、剣司の助けが{br}必要だ。",
+  "en": "",
+  "max": 27,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "FC-KAZ-36",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_61d8",
+  "offset": 46052,
+  "ptr": [
+   12202
+  ],
+  "encoding": "cp932",
+  "jp": "剣司、一騎の{br}援護に当たれ。",
+  "en": "",
+  "max": 27,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "FC-SOU-36",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_61fe",
+  "offset": 46090,
+  "ptr": [
+   12228
+  ],
+  "encoding": "cp932",
+  "jp": "お、俺が！？",
+  "en": "",
+  "max": 12,
+  "box": "battle_text",
+  "speaker": "KEN",
+  "voice": "FT-KEN-06",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_6226",
+  "offset": 46130,
+  "ptr": [
+   12280
+  ],
+  "encoding": "cp932",
+  "jp": "剣司を敵に{br}近づけないでくれ。",
+  "en": "",
+  "max": 29,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "FC-KAZ-37",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_624e",
+  "offset": 46170,
+  "ptr": [
+   12306
+  ],
+  "encoding": "cp932",
+  "jp": "マークアハト、{br}回避行動に移れ。",
+  "en": "",
+  "max": 31,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "FC-SOU-37",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_6278",
+  "offset": 46212,
+  "ptr": [
+   12332
+  ],
+  "encoding": "cp932",
+  "jp": "よ、よし！{br}敵から離れて{br}いいんだな。",
+  "en": "",
+  "max": 36,
+  "box": "battle_text",
+  "speaker": "KEN",
+  "voice": "FT-KEN-07",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_62a7",
+  "offset": 46259,
+  "ptr": [
+   12364
+  ],
+  "encoding": "cp932",
+  "jp": "剣司に敵を{br}回避するよう{br}伝えてくれ。",
+  "en": "",
+  "max": 36,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "FC-KAZ-38",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_62d6",
+  "offset": 46306,
+  "ptr": [
+   12390
+  ],
+  "encoding": "cp932",
+  "jp": "マークアハト、{br}敵を回避するんだ。",
+  "en": "",
+  "max": 33,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "FC-SOU-38",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_6302",
+  "offset": 46350,
+  "ptr": [
+   12416
+  ],
+  "encoding": "cp932",
+  "jp": "わかった。{br}敵から離れるよ。",
+  "en": "",
+  "max": 27,
+  "box": "battle_text",
+  "speaker": "KEN",
+  "voice": "FT-KEN-08",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_6337",
+  "offset": 46403,
+  "ptr": [
+   12468
+  ],
+  "encoding": "cp932",
+  "jp": "剣司をそこで{br}待機させてくれ。",
+  "en": "",
+  "max": 29,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "FC-KAZ-39",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_635f",
+  "offset": 46443,
+  "ptr": [
+   12494
+  ],
+  "encoding": "cp932",
+  "jp": "マークアハト、{br}その場で待機だ。",
+  "en": "",
+  "max": 31,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "FC-SOU-39",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_6389",
+  "offset": 46485,
+  "ptr": [
+   12520
+  ],
+  "encoding": "cp932",
+  "jp": "え、ここで{br}いいのか？",
+  "en": "",
+  "max": 21,
+  "box": "battle_text",
+  "speaker": "KEN",
+  "voice": "FT-KEN-09",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_63a9",
+  "offset": 46517,
+  "ptr": [
+   12552
+  ],
+  "encoding": "cp932",
+  "jp": "剣司はその場で{br}待機してくれ！",
+  "en": "",
+  "max": 29,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "FC-KAZ-40",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_63d1",
+  "offset": 46557,
+  "ptr": [
+   12578
+  ],
+  "encoding": "cp932",
+  "jp": "マークアハト、{br}待機していろ。",
+  "en": "",
+  "max": 29,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "FC-SOU-40",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_63f9",
+  "offset": 46597,
+  "ptr": [
+   12604
+  ],
+  "encoding": "cp932",
+  "jp": "わかった。{br}この辺にいるよ。",
+  "en": "",
+  "max": 27,
+  "box": "battle_text",
+  "speaker": "KEN",
+  "voice": "FT-KEN-10",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_642d",
+  "offset": 46649,
+  "ptr": [
+   12654
+  ],
+  "encoding": "cp932",
+  "jp": "台風の接近で天候が不安定だ。{br}航空機による支援はできない。",
+  "en": "",
+  "max": 57,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B5-SOU-0001",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_6495",
+  "offset": 46753,
+  "ptr": [
+   12694
+  ],
+  "encoding": "cp932",
+  "jp": "それに正体不明の反応が{br}複数接近している。",
+  "en": "",
+  "max": 41,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B5-SOU-0002",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_64cb",
+  "offset": 46807,
+  "ptr": [
+   12732
+  ],
+  "encoding": "cp932",
+  "jp": "新国連軍の増援か？{br}それとも、フェストゥム…？",
+  "en": "",
+  "max": 45,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "B5-KAZ-0001",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_6505",
+  "offset": 46865,
+  "ptr": [
+   12780
+  ],
+  "encoding": "cp932",
+  "jp": "現時点では判別しかねる。{br}とにかく気をつけてくれ。",
+  "en": "",
+  "max": 49,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B5-SOU-0003",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_654e",
+  "offset": 46938,
+  "ptr": [
+   12812
+  ],
+  "encoding": "cp932",
+  "jp": "護衛艦はあと２隻{br}剛瑠島沖にいる{br}ようだ。",
+  "en": "",
+  "max": 40,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B5-SOU-0004",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_658e",
+  "offset": 47002,
+  "ptr": [
+   12840
+  ],
+  "encoding": "cp932",
+  "jp": "護衛艦の制海権が{br}弱まりつつあるな。",
+  "en": "",
+  "max": 35,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B5-SOU-0005",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_65c9",
+  "offset": 47061,
+  "ptr": [
+   12868
+  ],
+  "encoding": "cp932",
+  "jp": "新国連軍の護衛艦は{br}いなくなった。",
+  "en": "",
+  "max": 33,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B5-SOU-0006",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_65f7",
+  "offset": 47107,
+  "ptr": [
+   12882
+  ],
+  "encoding": "cp932",
+  "jp": "グノーシスモデルの{br}迎撃に向かうぞ。",
+  "en": "",
+  "max": 35,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B5-SOU-0007",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_6631",
+  "offset": 47165,
+  "ptr": [
+   12910
+  ],
+  "encoding": "cp932",
+  "jp": "接近中の反応の{br}正体がわかった。{br}やはり新国連軍だ。",
+  "en": "",
+  "max": 50,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B5-SOU-0008",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_6670",
+  "offset": 47228,
+  "ptr": [
+   12924
+  ],
+  "encoding": "cp932",
+  "jp": "グノーシスモデルが{br}剛瑠島に向かって{br}いる。",
+  "en": "",
+  "max": 42,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B5-SOU-0009",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_66ab",
+  "offset": 47287,
+  "ptr": [
+   12952
+  ],
+  "encoding": "cp932",
+  "jp": "……",
+  "en": "",
+  "max": 4,
+  "box": "battle_text",
+  "speaker": "",
+  "voice": "empty",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_66bc",
+  "offset": 47304,
+  "ptr": [
+   12992
+  ],
+  "encoding": "cp932",
+  "jp": "一騎？どうした？",
+  "en": "",
+  "max": 16,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B5-SOU-0010",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_66d9",
+  "offset": 47333,
+  "ptr": [
+   13032
+  ],
+  "encoding": "cp932",
+  "jp": "今、俺たちが倒したのは…{br}人間が乗った機体なんだよな？",
+  "en": "",
+  "max": 53,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "B5-KAZ-0003",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_671b",
+  "offset": 47399,
+  "ptr": [
+   13046
+  ],
+  "encoding": "cp932",
+  "jp": "同じ人間…フェストゥムではなく…",
+  "en": "",
+  "max": 32,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "B5-KAZ-0004",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_6748",
+  "offset": 47444,
+  "ptr": [
+   13086
+  ],
+  "encoding": "cp932",
+  "jp": "大丈夫だ。{br}パイロットたちの脱出は確認した。",
+  "en": "",
+  "max": 43,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B5-SOU-0011",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_6780",
+  "offset": 47500,
+  "ptr": [
+   13126
+  ],
+  "encoding": "cp932",
+  "jp": "そうか…よかった。",
+  "en": "",
+  "max": 18,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "B5-KAZ-0005",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_679f",
+  "offset": 47531,
+  "ptr": [
+   13178
+  ],
+  "encoding": "cp932",
+  "jp": "くッ！機体が流される！",
+  "en": "",
+  "max": 22,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "B5-KAZ-0006",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_67c2",
+  "offset": 47566,
+  "ptr": [
+   13218
+  ],
+  "encoding": "cp932",
+  "jp": "一騎、剛瑠島が台風の{br}暴風圏内に入った。",
+  "en": "",
+  "max": 39,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B5-SOU-0012",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_67f6",
+  "offset": 47618,
+  "ptr": [
+   13232
+  ],
+  "encoding": "cp932",
+  "jp": "かなりの強風だ。{br}射撃や移動に影響が出るだろう。",
+  "en": "",
+  "max": 47,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B5-SOU-0013",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_686d",
+  "offset": 47737,
+  "ptr": [
+   13312
+  ],
+  "encoding": "cp932",
+  "jp": "グノーシスモデルが近づいてきた！{br}こんな時に…！！",
+  "en": "",
+  "max": 49,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "B5-KAZ-0007",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_68ab",
+  "offset": 47799,
+  "ptr": [
+   13358
+  ],
+  "encoding": "cp932",
+  "jp": "条件は相手も同じだ。{br}風を計算に入れて行動すればいい。",
+  "en": "",
+  "max": 53,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B5-SOU-0014",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_68f7",
+  "offset": 47875,
+  "ptr": [
+   13404
+  ],
+  "encoding": "cp932",
+  "jp": "うっ！",
+  "en": "",
+  "max": 6,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "B5-KAZ-0008",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_690a",
+  "offset": 47894,
+  "ptr": [
+   13430
+  ],
+  "encoding": "cp932",
+  "jp": "どうした？",
+  "en": "",
+  "max": 10,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B5-SOU-0015",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_6921",
+  "offset": 47917,
+  "ptr": [
+   13456
+  ],
+  "encoding": "cp932",
+  "jp": "いや、急に風向きが{br}変わっただけだ。{br}心配ない！",
+  "en": "",
+  "max": 46,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "B5-KAZ-0009",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_6968",
+  "offset": 47988,
+  "ptr": [
+   13500
+  ],
+  "encoding": "cp932",
+  "jp": "終わった…",
+  "en": "",
+  "max": 10,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "B1-KAZ-0004",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_697f",
+  "offset": 48011,
+  "ptr": [
+   13532
+  ],
+  "encoding": "cp932",
+  "jp": "一騎、良くやってくれた。{br}ありがとう。",
+  "en": "",
+  "max": 37,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B7-SOU-0016",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_69c8",
+  "offset": 48084,
+  "ptr": [
+   13598
+  ],
+  "encoding": "cp932",
+  "jp": "まずい！",
+  "en": "",
+  "max": 8,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "B5-KAZ-0011",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_69dd",
+  "offset": 48105,
+  "ptr": [
+   13624
+  ],
+  "encoding": "cp932",
+  "jp": "一騎、狙いづらいが{br}支援兵器を{br}壊さないでくれ。",
+  "en": "",
+  "max": 46,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B5-SOU-0022",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_6a2d",
+  "offset": 48185,
+  "ptr": [
+   13652
+  ],
+  "encoding": "cp932",
+  "jp": "くそっ！",
+  "en": "",
+  "max": 8,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "B5-KAZ-0012",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_6a42",
+  "offset": 48206,
+  "ptr": [
+   13678
+  ],
+  "encoding": "cp932",
+  "jp": "一騎！落ち着け！{br}施設を破壊するな！",
+  "en": "",
+  "max": 35,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B5-SOU-0023",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_6a89",
+  "offset": 48277,
+  "ptr": [
+   13706
+  ],
+  "encoding": "cp932",
+  "jp": "一騎、島の施設が{br}破壊されている。{br}応対してくれ！",
+  "en": "",
+  "max": 48,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B5-SOU-0024",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_6adb",
+  "offset": 48359,
+  "ptr": [
+   13734
+  ],
+  "encoding": "cp932",
+  "jp": "支援兵器の破壊で{br}剛瑠島の防衛力が{br}低下している！",
+  "en": "",
+  "max": 48,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B5-SOU-0025",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_6b18",
+  "offset": 48420,
+  "ptr": [
+   13760
+  ],
+  "encoding": "cp932",
+  "jp": "わかった、{br}すぐ行く！",
+  "en": "",
+  "max": 21,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "B5-KAZ-0013",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_6b4b",
+  "offset": 48471,
+  "ptr": [
+   13802
+  ],
+  "encoding": "cp932",
+  "jp": "剛瑠島の防衛設備が無効化した。{br}新国連軍の剛瑠島占拠は時間の問題だ。",
+  "en": "",
+  "max": 67,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "B5-SOU-0026",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_6b9b",
+  "offset": 48551,
+  "ptr": [
+   13842
+  ],
+  "encoding": "cp932",
+  "jp": "俺の…俺の力が足りないばかりに…",
+  "en": "",
+  "max": 32,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "B5-KAZ-0015",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_6be0",
+  "offset": 48620,
+  "ptr": [
+   13938
+  ],
+  "encoding": "cp932",
+  "jp": "うわぁぁーっ！",
+  "en": "",
+  "max": 14,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "B5-KAZ-0016",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_6bfb",
+  "offset": 48647,
+  "ptr": [
+   13964
+  ],
+  "encoding": "cp932",
+  "jp": "一騎、立て！{br}危険だ！",
+  "en": "",
+  "max": 21,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B5-SOU-0029",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_6c29",
+  "offset": 48693,
+  "ptr": [
+   13992
+  ],
+  "encoding": "cp932",
+  "jp": "機体にダメージが{br}蓄積している。{br}気をつけろ。",
+  "en": "",
+  "max": 44,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B5-SOU-0030",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_6c6e",
+  "offset": 48762,
+  "ptr": [
+   14034
+  ],
+  "encoding": "cp932",
+  "jp": "うあああーっ！！",
+  "en": "",
+  "max": 16,
+  "box": "dialogue",
+  "speaker": "KAZ",
+  "voice": "B5-KAZ-0017",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_6c8b",
+  "offset": 48791,
+  "ptr": [
+   14074
+  ],
+  "encoding": "cp932",
+  "jp": "機体の損傷が激しい！脱出しろ！一騎！",
+  "en": "",
+  "max": 36,
+  "box": "dialogue",
+  "speaker": "SOU",
+  "voice": "B5-SOU-0031",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_6cd5",
+  "offset": 48865,
+  "ptr": [
+   14158
+  ],
+  "encoding": "cp932",
+  "jp": "一騎、そこから{br}先は戦闘区域外だ。",
+  "en": "",
+  "max": 33,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B5-SOU-0033",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_6d03",
+  "offset": 48911,
+  "ptr": [
+   14172
+  ],
+  "encoding": "cp932",
+  "jp": "剛瑠島を守るんだ{br}一騎。",
+  "en": "",
+  "max": 23,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B5-SOU-0034",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_6d34",
+  "offset": 48960,
+  "ptr": [
+   14212
+  ],
+  "encoding": "cp932",
+  "jp": "一騎、どこへ行くんだ？{br}剛瑠島から離れ過ぎているぞ。",
+  "en": "",
+  "max": 51,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B5-SOU-0035",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_6d92",
+  "offset": 49054,
+  "ptr": [
+   14306
+  ],
+  "encoding": "cp932",
+  "jp": "一騎、どうした？{br}何を躊躇っている？",
+  "en": "",
+  "max": 35,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B5-SOU-0037",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_6dcf",
+  "offset": 49115,
+  "ptr": [
+   14334
+  ],
+  "encoding": "cp932",
+  "jp": "くっ、武器が！",
+  "en": "",
+  "max": 14,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "B5-KAZ-0018",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_6dea",
+  "offset": 49142,
+  "ptr": [
+   14360
+  ],
+  "encoding": "cp932",
+  "jp": "その武器は{br}もう使えない！{br}破棄しろ。",
+  "en": "",
+  "max": 36,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B5-SOU-0038",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_6e2a",
+  "offset": 49206,
+  "ptr": [
+   14388
+  ],
+  "encoding": "cp932",
+  "jp": "この辺りに{br}換装地点がある。{br}見えるか？",
+  "en": "",
+  "max": 38,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B2-SOU-0030",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_6e6c",
+  "offset": 49272,
+  "ptr": [
+   14416
+  ],
+  "encoding": "cp932",
+  "jp": "近くに換装地点が{br}あるぞ。",
+  "en": "",
+  "max": 25,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "B2-SOU-0031",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_6eae",
+  "offset": 49338,
+  "ptr": [
+   14452
+  ],
+  "encoding": "cp932",
+  "jp": "うわぁっ！",
+  "en": "",
+  "max": 10,
+  "box": "battle_text",
+  "speaker": "KEN",
+  "voice": "FR5-KEN-01",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_6ec4",
+  "offset": 49360,
+  "ptr": [
+   14478
+  ],
+  "encoding": "cp932",
+  "jp": "一騎！剣司を{br}攻撃するな！",
+  "en": "",
+  "max": 25,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F13-SOU-44",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_6ee8",
+  "offset": 49396,
+  "ptr": [
+   14504
+  ],
+  "encoding": "cp932",
+  "jp": "すまない、剣司！",
+  "en": "",
+  "max": 16,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "F5-KAZ-06",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_6f3a",
+  "offset": 49478,
+  "ptr": [
+   14550
+  ],
+  "encoding": "cp932",
+  "jp": "ひゃぁーッ！ダメだ！もうダメだぁ！",
+  "en": "",
+  "max": 34,
+  "box": "battle_text",
+  "speaker": "KEN",
+  "voice": "FR5-KEN-02",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_6f67",
+  "offset": 49523,
+  "ptr": [
+   14588
+  ],
+  "encoding": "cp932",
+  "jp": "マークアハト停止！剣司、離脱しろ。",
+  "en": "",
+  "max": 34,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-30",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_6f95",
+  "offset": 49569,
+  "ptr": [
+   14626
+  ],
+  "encoding": "cp932",
+  "jp": "あとは任せたぞ、一騎！",
+  "en": "",
+  "max": 22,
+  "box": "battle_text",
+  "speaker": "KEN",
+  "voice": "FR5-KEN-03",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_6fc2",
+  "offset": 49614,
+  "ptr": [
+   14654
+  ],
+  "encoding": "cp932",
+  "jp": "や、やべェよ！{br}やられちまう！{br}助けてくれェ！",
+  "en": "",
+  "max": 44,
+  "box": "battle_text",
+  "speaker": "KEN",
+  "voice": "FR5-KEN-04",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_6ff9",
+  "offset": 49669,
+  "ptr": [
+   14680
+  ],
+  "encoding": "cp932",
+  "jp": "一騎、{br}マークアハトの{br}援護を頼む。",
+  "en": "",
+  "max": 34,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-31",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7051",
+  "offset": 49757,
+  "ptr": [
+   14722
+  ],
+  "encoding": "cp932",
+  "jp": "お、俺ッ…もう…嫌だーっ！",
+  "en": "",
+  "max": 26,
+  "box": "battle_text",
+  "speaker": "KEN",
+  "voice": "FR5-KEN-05",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7076",
+  "offset": 49794,
+  "ptr": [
+   14760
+  ],
+  "encoding": "cp932",
+  "jp": "剣司！待て！止まれ！",
+  "en": "",
+  "max": 20,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-32",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7095",
+  "offset": 49825,
+  "ptr": [
+   14798
+  ],
+  "encoding": "cp932",
+  "jp": "どうしたんだ？",
+  "en": "",
+  "max": 14,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "F5-KAZ-07",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_70ae",
+  "offset": 49850,
+  "ptr": [
+   14824
+  ],
+  "encoding": "cp932",
+  "jp": "剣司が逃げ出した！{br}変成意識のせいで弱気になっている！",
+  "en": "",
+  "max": 53,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-33",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_70f9",
+  "offset": 49925,
+  "ptr": [
+   14860
+  ],
+  "encoding": "cp932",
+  "jp": "痛ェーっ！！",
+  "en": "",
+  "max": 12,
+  "box": "battle_text",
+  "speaker": "KEN",
+  "voice": "FR5-KEN-06",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7110",
+  "offset": 49948,
+  "ptr": [
+   14886
+  ],
+  "encoding": "cp932",
+  "jp": "剣司、大丈夫か！？{br}体勢を立て直せ！",
+  "en": "",
+  "max": 35,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-34",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7153",
+  "offset": 50015,
+  "ptr": [
+   14922
+  ],
+  "encoding": "cp932",
+  "jp": "や、やばっ！{br}悪ィ…一騎。",
+  "en": "",
+  "max": 25,
+  "box": "battle_text",
+  "speaker": "KEN",
+  "voice": "FR5-KEN-07",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7177",
+  "offset": 50051,
+  "ptr": [
+   14948
+  ],
+  "encoding": "cp932",
+  "jp": "くそっ！敵か！？",
+  "en": "",
+  "max": 16,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "F5-KAZ-08",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7193",
+  "offset": 50079,
+  "ptr": [
+   14974
+  ],
+  "encoding": "cp932",
+  "jp": "いや、今のは{br}剣司のミスだ。",
+  "en": "",
+  "max": 27,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F13-SOU-51",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_71cd",
+  "offset": 50137,
+  "ptr": [
+   15010
+  ],
+  "encoding": "cp932",
+  "jp": "剣司！{br}島を壊す気か？{br}狙いを外すな！",
+  "en": "",
+  "max": 36,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-36",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_71fd",
+  "offset": 50185,
+  "ptr": [
+   15036
+  ],
+  "encoding": "cp932",
+  "jp": "そ、そんなこと{br}言われても…",
+  "en": "",
+  "max": 27,
+  "box": "battle_text",
+  "speaker": "KEN",
+  "voice": "FR5-KEN-08",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7239",
+  "offset": 50245,
+  "ptr": [
+   15072
+  ],
+  "encoding": "cp932",
+  "jp": "剣司！よせ！{br}それは島の{br}防衛兵器だ！",
+  "en": "",
+  "max": 36,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-37",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7269",
+  "offset": 50293,
+  "ptr": [
+   15098
+  ],
+  "encoding": "cp932",
+  "jp": "ご、ごめん…",
+  "en": "",
+  "max": 12,
+  "box": "battle_text",
+  "speaker": "KEN",
+  "voice": "FR5-KEN-09",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7295",
+  "offset": 50337,
+  "ptr": [
+   15134
+  ],
+  "encoding": "cp932",
+  "jp": "何ッ！？{br}敵じゃないのか！",
+  "en": "",
+  "max": 25,
+  "box": "battle_text",
+  "speaker": "MAM",
+  "voice": "FR5-MAM-01",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_72b9",
+  "offset": 50373,
+  "ptr": [
+   15160
+  ],
+  "encoding": "cp932",
+  "jp": "一騎、気をつけろ！{br}マークフュンフに{br}当たっているぞ！",
+  "en": "",
+  "max": 52,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-39",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_732f",
+  "offset": 50491,
+  "ptr": [
+   15206
+  ],
+  "encoding": "cp932",
+  "jp": "ぐあっ！",
+  "en": "",
+  "max": 8,
+  "box": "battle_text",
+  "speaker": "MAM",
+  "voice": "FR5-MAM-02",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7342",
+  "offset": 50510,
+  "ptr": [
+   15244
+  ],
+  "encoding": "cp932",
+  "jp": "マークフュンフ大破！衛、離脱しろ！",
+  "en": "",
+  "max": 34,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-40",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7370",
+  "offset": 50556,
+  "ptr": [
+   15282
+  ],
+  "encoding": "cp932",
+  "jp": "だ、大丈夫だっ！{br}ゴウバインは、この程度では…",
+  "en": "",
+  "max": 45,
+  "box": "battle_text",
+  "speaker": "MAM",
+  "voice": "FR5-MAM-03",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_73a8",
+  "offset": 50612,
+  "ptr": [
+   15320
+  ],
+  "encoding": "cp932",
+  "jp": "黙って脱出しろ！",
+  "en": "",
+  "max": 16,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-41",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_73c4",
+  "offset": 50640,
+  "ptr": [
+   15358
+  ],
+  "encoding": "cp932",
+  "jp": "くッ…やむをえん。脱出！ゴウバイン！",
+  "en": "",
+  "max": 36,
+  "box": "battle_text",
+  "speaker": "MAM",
+  "voice": "FR5-MAM-04",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_73ff",
+  "offset": 50699,
+  "ptr": [
+   15386
+  ],
+  "encoding": "cp932",
+  "jp": "ぐおおっ！{br}こ、この程度でッ！",
+  "en": "",
+  "max": 29,
+  "box": "battle_text",
+  "speaker": "MAM",
+  "voice": "FR5-MAM-05",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7428",
+  "offset": 50740,
+  "ptr": [
+   15400
+  ],
+  "encoding": "cp932",
+  "jp": "俺はやられは{br}しない！",
+  "en": "",
+  "max": 21,
+  "box": "battle_text",
+  "speaker": "MAM",
+  "voice": "FR5-MAM-06",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7448",
+  "offset": 50772,
+  "ptr": [
+   15426
+  ],
+  "encoding": "cp932",
+  "jp": "一騎、{br}マークフュンフの{br}援護を頼む。",
+  "en": "",
+  "max": 36,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-42",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_74a2",
+  "offset": 50862,
+  "ptr": [
+   15468
+  ],
+  "encoding": "cp932",
+  "jp": "ふっふっふ…",
+  "en": "",
+  "max": 12,
+  "box": "battle_text",
+  "speaker": "MAM",
+  "voice": "FR5-MAM-07",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_74b9",
+  "offset": 50885,
+  "ptr": [
+   15506
+  ],
+  "encoding": "cp932",
+  "jp": "どうした？衛？",
+  "en": "",
+  "max": 14,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-43",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_74d3",
+  "offset": 50911,
+  "ptr": [
+   15544
+  ],
+  "encoding": "cp932",
+  "jp": "ここはゴウバインにまかせてもらおう！{br}でやッ！！",
+  "en": "",
+  "max": 47,
+  "box": "battle_text",
+  "speaker": "MAM",
+  "voice": "FR5-MAM-08",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_750d",
+  "offset": 50969,
+  "ptr": [
+   15582
+  ],
+  "encoding": "cp932",
+  "jp": "よせ！衛！{br}何をバカなことを言っている！",
+  "en": "",
+  "max": 39,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-44",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_753f",
+  "offset": 51019,
+  "ptr": [
+   15620
+  ],
+  "encoding": "cp932",
+  "jp": "そ、総士？何があったんだ？",
+  "en": "",
+  "max": 26,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "F5-KAZ-09",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7564",
+  "offset": 51056,
+  "ptr": [
+   15658
+  ],
+  "encoding": "cp932",
+  "jp": "衛が僕の指示を聞かない…",
+  "en": "",
+  "max": 24,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-45",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7587",
+  "offset": 51091,
+  "ptr": [
+   15672
+  ],
+  "encoding": "cp932",
+  "jp": "変成意識で自分をマンガの主人公と{br}思っているんだ…",
+  "en": "",
+  "max": 49,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-46",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_75ce",
+  "offset": 51162,
+  "ptr": [
+   15708
+  ],
+  "encoding": "cp932",
+  "jp": "ぐおおっ！{br}これぐらいで俺は{br}やられはしないっ！",
+  "en": "",
+  "max": 46,
+  "box": "battle_text",
+  "speaker": "MAM",
+  "voice": "FR5-MAM-09",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7607",
+  "offset": 51219,
+  "ptr": [
+   15734
+  ],
+  "encoding": "cp932",
+  "jp": "マークフュンフが{br}転倒した。{br}一騎、援護を頼む。",
+  "en": "",
+  "max": 46,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-47",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7654",
+  "offset": 51296,
+  "ptr": [
+   15770
+  ],
+  "encoding": "cp932",
+  "jp": "くそっ！敵か！？",
+  "en": "",
+  "max": 16,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "F5-KAZ-10",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7670",
+  "offset": 51324,
+  "ptr": [
+   15796
+  ],
+  "encoding": "cp932",
+  "jp": "衛！{br}それは一騎だ{br}敵じゃない！",
+  "en": "",
+  "max": 30,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F12-SOU-80",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_769a",
+  "offset": 51366,
+  "ptr": [
+   15822
+  ],
+  "encoding": "cp932",
+  "jp": "大事な仲間を…{br}許してくれ！一騎！",
+  "en": "",
+  "max": 33,
+  "box": "battle_text",
+  "speaker": "MAM",
+  "voice": "FR5-MAM-10",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_76db",
+  "offset": 51431,
+  "ptr": [
+   15858
+  ],
+  "encoding": "cp932",
+  "jp": "しまった！{br}ゴウバイン{br}一生の不覚！",
+  "en": "",
+  "max": 34,
+  "box": "battle_text",
+  "speaker": "MAM",
+  "voice": "FR5-MAM-11",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7708",
+  "offset": 51476,
+  "ptr": [
+   15884
+  ],
+  "encoding": "cp932",
+  "jp": "衛！{br}島を壊す気か？{br}狙いを外すな！",
+  "en": "",
+  "max": 34,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-49",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_774b",
+  "offset": 51543,
+  "ptr": [
+   15920
+  ],
+  "encoding": "cp932",
+  "jp": "衛！よせ！{br}それは島の{br}防衛兵器だ！",
+  "en": "",
+  "max": 34,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-50",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7779",
+  "offset": 51589,
+  "ptr": [
+   15946
+  ],
+  "encoding": "cp932",
+  "jp": "しまったぁっ！！",
+  "en": "",
+  "max": 16,
+  "box": "battle_text",
+  "speaker": "MAM",
+  "voice": "FR5-MAM-12",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_77a9",
+  "offset": 51637,
+  "ptr": [
+   15982
+  ],
+  "encoding": "cp932",
+  "jp": "一騎！よせ！{br}それは要だ！",
+  "en": "",
+  "max": 25,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F14-SOU-70",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_77ce",
+  "offset": 51674,
+  "ptr": [
+   16008
+  ],
+  "encoding": "cp932",
+  "jp": "バカヤローッ！{br}当てるんじゃ{br}ないよ！",
+  "en": "",
+  "max": 36,
+  "box": "battle_text",
+  "speaker": "SAK",
+  "voice": "FR5-SAK-01",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7834",
+  "offset": 51776,
+  "ptr": [
+   16054
+  ],
+  "encoding": "cp932",
+  "jp": "うああっ！",
+  "en": "",
+  "max": 10,
+  "box": "battle_text",
+  "speaker": "SAK",
+  "voice": "FR5-SAK-02",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7849",
+  "offset": 51797,
+  "ptr": [
+   16092
+  ],
+  "encoding": "cp932",
+  "jp": "マークドライはもう持たない！{br}要！脱出しろ！",
+  "en": "",
+  "max": 43,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-53",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7880",
+  "offset": 51852,
+  "ptr": [
+   16130
+  ],
+  "encoding": "cp932",
+  "jp": "くそッ！しかたないわね！",
+  "en": "",
+  "max": 24,
+  "box": "battle_text",
+  "speaker": "SAK",
+  "voice": "FR5-SAK-03",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_78a3",
+  "offset": 51887,
+  "ptr": [
+   16168
+  ],
+  "encoding": "cp932",
+  "jp": "一騎！{br}マークドライは戦線離脱だ！！",
+  "en": "",
+  "max": 35,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-54",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_78dc",
+  "offset": 51944,
+  "ptr": [
+   16196
+  ],
+  "encoding": "cp932",
+  "jp": "マークドライが{br}苦戦している。",
+  "en": "",
+  "max": 29,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-55",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7904",
+  "offset": 51984,
+  "ptr": [
+   16222
+  ],
+  "encoding": "cp932",
+  "jp": "援護しろ！一騎！",
+  "en": "",
+  "max": 16,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-56",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7920",
+  "offset": 52012,
+  "ptr": [
+   16248
+  ],
+  "encoding": "cp932",
+  "jp": "総士！手助けは{br}いらないわ！！",
+  "en": "",
+  "max": 29,
+  "box": "battle_text",
+  "speaker": "SAK",
+  "voice": "FR5-SAK-04",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7948",
+  "offset": 52052,
+  "ptr": [
+   16274
+  ],
+  "encoding": "cp932",
+  "jp": "ファフナーを{br}壊すわけには{br}いかない。",
+  "en": "",
+  "max": 36,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-57",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_79a2",
+  "offset": 52142,
+  "ptr": [
+   16316
+  ],
+  "encoding": "cp932",
+  "jp": "とぉりゃぁあーっ！",
+  "en": "",
+  "max": 18,
+  "box": "battle_text",
+  "speaker": "SAK",
+  "voice": "FR5-SAK-05",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_79bf",
+  "offset": 52171,
+  "ptr": [
+   16354
+  ],
+  "encoding": "cp932",
+  "jp": "要！止まれ！危険だ！",
+  "en": "",
+  "max": 20,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-58",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_79de",
+  "offset": 52202,
+  "ptr": [
+   16392
+  ],
+  "encoding": "cp932",
+  "jp": "咲良がどうした？",
+  "en": "",
+  "max": 16,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "F5-KAZ-11",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_79f9",
+  "offset": 52229,
+  "ptr": [
+   16430
+  ],
+  "encoding": "cp932",
+  "jp": "勝手に突撃した！",
+  "en": "",
+  "max": 16,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-59",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7a14",
+  "offset": 52256,
+  "ptr": [
+   16444
+  ],
+  "encoding": "cp932",
+  "jp": "変成意識で冷静な判断力を失っている！",
+  "en": "",
+  "max": 36,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-60",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7a4e",
+  "offset": 52314,
+  "ptr": [
+   16480
+  ],
+  "encoding": "cp932",
+  "jp": "うあッ！",
+  "en": "",
+  "max": 8,
+  "box": "battle_text",
+  "speaker": "SAK",
+  "voice": "FR5-SAK-06",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7a61",
+  "offset": 52333,
+  "ptr": [
+   16506
+  ],
+  "encoding": "cp932",
+  "jp": "要！{br}早く立ち上がれ！",
+  "en": "",
+  "max": 21,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-61",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7a82",
+  "offset": 52366,
+  "ptr": [
+   16532
+  ],
+  "encoding": "cp932",
+  "jp": "うるさいわね！{br}わかってるわよ！",
+  "en": "",
+  "max": 31,
+  "box": "battle_text",
+  "speaker": "SAK",
+  "voice": "FR5-SAK-07",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7ac1",
+  "offset": 52429,
+  "ptr": [
+   16568
+  ],
+  "encoding": "cp932",
+  "jp": "しまった！{br}一騎に…！",
+  "en": "",
+  "max": 21,
+  "box": "battle_text",
+  "speaker": "SAK",
+  "voice": "FR5-SAK-08",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7ae1",
+  "offset": 52461,
+  "ptr": [
+   16594
+  ],
+  "encoding": "cp932",
+  "jp": "くそっ！敵か！？",
+  "en": "",
+  "max": 16,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "F5-KAZ-12",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7afd",
+  "offset": 52489,
+  "ptr": [
+   16620
+  ],
+  "encoding": "cp932",
+  "jp": "いや、今のは{br}マークドライの{br}ミスだ。",
+  "en": "",
+  "max": 36,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F13-SOU-77",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7b40",
+  "offset": 52556,
+  "ptr": [
+   16656
+  ],
+  "encoding": "cp932",
+  "jp": "要！{br}島を壊す気か？{br}落ち着け！",
+  "en": "",
+  "max": 30,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-63",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7b6a",
+  "offset": 52598,
+  "ptr": [
+   16682
+  ],
+  "encoding": "cp932",
+  "jp": "わかってる！{br}わかってるわよ！",
+  "en": "",
+  "max": 29,
+  "box": "battle_text",
+  "speaker": "SAK",
+  "voice": "FR5-SAK-09",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7ba8",
+  "offset": 52660,
+  "ptr": [
+   16718
+  ],
+  "encoding": "cp932",
+  "jp": "要！よせ！{br}島の兵器を壊すな！",
+  "en": "",
+  "max": 29,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-64",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7bd1",
+  "offset": 52701,
+  "ptr": [
+   16744
+  ],
+  "encoding": "cp932",
+  "jp": "わざと狙ってる{br}わけじゃないわよ！",
+  "en": "",
+  "max": 33,
+  "box": "battle_text",
+  "speaker": "SAK",
+  "voice": "FR5-SAK-10",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7c14",
+  "offset": 52768,
+  "ptr": [
+   16780
+  ],
+  "encoding": "cp932",
+  "jp": "きゃあ！",
+  "en": "",
+  "max": 8,
+  "box": "battle_text",
+  "speaker": "MYA",
+  "voice": "FR5-MYA-01",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7c27",
+  "offset": 52787,
+  "ptr": [
+   16806
+  ],
+  "encoding": "cp932",
+  "jp": "一騎、気をつけろ！{br}マークジーベンに{br}当たっているぞ！",
+  "en": "",
+  "max": 52,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-01",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7ca5",
+  "offset": 52913,
+  "ptr": [
+   16852
+  ],
+  "encoding": "cp932",
+  "jp": "だ、ダメッ！もう機体が持たない！",
+  "en": "",
+  "max": 32,
+  "box": "battle_text",
+  "speaker": "MYA",
+  "voice": "FR5-MYA-02",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7cd0",
+  "offset": 52956,
+  "ptr": [
+   16890
+  ],
+  "encoding": "cp932",
+  "jp": "マークジーベンがやられた！{br}遠見！無事か？",
+  "en": "",
+  "max": 41,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-02",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7d05",
+  "offset": 53009,
+  "ptr": [
+   16928
+  ],
+  "encoding": "cp932",
+  "jp": "だ、大丈夫…脱出するよ！",
+  "en": "",
+  "max": 24,
+  "box": "battle_text",
+  "speaker": "MYA",
+  "voice": "FR5-MYA-03",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7d28",
+  "offset": 53044,
+  "ptr": [
+   16966
+  ],
+  "encoding": "cp932",
+  "jp": "遠見は大丈夫か！？",
+  "en": "",
+  "max": 18,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "F5-KAZ-01",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7d45",
+  "offset": 53073,
+  "ptr": [
+   17004
+  ],
+  "encoding": "cp932",
+  "jp": "ああ…無事に脱出した。",
+  "en": "",
+  "max": 22,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-03",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7d74",
+  "offset": 53120,
+  "ptr": [
+   17032
+  ],
+  "encoding": "cp932",
+  "jp": "うわぁっ！！",
+  "en": "",
+  "max": 12,
+  "box": "battle_text",
+  "speaker": "MYA",
+  "voice": "FR5-MYA-04",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7d8b",
+  "offset": 53143,
+  "ptr": [
+   17058
+  ],
+  "encoding": "cp932",
+  "jp": "マークジーベンの{br}損傷が著しい。",
+  "en": "",
+  "max": 31,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-04",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7db5",
+  "offset": 53185,
+  "ptr": [
+   17072
+  ],
+  "encoding": "cp932",
+  "jp": "一騎！遠見を{br}援護してくれ！",
+  "en": "",
+  "max": 27,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-05",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7e0c",
+  "offset": 53272,
+  "ptr": [
+   17114
+  ],
+  "encoding": "cp932",
+  "jp": "このぉーッ！！",
+  "en": "",
+  "max": 14,
+  "box": "battle_text",
+  "speaker": "MYA",
+  "voice": "FR5-MYA-05",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7e25",
+  "offset": 53297,
+  "ptr": [
+   17152
+  ],
+  "encoding": "cp932",
+  "jp": "遠見！止まれ！",
+  "en": "",
+  "max": 14,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-06",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7e3e",
+  "offset": 53322,
+  "ptr": [
+   17190
+  ],
+  "encoding": "cp932",
+  "jp": "どうした！？",
+  "en": "",
+  "max": 12,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "F5-KAZ-02",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7e55",
+  "offset": 53345,
+  "ptr": [
+   17228
+  ],
+  "encoding": "cp932",
+  "jp": "勝手に突撃した！{br}変成意識で判断力を失っている！",
+  "en": "",
+  "max": 47,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-07",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7e8f",
+  "offset": 53403,
+  "ptr": [
+   17242
+  ],
+  "encoding": "cp932",
+  "jp": "遠見！僕の指示を聞いてくれ！",
+  "en": "",
+  "max": 28,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-08",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7eb7",
+  "offset": 53443,
+  "ptr": [
+   17280
+  ],
+  "encoding": "cp932",
+  "jp": "うわぁああーっ！！",
+  "en": "",
+  "max": 18,
+  "box": "battle_text",
+  "speaker": "MYA",
+  "voice": "FR5-MYA-06",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7ed4",
+  "offset": 53472,
+  "ptr": [
+   17318
+  ],
+  "encoding": "cp932",
+  "jp": "一騎、このままでは遠見が危ない！{br}援護しろ！",
+  "en": "",
+  "max": 43,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-09",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7f17",
+  "offset": 53539,
+  "ptr": [
+   17354
+  ],
+  "encoding": "cp932",
+  "jp": "うわぁっ！！",
+  "en": "",
+  "max": 12,
+  "box": "battle_text",
+  "speaker": "MYA",
+  "voice": "FR5-MYA-07",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7f2e",
+  "offset": 53562,
+  "ptr": [
+   17380
+  ],
+  "encoding": "cp932",
+  "jp": "遠見、大丈夫か！",
+  "en": "",
+  "max": 16,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-10",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7f4a",
+  "offset": 53590,
+  "ptr": [
+   17406
+  ],
+  "encoding": "cp932",
+  "jp": "な、なんとか…{br}大丈夫…っ！",
+  "en": "",
+  "max": 27,
+  "box": "battle_text",
+  "speaker": "MYA",
+  "voice": "FR5-MYA-08",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7f87",
+  "offset": 53651,
+  "ptr": [
+   17442
+  ],
+  "encoding": "cp932",
+  "jp": "か、一騎くんに、{br}当たっちゃった！？",
+  "en": "",
+  "max": 35,
+  "box": "battle_text",
+  "speaker": "MYA",
+  "voice": "FR5-MYA-09",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7fb5",
+  "offset": 53697,
+  "ptr": [
+   17468
+  ],
+  "encoding": "cp932",
+  "jp": "くそっ！敵か！？",
+  "en": "",
+  "max": 16,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "F5-KAZ-03",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_7fd1",
+  "offset": 53725,
+  "ptr": [
+   17494
+  ],
+  "encoding": "cp932",
+  "jp": "違う。今のは{br}遠見のミスだ。",
+  "en": "",
+  "max": 27,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F10-SOU-12",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_800d",
+  "offset": 53785,
+  "ptr": [
+   17530
+  ],
+  "encoding": "cp932",
+  "jp": "遠見！{br}島を壊す気か？{br}落ち着くんだ！",
+  "en": "",
+  "max": 36,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-12",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_803d",
+  "offset": 53833,
+  "ptr": [
+   17556
+  ],
+  "encoding": "cp932",
+  "jp": "わ、わかった…！",
+  "en": "",
+  "max": 16,
+  "box": "battle_text",
+  "speaker": "MYA",
+  "voice": "FR5-MYA-10",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_8070",
+  "offset": 53884,
+  "ptr": [
+   17592
+  ],
+  "encoding": "cp932",
+  "jp": "遠見！よせ！{br}島の兵器を壊すな！",
+  "en": "",
+  "max": 31,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-13",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_809b",
+  "offset": 53927,
+  "ptr": [
+   17618
+  ],
+  "encoding": "cp932",
+  "jp": "わ、わかってるよ！",
+  "en": "",
+  "max": 18,
+  "box": "battle_text",
+  "speaker": "MYA",
+  "voice": "FR5-MYA-11",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_80cd",
+  "offset": 53977,
+  "ptr": [
+   17654
+  ],
+  "encoding": "cp932",
+  "jp": "うわっ！{br}攻撃されたッ！",
+  "en": "",
+  "max": 23,
+  "box": "battle_text",
+  "speaker": "KOU",
+  "voice": "FR5-KOU-01",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_80ef",
+  "offset": 54011,
+  "ptr": [
+   17680
+  ],
+  "encoding": "cp932",
+  "jp": "一騎、気をつけろ！{br}マークフィアーに{br}当たっているぞ！",
+  "en": "",
+  "max": 52,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-16",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_8165",
+  "offset": 54129,
+  "ptr": [
+   17726
+  ],
+  "encoding": "cp932",
+  "jp": "う、うわあーっ！やられたっ！",
+  "en": "",
+  "max": 28,
+  "box": "battle_text",
+  "speaker": "KOU",
+  "voice": "FR5-KOU-02",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_818c",
+  "offset": 54168,
+  "ptr": [
+   17764
+  ],
+  "encoding": "cp932",
+  "jp": "甲洋、落ち着け。{br}脱出装置は作動するな？",
+  "en": "",
+  "max": 39,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-17",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_81bf",
+  "offset": 54219,
+  "ptr": [
+   17802
+  ],
+  "encoding": "cp932",
+  "jp": "だ、大丈夫だ！脱出する！",
+  "en": "",
+  "max": 24,
+  "box": "battle_text",
+  "speaker": "KOU",
+  "voice": "FR5-KOU-03",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_81e2",
+  "offset": 54254,
+  "ptr": [
+   17840
+  ],
+  "encoding": "cp932",
+  "jp": "了解した。{br}マークフィアーが戦線離脱する。",
+  "en": "",
+  "max": 41,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-18",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_8222",
+  "offset": 54318,
+  "ptr": [
+   17868
+  ],
+  "encoding": "cp932",
+  "jp": "うああっ！",
+  "en": "",
+  "max": 10,
+  "box": "battle_text",
+  "speaker": "KOU",
+  "voice": "FR5-KOU-04",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_8237",
+  "offset": 54339,
+  "ptr": [
+   17894
+  ],
+  "encoding": "cp932",
+  "jp": "マークフィアーの{br}損傷が著しい。",
+  "en": "",
+  "max": 31,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-19",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_8261",
+  "offset": 54381,
+  "ptr": [
+   17908
+  ],
+  "encoding": "cp932",
+  "jp": "一騎！{br}援護できるか？",
+  "en": "",
+  "max": 21,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-20",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_82ac",
+  "offset": 54456,
+  "ptr": [
+   17950
+  ],
+  "encoding": "cp932",
+  "jp": "お、俺…どうしたらいいんだ…",
+  "en": "",
+  "max": 28,
+  "box": "battle_text",
+  "speaker": "KOU",
+  "voice": "FR5-KOU-05",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_82d3",
+  "offset": 54495,
+  "ptr": [
+   17988
+  ],
+  "encoding": "cp932",
+  "jp": "甲洋！動け！",
+  "en": "",
+  "max": 12,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-21",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_82ea",
+  "offset": 54518,
+  "ptr": [
+   18026
+  ],
+  "encoding": "cp932",
+  "jp": "甲洋がどうしたんだ？",
+  "en": "",
+  "max": 20,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "F5-KAZ-04",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_8309",
+  "offset": 54549,
+  "ptr": [
+   18064
+  ],
+  "encoding": "cp932",
+  "jp": "動かなくなった…{br}変成意識のせいで混乱している！",
+  "en": "",
+  "max": 47,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-22",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_834e",
+  "offset": 54618,
+  "ptr": [
+   18100
+  ],
+  "encoding": "cp932",
+  "jp": "うああーっ！",
+  "en": "",
+  "max": 12,
+  "box": "battle_text",
+  "speaker": "KOU",
+  "voice": "FR5-KOU-06",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_8365",
+  "offset": 54641,
+  "ptr": [
+   18126
+  ],
+  "encoding": "cp932",
+  "jp": "甲洋、大丈夫か！？{br}早く立ち上がれ！",
+  "en": "",
+  "max": 35,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-23",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_8394",
+  "offset": 54688,
+  "ptr": [
+   18152
+  ],
+  "encoding": "cp932",
+  "jp": "くッ…なんとか{br}立てるかな…",
+  "en": "",
+  "max": 27,
+  "box": "battle_text",
+  "speaker": "KOU",
+  "voice": "FR5-KOU-07",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_83ce",
+  "offset": 54746,
+  "ptr": [
+   18188
+  ],
+  "encoding": "cp932",
+  "jp": "くそっ！敵か！？",
+  "en": "",
+  "max": 16,
+  "box": "battle_text",
+  "speaker": "KAZ",
+  "voice": "F5-KAZ-05",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_83e9",
+  "offset": 54773,
+  "ptr": [
+   18214
+  ],
+  "encoding": "cp932",
+  "jp": "いや…今のは{br}甲洋のミスだ。",
+  "en": "",
+  "max": 27,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F9-SOU-25",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_8410",
+  "offset": 54812,
+  "ptr": [
+   18240
+  ],
+  "encoding": "cp932",
+  "jp": "しまった…{br}ごめん、一騎。",
+  "en": "",
+  "max": 25,
+  "box": "battle_text",
+  "speaker": "KOU",
+  "voice": "FR5-KOU-08",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_8448",
+  "offset": 54868,
+  "ptr": [
+   18272
+  ],
+  "encoding": "cp932",
+  "jp": "甲洋！{br}島を壊す気か？{br}落ち着くんだ！",
+  "en": "",
+  "max": 36,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-25",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_8478",
+  "offset": 54916,
+  "ptr": [
+   18298
+  ],
+  "encoding": "cp932",
+  "jp": "ごめん！総士！",
+  "en": "",
+  "max": 14,
+  "box": "battle_text",
+  "speaker": "KOU",
+  "voice": "FR5-KOU-09",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_84a7",
+  "offset": 54963,
+  "ptr": [
+   18334
+  ],
+  "encoding": "cp932",
+  "jp": "甲洋！やめろ！{br}島の兵器を壊すな！",
+  "en": "",
+  "max": 33,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-26",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_84d4",
+  "offset": 55008,
+  "ptr": [
+   18360
+  ],
+  "encoding": "cp932",
+  "jp": "わ、わかってるさ！{br}だけど、うまく敵に{br}当たらないんだ！",
+  "en": "",
+  "max": 54,
+  "box": "battle_text",
+  "speaker": "KOU",
+  "voice": "FR5-KOU-10",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_8528",
+  "offset": 55092,
+  "ptr": [
+   18434
+  ],
+  "encoding": "cp932",
+  "jp": "皆城くん。状況は？",
+  "en": "",
+  "max": 18,
+  "box": "battle_text",
+  "speaker": "MYA",
+  "voice": "Fr5-MYA-12",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_8545",
+  "offset": 55121,
+  "ptr": [
+   18460
+  ],
+  "encoding": "cp932",
+  "jp": "追って指示する。{br}くれぐれも{br}無理をするな。",
+  "en": "",
+  "max": 42,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-14",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_857b",
+  "offset": 55175,
+  "ptr": [
+   18486
+  ],
+  "encoding": "cp932",
+  "jp": "了解。",
+  "en": "",
+  "max": 6,
+  "box": "battle_text",
+  "speaker": "MYA",
+  "voice": "Fr5-MYA-13",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_858d",
+  "offset": 55193,
+  "ptr": [
+   18518
+  ],
+  "encoding": "cp932",
+  "jp": "どうして人間同士で{br}戦争なんてするんだ！",
+  "en": "",
+  "max": 39,
+  "box": "battle_text",
+  "speaker": "KOU",
+  "voice": "FR5-KOU-11",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_85bf",
+  "offset": 55243,
+  "ptr": [
+   18544
+  ],
+  "encoding": "cp932",
+  "jp": "甲洋。彼らも{br}フェストゥムと同じ{br}…僕たちの敵だ。",
+  "en": "",
+  "max": 48,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-27",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_85fb",
+  "offset": 55303,
+  "ptr": [
+   18576
+  ],
+  "encoding": "cp932",
+  "jp": "あたしは人間と{br}戦いたいんじゃ{br}ないわ！",
+  "en": "",
+  "max": 38,
+  "box": "battle_text",
+  "speaker": "SAK",
+  "voice": "FR5-SAK-11",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_862c",
+  "offset": 55352,
+  "ptr": [
+   18602
+  ],
+  "encoding": "cp932",
+  "jp": "彼らも{br}フェストゥムと同じ{br}…僕たちの敵だ。",
+  "en": "",
+  "max": 42,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-65",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_8662",
+  "offset": 55406,
+  "ptr": [
+   18634
+  ],
+  "encoding": "cp932",
+  "jp": "なんだよこの天気…{br}不吉だなぁ。",
+  "en": "",
+  "max": 31,
+  "box": "battle_text",
+  "speaker": "KEN",
+  "voice": "FR5-KEN-10",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_868d",
+  "offset": 55449,
+  "ptr": [
+   18666
+  ],
+  "encoding": "cp932",
+  "jp": "人類軍ごときが{br}剛瑠島に何用だ！",
+  "en": "",
+  "max": 31,
+  "box": "battle_text",
+  "speaker": "MAM",
+  "voice": "FR5-MAM-13",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_86ca",
+  "offset": 55510,
+  "ptr": [
+   18744
+  ],
+  "encoding": "cp932",
+  "jp": "一騎くんは無事？",
+  "en": "",
+  "max": 16,
+  "box": "battle_text",
+  "speaker": "MYA",
+  "voice": "FR5-MYA-14",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_86e5",
+  "offset": 55537,
+  "ptr": [
+   18770
+  ],
+  "encoding": "cp932",
+  "jp": "大丈夫だ。{br}きみも指示どおりに{br}行動してくれ。",
+  "en": "",
+  "max": 44,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-15",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_871d",
+  "offset": 55593,
+  "ptr": [
+   18802
+  ],
+  "encoding": "cp932",
+  "jp": "総士、もう増援は{br}来ないよな！？",
+  "en": "",
+  "max": 31,
+  "box": "battle_text",
+  "speaker": "KOU",
+  "voice": "FR5-KOU-12",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_8747",
+  "offset": 55635,
+  "ptr": [
+   18828
+  ],
+  "encoding": "cp932",
+  "jp": "今のところ{br}反応はない。",
+  "en": "",
+  "max": 23,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-28",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_876a",
+  "offset": 55670,
+  "ptr": [
+   18860
+  ],
+  "encoding": "cp932",
+  "jp": "一騎の状況は？",
+  "en": "",
+  "max": 14,
+  "box": "battle_text",
+  "speaker": "SAK",
+  "voice": "FR5-SAK-12",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_8783",
+  "offset": 55695,
+  "ptr": [
+   18886
+  ],
+  "encoding": "cp932",
+  "jp": "マークドライ、{br}今は自機の攻守に{br}専念しろ。",
+  "en": "",
+  "max": 42,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-66",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_87b9",
+  "offset": 55749,
+  "ptr": [
+   18918
+  ],
+  "encoding": "cp932",
+  "jp": "もう増援は{br}来ないでくれよ…",
+  "en": "",
+  "max": 27,
+  "box": "battle_text",
+  "speaker": "KEN",
+  "voice": "FR5-KEN-11",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_87df",
+  "offset": 55787,
+  "ptr": [
+   18944
+  ],
+  "encoding": "cp932",
+  "jp": "今のところ{br}反応はないが…{br}油断はするな。",
+  "en": "",
+  "max": 40,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-38",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_8813",
+  "offset": 55839,
+  "ptr": [
+   18976
+  ],
+  "encoding": "cp932",
+  "jp": "フ…この程度か。{br}ゴウバインの{br}相手ではないわ。",
+  "en": "",
+  "max": 46,
+  "box": "battle_text",
+  "speaker": "MAM",
+  "voice": "FR5-MAM-14",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "s05_884c",
+  "offset": 55896,
+  "ptr": [
+   19002
+  ],
+  "encoding": "cp932",
+  "jp": "マークフュンフ{br}気を抜くな。",
+  "en": "",
+  "max": 27,
+  "box": "battle_text",
+  "speaker": "SOU",
+  "voice": "F5-SOU-51",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -8,3 +8,5 @@ One line each: the reference file it belongs in, then the fact.
 - graphics.md: GIMs inside `.gfp`/`.gmo` files are missed by a `*.gim` sweep; run `gim.py scan` over the other extensions too.
 - setup.md: the guard hook matches the publish command's name inside docs text written by a heredoc; use the Write tool.
 - platform-psp.md: iso9660.patch appends an oversized file and leaves the old copy readable. Clear the original test payload in the scratch ISO to prove a relocation.
+- platform-psp.md: ELF relocations can be out of instruction order. Pair lows by base register and target segment, then check control flow before treating apparent string interiors as pointers.
+- pipeline.md: NUL splitting misses aligned strings glued to floats. Check relocation targets independently, including short repeated choices.

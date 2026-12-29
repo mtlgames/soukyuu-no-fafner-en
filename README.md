@@ -25,6 +25,7 @@ Progress: `docs/status.md`.
 | Path | What it is |
 |---|---|
 | `build.py` | Builds the patched image from your dump. |
+| `script/`, `tbl/` | Japanese source and translation fields, plus the source encoding tables. |
 | `glossary.md` | Binding names, terms and style rules. |
 | `tools/` | Python tools the build and the checks use. |
 | `tests/` | pytest suite. |

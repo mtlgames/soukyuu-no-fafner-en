@@ -1,0 +1,18 @@
+[
+ {
+  "id": "param_00158",
+  "offset": 344,
+  "ptr": [
+   "TITLE"
+  ],
+  "encoding": "utf-8",
+  "jp": "蒼穹のファフナー",
+  "en": "",
+  "max": 127,
+  "box": "xmb",
+  "speaker": "",
+  "voice": "",
+  "status": "todo",
+  "notes": ""
+ }
+]
