@@ -12,4 +12,6 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| archives.md | disc layout, PIDX0, FSTS, LZSS | verified; EBOOT-side sector tables unchecked |
+| text.md | encoding, pointers, text ranges, free space, font | script verified; EBOOT ranges approximate; font a guess |
+| graphics.md | every graphic and movie with Japanese | static sweep; marker tour pending (phase 5) |

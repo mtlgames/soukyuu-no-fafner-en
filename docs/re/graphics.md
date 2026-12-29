@@ -1,0 +1,33 @@
+# Graphics-text survey
+
+Method (phase 1): static sweep of every unique `.gim`/`.png` (`tools/gfxsheets.py`, 1,063 textures) read by three
+reviewers; embedded GIMs in `.gmo` (19 viewed) and `.gfp` portraits (placeholders found by colour count, so a
+full-colour portrait with lettering would be missed); one movie frame every 3 s. Not yet done: a marker-build tour
+(phase 5), which catches text this missed. Paths are under `data/` in the unpacked archives; every copy of a texture
+(FILESET, BTLCHR, gfp) must get the replacement.
+
+## Japanese: redraw (D5)
+| Where | Text |
+|---|---|
+| `menu/title/ti_men0..7` | title menu: ニューゲーム, アドバンスモード, 続きから, サウンド設定, おまけ, アルバム, BGM再生, フリープレイ |
+| `menu/title/omke_00,01,02,06,09` | アルバム, BGM再生, フリープレイ, おまけ, サウンド設定 |
+| `menu/title/ti_logo`, `extra/back.png`, `extra/icon.png`, `extra/icon0.png`, `PSP_GAME/ICON0.PNG` | logo 蒼穹のファフナー (some with "Dead Aggressor"); D5: keep only if there is no official English logo |
+| `menu/title/ti_copy` | © XEBEC・竜宮島役場 © BANDAI 2005 |
+| `menu/rat/imit_bk00..05` | map name plates: 竜宮島, アルヴィス, ブルク, シェルター, デビルレイ, 新国連軍基地 |
+| `menu/rat/imit_bk06` | logo |
+| `menu/*/cp_00`, `cp_00_a` .. `cp_13_a` | chapter cards: 第 話, 楽園, 戦場, リンドブルム, 戦友, 新手, 出発, 罠, 廃墟, 強襲, ザイン, 帰還, 終焉, 故郷, 飛翔 |
+| `menu/*/cp_01_b` | ひらがな, 12 copies (looks like a placeholder ruby) |
+| `menu/result/rslt_02..04` | ファフナー損害, 竜宮島被害, 敵撃破数 |
+| `battle/interface/2d/areagai0` | 作戦エリア外 warning |
+| `CHARA:data/character/bg_school_room, bg_tat_bath, bg_tat_gym, bg_tat_town_2, end_sak` | signs, posters, scrolls in background art (要流, 菓子・玩具 西尾商店; rest unreadable at sheet size) |
+| `CHARA:data/character/*.gfp` frame at offset 0x20 (scst_nml_fpc, sfmi_fem_fav, smya_{agm,fem,hpm,nmh,sdm,spm}_ffc, stba_fem_fav, syki_{fem,sdm}_fav) | unfinished-expression placeholders: mood, character name, 正面. Unknown whether any scene shows them |
+
+## Movies (`DATA/MOVIE`)
+- `OPENING.PMF`, `ENDING_A.PMF`, `ENDING_B.PMF`: Japanese staff credits (and cast, in the endings) burned in; D3: English.
+- `MOV_00..07`: no lettering in the sampled frames.
+- Voice in any movie: unchecked (ffmpeg lists only video in a PMF; record the audio from PPSSPP).
+
+## Already English (no work; fonts to match)
+HUD labels and weapon/target name plates (`battle/interface/2d`), NOW LOADING, mission banners (MISSION COMPLETE,
+GAME OVER), RESULT, RANK and rank letters, OPERATION, SOUND VOLUME, MOVIE badge, unit numbers on models,
+company logos.
