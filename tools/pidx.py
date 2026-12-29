@@ -12,8 +12,8 @@ def u32(d, o):
     return struct.unpack_from("<I", d, o)[0]
 
 
-def entries(d):
-    """[(path, data offset, size, offset of the entry's record)] for every file in the archive."""
+def entries(d, *, flat=False):
+    """(path, data offset, size, record offset) tuples. Use flat=True for the IDX's second table."""
     if d[:8] != b"PIDX0\0\0\0":
         raise ValueError("not a PIDX0 archive")
     count, table, pool = u32(d, 0x10), u32(d, 0x18), u32(d, 0x20)
@@ -22,9 +22,9 @@ def entries(d):
         return d[pool + o:d.index(b"\0", pool + o)].decode("cp932")
 
     out = []
-    if count:  # tree: 24-byte records from 0x50, record 0 is the root
+    indexed = u32(d, 8) > 1  # in the IDX the high word names the archive
+    if count and not flat:  # tree: 24-byte records, record 0 is the root
         base = u32(d, 0x0C)
-        indexed = u32(d, 8) > 1  # FAFNIR.IDX indexes four archives, a .DAT only itself
 
         def walk(i, prefix):
             rec = base + 24 * i
@@ -41,7 +41,50 @@ def entries(d):
         for i in range(u32(d, table)):
             rec = table + u32(d, table + 4 + 4 * i)
             name_off, hi, lo, size = struct.unpack_from("<4I", d, rec)
-            out.append((name(name_off), hi << 32 | lo, size, rec))
+            out.append((name(name_off), lo if indexed else hi << 32 | lo, size, rec))
+    return out
+
+
+def index_records(index):
+    """Map each (DAT, path) to the offset and size fields to rewrite in the shared IDX."""
+    pool = u32(index, 0x20)
+    records = {}
+    for flat in (False, True):
+        for path, _, _, rec in entries(index, flat=flat):
+            fields = rec + (8 if flat else 12)
+            start = pool + u32(index, fields - 4)
+            archive = index[start:index.index(b"\0", start)].decode("ascii").upper()
+            key = archive, path
+            if key in records:
+                raise ValueError(f"duplicate IDX key {key}")
+            records[key] = fields
+    return records
+
+
+def repack(data, archive, index, records, transform):
+    """Rebuild a DAT in physical order. Append outgrown files so other offsets stay stable."""
+    flat = not u32(data, 0x10)
+    header_end = u32(data, 0x20) + u32(data, 0x24)
+    out = bytearray(data[:header_end])
+    out.extend(bytes(-len(out) % 2048))
+    overflow = bytearray()
+    for path, off, size, rec in sorted(entries(data), key=lambda row: row[1]):
+        fields = records.pop((archive, path))
+        if off != len(out) or struct.unpack_from("<II", index, fields) != (off, size):
+            raise ValueError(f"IDX disagrees with {archive}: {path}")
+        payload = transform(path, data[off:off + size])
+        capacity = size + (-size % 2048)
+        if len(payload) > capacity:
+            off = len(data) + len(overflow)
+            overflow.extend(payload)
+            overflow.extend(bytes(-len(overflow) % 2048))
+            out.extend(bytes(capacity))
+        else:
+            out.extend(payload)
+            out.extend(bytes(capacity - len(payload)))
+        struct.pack_into("<II", index, fields, off, len(payload))
+        struct.pack_into("<III", out, rec + (4 if flat else 8), 0, off, len(payload))
+    out.extend(overflow)
     return out
 
 

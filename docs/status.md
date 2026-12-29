@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 3. Identity build, not started. Phase 0-2 passed (phase 2 debug tool passed 2026-12-30).
+- **Phase:** 4. Extract, not started. Phases 0-3 passed (identity build verified 2026-12-30).
 - **Done:** repo wired; boot route to the first dialogue (`tools/routes/boot.txt`); recon in `docs/re/`
   (`archives.md`, `text.md`, `graphics.md`); readers `tools/pidx.py`, `tools/fsts.py`; texture sheets
   `tools/gfxsheets.py`; phase 2 PSP debug tool (`tools/debug/warp.py`, `tools/debug/scenes.tsv`,
@@ -11,10 +11,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
   weapon unlock, briefing + all submenus incl. weapon list, 3D battles, battle pause, result screen,
   game over, post-battle rank dialogues, interval maps/talk, Route A & B ending movies and epilogues),
   3 edited save cases (`work/saves/case_*`), and FES string viewer verified (`54/54 ok`, zero duplicate shots).
-  `build.py` still makes no edits.
-- **Next:** phase 3, identity build: unpack and repack `FAFNIR.DAT`, `CHARA.DAT`, `FILESET.DAT`, `BTLCHR.DAT`,
-  `FAFNIR.IDX`, `EBOOT.BIN` and ISO9660 with no edits and assert byte-identical output as a test; corrupt-and-boot
-  a moved file to rule out EBOOT sector tables.
+  Phase 3 rebuilds all four DATs, both IDX tables, FSTS members and the ISO, checking the decrypted EBOOT
+  against BOOT.BIN and preserving its signed bytes. `tests/test_identity.py` passed all three tests.
+  `build/fafner_en.iso` still matches `rom.sha1`. PPSSPP smoke reached line three (`work/qa/identity/final.png`).
+  A separate cold boot loaded a changed and relocated stage01.fes from a moved DAT (`docs/re/archives.md`).
+- **Next:** phase 4. Extract the 14 FES pools and EBOOT text to `script/` with byte roundtrip and coverage
+  tests against the original. Verify FES references and distinguish UI strings from binary noise in the
+  EBOOT ranges (`docs/re/text.md`). Keep the phase 3 gate building with no replacements.
 - **Before the glossary (phase 4-6):** look up official English title and names (D2).
 - **Open:** font layout (`fontlist.fnt`), half-width support, movie voices (`docs/re/`).
 - **Open bugs:** none known.

@@ -36,11 +36,12 @@ Progress: `docs/status.md`.
 
 ## Build your own patched ROM
 
-Needs Python 3.12+ with pytest, and your own dump of the Japanese game.
+Needs Python 3.12+ with pyeboot and pytest, and your own dump of the Japanese game.
 
 ```sh
 git clone https://github.com/mtlgames/soukyuu-no-fafner-en
 cd soukyuu-no-fafner-en
+python -m pip install pyeboot==0.3.0 pytest
 # copy your dump to: rom/Soukyuu no Fafner.iso
 #   (421134336 bytes, SHA-1 546d3b14fc76ef8535483919b5f353bb355fe732; the build refuses any other dump, see rom.sha1)
 python -X utf8 build.py                                # -> build/fafner_en.iso

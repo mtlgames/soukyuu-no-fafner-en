@@ -5,26 +5,85 @@
 Refuses any dump other than the one in rom.sha1.
 """
 import sys
+from functools import cache
 from pathlib import Path
+from tempfile import TemporaryDirectory
+
+import pyeboot
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "tools"))
 import check_rom  # noqa: E402
+import fsts  # noqa: E402
 import iso9660  # noqa: E402
+import pidx  # noqa: E402
 
 ISO = ROOT / "rom" / "Soukyuu no Fafner.iso"
 OUT = ROOT / "build" / "fafner_en.iso"
+USR = "/PSP_GAME/USRDIR/"
+SYS = "/PSP_GAME/SYSDIR/"
 
 
-def edits():
-    """{path in the image: new bytes}. Empty until phase 3 adds the archive repack."""
-    return {}
+def original_eboot(encrypted, boot):
+    """Verify the ELF against BOOT.BIN and retain the original signed envelope for identity."""
+    with TemporaryDirectory() as tmp:
+        src, dst = Path(tmp) / "EBOOT.BIN", Path(tmp) / "EBOOT.ELF"
+        src.write_bytes(encrypted)
+        if not pyeboot.decrypt(str(src), str(dst)) or dst.read_bytes() != boot:
+            raise ValueError("EBOOT.BIN does not decrypt to BOOT.BIN")
+        return src.read_bytes()
 
 
-def build(out=OUT):
+def repack(replacements):
+    """Read the verified disc, applying path-keyed changes to loose and bundled copies."""
+    unused = set(replacements)
+
+    def replace(path, original):
+        unused.discard(path)
+        return replacements.get(path, original)
+
+    @cache
+    def member(path, packed, size):
+        matches = []
+        plain = fsts.decompress(packed, matches=matches)
+        if len(plain) != size or packed[:4] not in (fsts.MAGIC, fsts.STORED):
+            raise ValueError(f"bad FSTS member: {path}")
+        new = replace(path, plain)
+        encoded = fsts.compress(new, stored=packed[:4] == fsts.STORED,
+                                matches=matches if new == plain else None)
+        if new == plain and encoded != packed:
+            raise ValueError(f"FSTS identity failed: {path}")
+        return encoded, len(new)
+
+    def bundle(path, data):
+        return fsts.repack(data, member)
+
+    files = {}
+    with ISO.open("rb") as disc:
+        for path, lba, size, _ in iso9660.listing(disc):
+            disc.seek(lba * 2048)
+            files[path] = disc.read(size)
+    files[SYS + "EBOOT.BIN"] = original_eboot(files[SYS + "EBOOT.BIN"], files[SYS + "BOOT.BIN"])
+    index = bytearray(files[USR + "FAFNIR.IDX"])
+    records = pidx.index_records(index)
+    for name in ("FAFNIR.DAT", "CHARA.DAT", "FILESET.DAT", "BTLCHR.DAT"):
+        transform = bundle if name in ("FILESET.DAT", "BTLCHR.DAT") else replace
+        files[USR + name] = pidx.repack(files[USR + name], name, index, records, transform)
+    if records:
+        raise ValueError(f"unmatched IDX entries: {list(records)[:5]}")
+    if unused:
+        raise ValueError(f"unknown member paths: {sorted(unused)}")
+    files[USR + "FAFNIR.IDX"] = index
+    member.cache_clear()
+    return files
+
+
+def build(out=OUT, *, replacements=None):
     check_rom.check()
+    if out.exists() and out.samefile(ISO):
+        raise ValueError("cannot overwrite the source ISO")
     out.parent.mkdir(parents=True, exist_ok=True)
-    iso9660.patch(str(ISO), str(out), edits())
+    iso9660.patch(str(ISO), str(out), repack(replacements or {}))
     return out
 
 
