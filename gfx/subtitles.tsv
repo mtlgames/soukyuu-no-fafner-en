@@ -1,0 +1,5 @@
+# English subtitles burned into the movies (tools/movies.py). Speech found with faster-whisper large-v3; MOV_01 is the only
+# story movie with any. 言っておけ was misheard: the line runs on into 俺は, so it is 言っておくけど.
+# movie	start s	end s	speaker	Japanese	English
+MOV_01	28.5	32.4	Kazuki	最初に言っておくけど、俺は飛んだことないからな。	Just so you know, I've never flown before.
+MOV_01	33.0	36.4	Soshi	僕たち二人なら、飛べるさ。	The two of us together... We can fly.

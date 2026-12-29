@@ -1,0 +1,362 @@
+# Burned-in movie lettering. Read by tools/movies.py. Tab separated; frame numbers from 0.
+# @ movie id first last hold-first-last boxes(x0,y0,x1,y1 of the Japanese, space separated)
+# rows: x  y(line centre)  align(l/c/r)  size  Japanese  English
+# roll: y is the row of the scrolled strip; logo: frames are in movies.py.
+@	OPENING	A	36	118	50-100	130,120,350,148
+234	134	c	19	原作　XEBEC	Original Work    XEBEC
+@	OPENING	B	262	378	275-350	160,188,465,256
+300	200	r	18	プロデューサー	Producer
+318	200	l	18	後藤 能孝	Yoshitaka Goto
+318	221	l	18	磯貝 健夫	Takeo Isogai
+318	242	l	18	矢島 良一	Ryoichi Yajima
+@	OPENING	C	388	512	412-470	20,218,310,264
+22	230	l	17	脚本	Screenplay
+112	230	l	18	山野辺 一記	Kazuki Yamanobe
+112	251	l	18	EDGE WORKS	EDGE WORKS
+@	OPENING	D	558	692	582-650	28,24,250,68 252,212,462,260
+35	36	l	17	キャラクターデザイン	Character Design
+100	57	l	19	平井 久司	Hisashi Hirai
+262	225	l	17	メカニックデザイン	Mechanical Design
+325	246	l	19	鷲尾 直広	Naohiro Washio
+@	OPENING	E	1074	1238	1095-1215	20,222,298,250
+174	236	r	17	メインプログラマー	Main Programmer
+188	236	l	19	妹尾 真一	Shinichi Senoo
+@	OPENING	F	1288	1415	1300-1390	28,22,250,68 225,214,445,258
+36	35	l	17	アートディレクション	Art Direction
+100	56	l	19	宇留間 玲	Rei Uruma
+232	226	l	17	サウンドディレクション	Sound Direction
+300	246	l	19	仁志田 竜司	Ryuji Nishida
+@	OPENING	G	1438	1610	1460-1580	222,224,456,250
+322	236	r	17	制作・進行	Production Manager
+336	236	l	19	米山 信治	Shinji Yoneyama
+@	OPENING	H	1706	1822	1720-1795	46,20,210,244
+56	32	l	17	オープニングテーマ曲	Opening Theme
+65	66	l	18	「Shangri-La」	"Shangri-La"
+100	98	r	17	作詞	Lyrics
+115	98	l	18	atsuko	atsuko
+100	130	r	17	作曲	Music
+115	130	l	18	atsuko	atsuko
+115	163	l	18	KATSU	KATSU
+100	195	r	17	編曲	Arrangement
+115	195	l	18	KATSU	KATSU
+100	228	r	17	歌	Vocals
+115	228	l	18	angela	angela
+@	OPENING	I	2100	2186	2112-2170	54,54,126,78 168,54,438,146
+10	65	l	15	制作協力	Production Cooperation
+186	68	l	18	中西 豪（キングレコード）	Go Nakanishi (King Records)
+186	100	l	18	千野 孝敏（XEBEC）	Takatoshi Chino (XEBEC)
+186	132	l	18	築山 耕治（XEBEC）	Koji Tsukiyama (XEBEC)
+@	OPENING	J	2478	2571	2495-2550	22,212,240,238
+116	224	r	17	ディレクター	Director
+130	224	l	19	飯塚 正樹	Masaki Iizuka
+@	OPENING	K	2569	2669	2590-2669	146,144,366,244
+154	155	l	17	--------- 製作 ---------	--------- Produced by ---------
+154	174	l	18	株式会社バンダイ	Bandai Co., Ltd.
+154	213	l	17	©XEBEC・竜宮島役場	© XEBEC, Tatsumiya Island Town Hall
+154	232	l	18	©BANDAI 2005	© BANDAI 2005
+@	ENDING_A	01	32	136	56-104	24,18,310,104 186,172,466,258
+30	29	l	18	-------------CAST-------------	------------- CAST -------------
+30	50	l	18	真壁 一騎	Kazuki Makabe
+195	50	l	18	石井 真	Makoto Ishii
+30	71	l	18	皆城 総士	Soshi Minashiro
+195	71	l	18	喜安 浩平	Kohei Kiyasu
+30	92	l	18	遠見 真矢	Maya Tomi
+195	92	l	18	松本 まりか	Marika Matsumoto
+188	184	l	18	カノン・メンフィス	Canon Memphis
+336	184	l	18	小林 沙苗	Sanae Kobayashi
+188	204	l	18	小楯 衛	Mamoru Kodate
+336	204	l	18	斎賀 みつき	Mitsuki Saiga
+188	225	l	18	近藤 剣司	Kenji Kondo
+336	225	l	18	白石 稔	Minoru Shiraishi
+188	246	l	18	要 咲良	Sakura Kaname
+336	246	l	18	新井 里美	Satomi Arai
+@	ENDING_A	02	120	220	144-200	24,18,270,82 186,172,466,258
+30	30	l	18	春日井 甲洋	Koyo Kasugai
+195	30	l	18	入野 自由	Miyu Irino
+30	50	l	18	羽佐間 翔子	Shoko Hazama
+195	50	l	18	松来 未祐	Miyu Matsuki
+30	71	l	18	皆城 乙姫	Tsubaki Minashiro
+195	71	l	18	仲西 環	Tamaki Nakanishi
+188	184	l	18	真壁 史彦	Fumihiko Makabe
+336	184	l	18	田中 正彦	Masahiko Tanaka
+188	204	l	18	日野 道生	Michio Hino
+336	204	l	18	堀 秀行	Hideyuki Hori
+188	224	l	18	狩谷 由紀恵	Yukie Kariya
+336	224	l	18	沢海 陽子	Yoko Soumi
+188	245	l	18	遠見 弓子	Yumiko Tomi
+336	245	l	18	ゆかな	Yukana
+@	ENDING_A	03	212	312	240-290	24,18,310,82 186,192,466,258
+30	30	l	18	羽佐間 容子	Yoko Hazama
+195	30	l	18	葛城 七穂	Nanaho Katsuragi
+30	50	l	18	小楯 保	Tamotsu Kodate
+195	50	l	18	高瀬 右光	Akimitsu Takase
+30	71	l	18	日野 洋治	Yoji Hino
+195	71	l	18	小杉 十郎太	Jurota Kosugi
+188	204	l	18	イドゥン	Idun
+336	204	l	18	真殿 光昭	Mitsuaki Madono
+188	224	l	18	新国連兵士	Neo UN Soldier
+336	224	l	18	新垣 樽助	Tarusuke Shingaki
+188	245	l	18	ショコラ	Chocolat
+336	245	l	18	白石 涼子	Ryoko Shiraishi
+@	ENDING_A	04	320	420	344-400	24,16,466,260
+30	30	l	18	---------音響スタッフ---------	--------- SOUND STAFF ---------
+30	79	l	18	演出	Direction
+182	79	l	18	カシワクラ ツトム（Magus）	Tsutomu Kashiwakura (Magus)
+30	102	l	18	録音	Recording
+182	102	l	18	中嶋 克（アオイスタジオ）	Katsu Nakajima (Aoi Studio)
+30	126	l	18	録音助手	Recording Assistant
+182	126	l	18	鳥羽瀬 縁（アオイスタジオ）	Yukari Tobase (Aoi Studio)
+30	150	l	18	効果	Sound Effects
+182	150	l	18	倉橋 裕宗（サウンドボックス）	Hiromune Kurahashi (Sound Box)
+30	198	l	18	録音スタジオ	Recording Studio
+201	198	l	18	アオイスタジオ	Aoi Studio
+30	222	l	18	音響制作	Sound Production
+201	222	l	18	テクノサウンド	Techno Sound
+201	246	l	18	中島 朋子	Tomoko Nakajima
+@	ENDING_A	05	422	515	448-496	24,16,330,226
+30	30	l	18	------------STAFF------------	------------ STAFF ------------
+50	69	l	18	エグゼクティブプロデューサー	Executive Producer
+188	111	l	18	鵜之澤 伸	Shin Unozawa
+50	162	l	18	ゼネラルプロデューサー	General Producer
+188	205	l	18	東海林 隆	Takashi Shoji
+@	ENDING_A	06	512	612	536-592	44,34,434,238
+50	48	l	18	チーフプロデューサー	Chief Producer
+187	90	l	18	西澤 冬樹	Fuyuki Nishizawa
+187	111	l	18	堀内 美康	Yoshiyasu Horiuchi
+50	162	l	18	プロデューサー	Producer
+187	205	l	18	後藤 能孝	Yoshitaka Goto
+187	225	l	18	磯貝 健夫（ベック）	Takeo Isogai (BEC)
+@	ENDING_A	07	624	720	648-696	24,16,300,200
+30	30	l	18	-------GAME STAFF-------	------- GAME STAFF -------
+50	70	l	18	プロデューサー	Producer
+188	92	l	18	矢島 良一	Ryoichi Yajima
+50	162	l	18	ディレクター	Director
+188	183	l	18	飯塚 正樹	Masaki Iizuka
+@	ENDING_A	08	712	812	736-790	24,16,276,84 190,128,464,258
+30	30	l	18	プログラミング	Programming
+195	30	l	18	妹尾 真一	Shinichi Senoo
+195	50	l	18	江上 清香	Kiyoka Egami
+195	71	l	18	向田 秀人	Hideto Mukoda
+197	141	l	18	グラフィック	Graphics
+344	141	l	18	宇留間 玲	Rei Uruma
+344	161	l	18	畑 朗宏	Akihiro Hata
+344	182	l	18	岩崎 武徳	Takenori Iwasaki
+344	203	l	18	阿部 和人	Kazuto Abe
+344	224	l	18	熊谷 直樹	Naoki Kumagai
+344	245	l	18	本間 健次	Kenji Honma
+@	ENDING_A	09	808	900	830-880	24,128,256,256
+30	139	l	18	グラフィック協力	Graphics Cooperation
+30	182	l	18	株式会社リズ	Riz Co., Ltd.
+30	202	l	18	studio嘉禄	studio Karoku
+30	224	l	18	株式会社プラズマ	Plasma Co., Ltd.
+30	244	l	18	サイドブレイン有限会社	Sidebrain Ltd.
+@	ENDING_A	10	892	992	920-970	146,16,456,106
+152	29	l	18	サウンド	Sound
+325	29	l	18	仁志田 竜司	Ryuji Nishida
+325	50	l	18	佐藤 智弥	Tomoya Sato
+325	71	l	18	橋本 鏡也	Kyoya Hashimoto
+325	92	l	18	藤原 保	Tamotsu Fujiwara
+@	ENDING_A	11	1088	1188	1110-1168	24,16,352,106 190,190,462,258
+30	30	l	18	制作・進行	Production Manager
+195	30	l	18	米山 信治	Shinji Yoneyama
+30	71	l	18	脚本	Screenplay
+195	71	l	18	山野辺 一記	Kazuki Yamanobe
+195	92	l	18	EDGE WORKS	EDGE WORKS
+195	203	l	18	ステージ構成	Stage Composition
+342	203	l	18	長田 敏之	Toshiyuki Nagata
+195	244	l	18	シナリオ演出	Scenario Direction
+342	244	l	18	吉崎 彰子	Akiko Yoshizaki
+@	ENDING_A	12	1176	1272	1200-1256	24,16,300,62 190,150,466,258
+30	30	l	18	スクリプト作成	Scripting
+195	30	l	18	山元 公平	Kohei Yamamoto
+195	50	l	18	黒沢 康一郎	Koichiro Kurosawa
+197	162	l	18	テストプレイ	Test Play
+342	162	l	18	原田 進	Susumu Harada
+342	183	l	18	高橋 健太	Kenta Takahashi
+342	204	l	18	永井 健	Ken Nagai
+342	225	l	18	前川 賢哉	Kenya Maekawa
+342	245	l	18	本多 由佳	Yuka Honda
+@	ENDING_A	13	1264	1366	1290-1340	36,28,280,234
+41	40	l	18	エンディングテーマ曲	Ending Theme
+72	76	l	19	「Separation」	"Separation"
+104	112	r	18	作詞	Lyrics
+120	112	l	19	atsuko	atsuko
+104	148	r	18	作曲	Music
+120	148	l	19	atsuko・KATSU	atsuko, KATSU
+104	185	r	18	編曲	Arrangement
+120	185	l	19	KATSU	KATSU
+104	220	r	18	歌	Vocals
+120	220	l	19	angela	angela
+@	ENDING_A	14	1360	1452	1384-1430	158,108,472,256
+334	120	r	18	営業・パブリシティ	Sales & Publicity
+348	120	l	18	古田 真美	Mami Furuta
+348	141	l	18	中田 理生	Rio Nakata
+348	162	l	18	武士俣 尚也	Naoya Bushimata
+348	183	l	18	関 良子	Ryoko Seki
+348	204	l	18	星合 真樹	Maki Hoshiai
+348	224	l	18	山崎 秀之	Hideyuki Yamazaki
+348	245	l	18	清水 明日香	Asuka Shimizu
+@	ENDING_A	15	1448	1540	1472-1520	26,88,334,254
+30	98	l	18	--------------- 製作協力 ---------------	--------- Production Cooperation ---------
+30	119	l	18	中西 豪(キングレコード)	Go Nakanishi (King Records)
+30	140	l	18	千野 孝敏(XEBEC)	Takatoshi Chino (XEBEC)
+30	161	l	18	築山 耕治(XEBEC)	Koji Tsukiyama (XEBEC)
+30	199	l	18	-------- Special Thanks --------	-------- Special Thanks --------
+30	220	l	18	宮川 和也	Kazuya Miyagawa
+30	241	l	18	竹花 秀行	Hideyuki Takehana
+@	ENDING_A	16	1534	1634	1556-1610	66,192,462,258
+60	204	l	18	制作	Production
+148	204	l	18	株式会社ベック	BEC Co., Ltd.
+148	224	l	18	株式会社アートディンク	Artdink Co., Ltd.
+148	245	l	18	株式会社スタジオアートディンク	Studio Artdink Co., Ltd.
+@	ENDING_A	17	1624	1889	1650-1720	146,142,362,248
+155	152	l	17	--------- 製作 ---------	--------- Produced by ---------
+155	173	l	18	株式会社バンダイ	Bandai Co., Ltd.
+155	214	l	17	©XEBEC・竜宮島役場	© XEBEC, Tatsumiya Island Town Hall
+155	235	l	18	©BANDAI 2005	© BANDAI 2005
+@	ENDING_B	roll
+97	281	l	18	-----------------CAST-----------------	----------------- CAST -----------------
+97	323	l	18	真壁 一騎	Kazuki Makabe
+288	323	l	18	石井 真	Makoto Ishii
+97	343	l	18	皆城 総士	Soshi Minashiro
+288	343	l	18	喜安 浩平	Kohei Kiyasu
+97	364	l	18	遠見 真矢	Maya Tomi
+288	364	l	18	松本 まりか	Marika Matsumoto
+97	406	l	18	カノン・メンフィス	Canon Memphis
+288	406	l	18	小林 沙苗	Sanae Kobayashi
+97	427	l	18	小楯 衛	Mamoru Kodate
+288	427	l	18	斎賀 みつき	Mitsuki Saiga
+97	447	l	18	近藤 剣司	Kenji Kondo
+288	447	l	18	白石 稔	Minoru Shiraishi
+97	468	l	18	要 咲良	Sakura Kaname
+288	468	l	18	新井 里美	Satomi Arai
+97	489	l	18	春日井 甲洋	Koyo Kasugai
+288	489	l	18	入野 自由	Miyu Irino
+97	510	l	18	羽佐間 翔子	Shoko Hazama
+288	510	l	18	松来 未祐	Miyu Matsuki
+97	531	l	18	皆城 乙姫	Tsubaki Minashiro
+288	531	l	18	仲西 環	Tamaki Nakanishi
+97	573	l	18	真壁 史彦	Fumihiko Makabe
+288	573	l	18	田中 正彦	Masahiko Tanaka
+97	593	l	18	日野 道生	Michio Hino
+288	593	l	18	堀 秀行	Hideyuki Hori
+97	614	l	18	狩谷 由紀恵	Yukie Kariya
+288	614	l	18	沢海 陽子	Yoko Soumi
+97	635	l	18	遠見 弓子	Yumiko Tomi
+288	635	l	18	ゆかな	Yukana
+97	655	l	18	羽佐間 容子	Yoko Hazama
+288	655	l	18	葛城 七穂	Nanaho Katsuragi
+97	676	l	18	小楯 保	Tamotsu Kodate
+288	676	l	18	高瀬 右光	Akimitsu Takase
+97	718	l	18	日野 洋治	Yoji Hino
+288	718	l	18	小杉 十郎太	Jurota Kosugi
+97	739	l	18	イドゥン	Idun
+288	739	l	18	真殿 光昭	Mitsuaki Madono
+97	759	l	18	新国連兵士	Neo UN Soldier
+288	759	l	18	新垣 樽助	Tarusuke Shingaki
+97	780	l	18	ショコラ	Chocolat
+288	780	l	18	白石 涼子	Ryoko Shiraishi
+92	841	l	18	-------------音響スタッフ-------------	------------- SOUND STAFF -------------
+43	883	l	18	演出	Direction
+175	883	l	18	カシワクラ ツトム（Magus）	Tsutomu Kashiwakura (Magus)
+43	903	l	18	録音	Recording
+175	903	l	18	中嶋 克（アオイスタジオ）	Katsu Nakajima (Aoi Studio)
+43	924	l	18	録音助手	Recording Assistant
+175	924	l	18	鳥羽瀬 縁（アオイスタジオ）	Yukari Tobase (Aoi Studio)
+43	944	l	18	効果	Sound Effects
+175	944	l	18	倉橋 裕宗（サウンドボックス）	Hiromune Kurahashi (Sound Box)
+43	986	l	18	録音スタジオ	Recording Studio
+199	986	l	18	アオイスタジオ	Aoi Studio
+43	1007	l	18	音響制作	Sound Production
+199	1007	l	18	テクノサウンド	Techno Sound
+199	1028	l	18	中島 朋子	Tomoko Nakajima
+92	1086	l	18	----------------スタッフ----------------	---------------- STAFF ----------------
+92	1127	l	18	エグゼクティブプロデューサー	Executive Producer
+287	1169	l	18	鵜之澤 伸	Shin Unozawa
+92	1210	l	18	ゼネラルプロデューサー	General Producer
+287	1252	l	18	東海林 隆	Takashi Shoji
+92	1293	l	18	チーフプロデューサー	Chief Producer
+287	1335	l	18	西澤 冬樹	Fuyuki Nishizawa
+287	1356	l	18	堀内 美康	Yoshiyasu Horiuchi
+92	1397	l	18	プロデューサー	Producer
+287	1418	l	18	後藤 能孝	Yoshitaka Goto
+287	1438	l	18	磯貝 健夫（ベック）	Takeo Isogai (BEC)
+92	1495	l	18	-----------ゲーム スタッフ-----------	----------- GAME STAFF -----------
+92	1537	l	18	プロデューサー	Producer
+287	1537	l	18	矢島 良一	Ryoichi Yajima
+92	1578	l	18	ディレクター	Director
+287	1578	l	18	飯塚 正樹	Masaki Iizuka
+91	1620	l	18	プログラミング	Programming
+286	1620	l	18	妹尾 真一	Shinichi Senoo
+286	1641	l	18	江上 清香	Kiyoka Egami
+286	1662	l	18	向田 秀人	Hideto Mukoda
+91	1703	l	18	グラフィック	Graphics
+286	1703	l	18	宇留間 玲	Rei Uruma
+286	1724	l	18	畑 朗宏	Akihiro Hata
+286	1745	l	18	岩崎 武徳	Takenori Iwasaki
+286	1766	l	18	阿部 和人	Kazuto Abe
+286	1787	l	18	熊谷 直樹	Naoki Kumagai
+286	1807	l	18	本間 健次	Kenji Honma
+91	1848	l	18	グラフィック協力	Graphics Cooperation
+91	1890	l	18	株式会社リズ	Riz Co., Ltd.
+91	1911	l	18	studio嘉禄	studio Karoku
+91	1932	l	18	株式会社プラズマ	Plasma Co., Ltd.
+91	1953	l	18	サイドブレイン有限会社	Sidebrain Ltd.
+91	1997	l	18	サウンド	Sound
+286	1997	l	18	仁志田 竜司	Ryuji Nishida
+286	2018	l	18	佐藤 智弥	Tomoya Sato
+286	2039	l	18	橋本 鏡也	Kyoya Hashimoto
+286	2060	l	18	藤原 保	Tamotsu Fujiwara
+91	2122	l	18	制作・進行	Production Manager
+286	2122	l	18	米山 信治	Shinji Yoneyama
+91	2164	l	18	脚本	Screenplay
+286	2164	l	18	山野辺 一記	Kazuki Yamanobe
+286	2185	l	18	EDGE WORKS	EDGE WORKS
+91	2226	l	18	ステージ構成	Stage Composition
+286	2226	l	18	長田 敏之	Toshiyuki Nagata
+91	2268	l	18	シナリオ演出	Scenario Direction
+286	2268	l	18	吉崎 彰子	Akiko Yoshizaki
+91	2309	l	18	スクリプト作成	Scripting
+286	2309	l	18	山元 公平	Kohei Yamamoto
+286	2330	l	18	黒沢 康一郎	Koichiro Kurosawa
+91	2370	l	18	テストプレイ	Test Play
+286	2370	l	18	原田 進	Susumu Harada
+286	2391	l	18	高橋 健太	Kenta Takahashi
+286	2412	l	18	永井 健	Ken Nagai
+286	2433	l	18	前川 賢哉	Kenya Maekawa
+286	2454	l	18	本多 由佳	Yuka Honda
+100	2513	l	18	エンディングテーマ曲	Ending Theme
+122	2546	l	19	「Separation」	"Separation"
+170	2578	r	18	作詞	Lyrics
+212	2578	l	19	atsuko	atsuko
+170	2611	r	18	作曲	Music
+212	2611	l	19	atsuko・KATSU	atsuko, KATSU
+170	2643	r	18	編曲	Arrangement
+212	2643	l	19	KATSU	KATSU
+170	2675	r	18	歌	Vocals
+212	2675	l	19	angela	angela
+91	2741	l	18	営業・パブリシティ	Sales & Publicity
+306	2741	l	18	古田 真美	Mami Furuta
+306	2762	l	18	中田 理生	Rio Nakata
+306	2782	l	18	武士俣 尚也	Naoya Bushimata
+306	2803	l	18	関 良子	Ryoko Seki
+306	2824	l	18	星合 真樹	Maki Hoshiai
+306	2845	l	18	山崎 秀之	Hideyuki Yamazaki
+306	2866	l	18	清水 明日香	Asuka Shimizu
+91	2900	l	18	--------------- 製作協力 ---------------	--------- Production Cooperation ---------
+91	2921	l	18	中西 豪(キングレコード)	Go Nakanishi (King Records)
+91	2941	l	18	千野 孝敏(XEBEC)	Takatoshi Chino (XEBEC)
+91	2962	l	18	築山 耕治(XEBEC)	Koji Tsukiyama (XEBEC)
+91	3005	l	18	-------- Special Thanks --------	-------- Special Thanks --------
+91	3026	l	18	宮川 和也	Kazuya Miyagawa
+91	3046	l	18	竹花 秀行	Hideyuki Takehana
+91	3087	l	18	------------------ 制作 ------------------	------------------ Production ------------------
+91	3108	l	18	株式会社ベック	BEC Co., Ltd.
+91	3128	l	18	株式会社アートディンク	Artdink Co., Ltd.
+91	3149	l	18	株式会社スタジオアートディンク	Studio Artdink Co., Ltd.
+140	3304	l	17	----------- 製作 -----------	----------- Produced by -----------
+140	3325	l	18	株式会社バンダイ	Bandai Co., Ltd.
+140	3366	l	17	©XEBEC・竜宮島役場	© XEBEC, Tatsumiya Island Town Hall
+140	3387	l	18	©BANDAI 2005	© BANDAI 2005
+@	OPENING	logo
+240	142	c	0	蒼穹のファフナー（そうきゅう） Dead Aggressor	Fafner in the Azure / Dead Aggressor
