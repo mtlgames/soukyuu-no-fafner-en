@@ -1,0 +1,10 @@
+# Cold boot -> opening movie skipped -> title -> New Game -> first three dialogue lines (circle = OK).
+400 -
+6 start
+200 -
+6 circle
+200 -
+6 circle
+150 -
+6 circle
+120 -
