@@ -14,7 +14,12 @@ translation quality. Return the report as your final message; the controller sav
   line must fit its box; plain ASCII; no line breaks (the tool wraps).
 - The label after the speaker is the event that plays the line (HP_SIEVEN_30 = Maya's machine badly hit).
   RESULT_GOOD / NORMAL / BAD are alternatives; INTERVAL_<name> talks and battle events stand alone, in any order.
+- Menu and system lines (`eboot_`, `param_`) have a field and its box instead of an event: `stat 10x1` is 10 characters
+  on one line, and docs/boxes.tsv says where the field is drawn. A `%s` is filled at run time. A suggested line must fit
+  that box; if the right wording can't, say so and give it anyway.
 - Speaker "?" or a generic code: judge the speaker from the words and `docs/notes/`.
+- Already ruled, don't report: `s07_11ac` (the island "may have been built" by the project: Soshi doesn't know, `s07_12fb`)
+  and `s09_111b` ("almost" out of fuel: `s09_11fd` has just enough left).
 - Report only real problems. A line that is right but could be phrased otherwise is not an issue, not even Minor.
 
 ## Judge

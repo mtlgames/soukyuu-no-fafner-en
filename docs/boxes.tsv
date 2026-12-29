@@ -23,14 +23,14 @@ command	none	6	command.png	1	40px command stride, 6px advance
 battle_notice	none	46	battle_notice.png	1	Centered at 240 with 7px advance, includes weapon names
 map_keys	none	14	briefing_intel.png	1	Right zoom prompt, use 12 for left rotation
 stat	none	10	briefing_equip_list.png	1	Left labels at 8px, 10 cells end 33px before a three-digit value
-slot	none	7	briefing_equip_list.png	1	Body part before equipment name
+slot	none	10	briefing_equip_list.png	1	Body part before equipment name. 32-byte line buffer: "#Right Hand: " + 18 + NUL
 briefing	none	14	briefing.png	1	Expands by longest label, leave room for submenus
 separator	none	2	briefing_intel.png	1	Structural colon and blank, fixed punctuation
 category	none	8	briefing_equip_list.png	1	Dashes in stats. Type next to intel weapon is narrower
 unlock_stat	none	16	weapon_unlock.png	1	Include substituted type or ammo, 7px
 unlock_notice	none	40	skill.png	1	Centered bottom ticker with skill or weapon name at 10px
 intel	none	8	briefing_intel.png	1	Equipment and skill captions, unit prefix uses 6
-equipment_line	none	33	briefing_equip_list.png	1	Dynamic list width, include both substitutions
+equipment_line	none	33	briefing_equip_list.png	1	Dynamic list width, include both substitutions. Each line's buffer holds 31 letters (tests/test_batches.py)
 question	none	24	briefing_sortie.png	1	Question above yes and no
 choice	none	8	briefing_sortie.png	1	78px highlight at 8px
 buttons	none	12	interval_map.png	1	Two-button navigation footer

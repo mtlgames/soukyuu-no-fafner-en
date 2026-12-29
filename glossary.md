@@ -91,7 +91,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 適正レベル | aptitude level | | | |
 | コア | core | | | |
 | 換装地点 | re-arm point | | where weapons are swapped | |
-| 僚機 | wingman / wingmen / Wing 2 / Wing 3 | | Wing 2, Wing 3 only for the 7-cell slot labels | |
+| 僚機 | wingman / wingmen / Wingman 2 / Wingman 3 | | numbered in the slot labels | |
 | 最先任パイロット | senior pilot | | | |
 | 戦闘区域 | combat zone | | | |
 | 飛行ユニット | flight unit | | | |

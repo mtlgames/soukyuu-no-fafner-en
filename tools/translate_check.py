@@ -1,4 +1,5 @@
-"""Phase 6 check: every line, texture and movie has its English and every chapter has a current story verdict.
+"""Phase 6 check: every line, texture and movie has its English, every line was reviewed as it stands and every chapter
+has a current story verdict.
 
     python -X utf8 tools/translate_check.py
 """
@@ -10,6 +11,7 @@ from skill import SCRIPTS
 
 PARTS = {
     "script": ["tools/batches.py", "lint"],
+    "review coverage": ["tools/batches.py", "coverage"],
     "chapters": ["tools/batches.py", "chapters"],
     "textures": ["tools/gfx.py", "--check"],
     "movies": ["tools/movies.py", "check"],

@@ -1,0 +1,81 @@
+# Every texture with Japanese lettering found by the phase 1 survey (docs/re/graphics.md). `gfx.py --check` fails unless
+# gfx/out/ holds exactly the redraw rows, all current. keep: stays as it is, for the reason in the third column.
+#path	action	text or reason
+data/menu/title/ti_men0.gim	redraw	ニューゲーム
+data/menu/title/ti_men1.gim	redraw	アドバンスモード
+data/menu/title/ti_men2.gim	redraw	続きから
+data/menu/title/ti_men3.gim	redraw	サウンド設定
+data/menu/title/ti_men4.gim	redraw	おまけ
+data/menu/title/ti_men5.gim	redraw	アルバム
+data/menu/title/ti_men6.gim	redraw	BGM再生
+data/menu/title/ti_men7.gim	redraw	フリープレイ
+data/menu/title/omke_00.gim	redraw	アルバム
+data/menu/title/omke_01.gim	redraw	BGM再生
+data/menu/title/omke_02.gim	redraw	フリープレイ
+data/menu/title/omke_06.gim	redraw	おまけ
+data/menu/title/omke_09.gim	redraw	サウンド設定
+data/menu/title/ti_logo.gim	redraw	蒼穹のファフナー
+data/menu/title/ti_copy.gim	redraw	© XEBEC・竜宮島役場 © BANDAI 2005
+data/extra/back.png	redraw	logo
+data/extra/icon.png	redraw	logo
+data/extra/icon0.png	redraw	logo
+/PSP_GAME/ICON0.PNG	redraw	logo
+data/menu/interval/background/imit_bk00.gim	redraw	竜宮島
+data/menu/interval/background/imit_bk01.gim	redraw	アルヴィス
+data/menu/interval/background/imit_bk02.gim	redraw	ブルク
+data/menu/interval/background/imit_bk03.gim	redraw	シェルター
+data/menu/interval/background/imit_bk04.gim	redraw	デビルレイ
+data/menu/interval/background/imit_bk05.gim	redraw	新国連軍基地
+data/menu/interval/background/imit_bk06.gim	redraw	logo
+data/menu/rat/cp_00.gim	redraw	第 話
+data/menu/rat/cp_00_a.gim	redraw	楽園
+data/menu/rat/cp_01_a.gim	redraw	戦場
+data/menu/rat/cp_02_a.gim	redraw	リンドブルム
+data/menu/rat/cp_03_a.gim	redraw	戦友
+data/menu/rat/cp_04_a.gim	redraw	新手
+data/menu/rat/cp_05_a.gim	redraw	出発
+data/menu/rat/cp_06_a.gim	redraw	罠
+data/menu/rat/cp_07_a.gim	redraw	廃墟
+data/menu/rat/cp_08_a.gim	redraw	強襲
+data/menu/rat/cp_09_a.gim	redraw	ザイン
+data/menu/rat/cp_10_a.gim	redraw	帰還
+data/menu/rat/cp_11_a.gim	redraw	終焉
+data/menu/rat/cp_12_a.gim	redraw	故郷
+data/menu/rat/cp_13_a.gim	redraw	飛翔
+data/menu/rat/cp_01_b.gim	redraw	ひらがな (blanked)
+data/menu/rat/cp_02_b.gim	redraw	ひらがな (blanked)
+data/menu/rat/cp_03_b.gim	redraw	ひらがな (blanked)
+data/menu/rat/cp_04_b.gim	redraw	ひらがな (blanked)
+data/menu/rat/cp_05_b.gim	redraw	ひらがな (blanked)
+data/menu/rat/cp_06_b.gim	redraw	ひらがな (blanked)
+data/menu/rat/cp_07_b.gim	redraw	ひらがな (blanked)
+data/menu/rat/cp_08_b.gim	redraw	ひらがな (blanked)
+data/menu/rat/cp_09_b.gim	redraw	ひらがな (blanked)
+data/menu/rat/cp_10_b.gim	redraw	ひらがな (blanked)
+data/menu/rat/cp_11_b.gim	redraw	ひらがな (blanked)
+data/menu/rat/cp_12_b.gim	redraw	ひらがな (blanked)
+data/menu/result/rslt_02.gim	redraw	ファフナー損害
+data/menu/result/rslt_03.gim	redraw	竜宮島被害
+data/menu/result/rslt_04.gim	redraw	敵撃破数
+data/battle/interface/2d/areagai0.gim	redraw	作戦エリア外
+data/character/bg_tat_gym.gim	redraw	要流, scroll, rules
+data/character/end_sak.gim	redraw	要流 (part), scroll, rules
+data/character/bg_tat_town_2.gim	redraw	菓子・玩具 西尾商店
+data/character/bg_school_room.gim	keep	notices a few pixels high, no character legible in the original
+data/character/bg_tat_bath.gim	keep	posters a few pixels high, no character legible in the original
+data/character/scst_nml_fpc.gfp	keep	dummy portrait that no script loads
+data/character/sfmi_fem_fav.gfp	keep	dummy portrait that no script loads
+data/character/sfmi_fem_fpc.gfp	keep	dummy portrait that no script loads
+data/character/smya_agm_ffc.gfp	keep	dummy portrait that no script loads
+data/character/smya_fem_ffc.gfp	keep	dummy portrait that no script loads
+data/character/smya_hpm_ffc.gfp	keep	dummy portrait that no script loads
+data/character/smya_nmh_ffc.gfp	keep	dummy portrait that no script loads
+data/character/smya_nml_ffc.gfp	keep	dummy portrait that no script loads
+data/character/smya_sdh_ffc.gfp	keep	dummy portrait that no script loads
+data/character/smya_sdm_ffc.gfp	keep	dummy portrait that no script loads
+data/character/smya_spm_ffc.gfp	keep	dummy portrait that no script loads
+data/character/stba_fem_fav.gfp	keep	dummy portrait that no script loads
+data/character/syki_fem_fav.gfp	keep	dummy portrait that no script loads
+data/character/syki_fem_fpc.gfp	keep	dummy portrait that no script loads
+data/character/syki_sdm_fav.gfp	keep	dummy portrait that no script loads
+data/character/syki_sdm_fpc.gfp	keep	dummy portrait that no script loads

@@ -14,6 +14,9 @@
                                                           script/keep_jp.txt line "id reason" (the one-command check)
     python -X utf8 tools/batches.py pairs bNNN ... --out FILE [--lang2 FIELD]   reviewer pairs file, +-2 context lines;
                                                           --lang2 also lists each entry's FIELD (the existing translation)
+                                                          instead of bNNN: a script file's name (eboot), or todo for the
+                                                          lines coverage lists
+    python -X utf8 tools/batches.py coverage              lines whose present English no pairs file with a report holds
     python -X utf8 tools/batches.py chapters [--synopsis docs/synopsis.md] [--out work/qa/story/chapters]
                                                           one story-pass file per chapter, in story order
     python -X utf8 tools/batches.py fit "text" [--box GROUP | --id ID]   width per line against that box's limit;
@@ -476,11 +479,27 @@ def reviewed(name):
     return f"work/review/{max(hits, key=len)}.txt" if hits else None
 
 
+def unreviewed(folder=None):
+    """Lines whose current English is in no pairs file that has a report beside it, not even as a twin's."""
+    read = set()
+    for path in (folder or ROOT / "work/review").glob("*.txt.hashes"):
+        report = path.with_name(path.name.replace(".txt.hashes", ".md"))
+        if report.exists() and "Assessment" in report.read_text("utf-8"):
+            read |= {tuple(r) for r in read_tsv(path)}
+    every = [e for _, _, entries in docs() for e in entries if e.get("jp")]
+    done = {(twin_key(e), e["en"]) for e in every if (entry_key(e), digest(e["en"])) in read}
+    return [entry_key(e) for e in every if (twin_key(e), e["en"]) not in done]
+
+
 def pairs(names, out, lang2=None):
     """Reviewer pairs file: `>> id | JP` / EN for each batch entry, neighbours within 2 lines as context.
     EN is the batch output until the script holds something newer: after a merge and fixes the output is old text."""
     want, new = set(), {}
+    banks = {path.stem: {entry_key(e) for e in entries if e.get("jp")} for path, _, entries in docs()}
     for b in names:
+        if b == "todo" or b in banks:
+            want |= set(unreviewed()) if b == "todo" else banks[b]
+            continue
         want |= {r[0] for r in read_tsv(TL / f"{b}.tsv")}
         made = max((f.stat().st_mtime for f in TL.glob(f"{b}.out.*")), default=0)
         new.update((k, (v, made)) for k, v in read_out(b))
@@ -497,7 +516,8 @@ def pairs(names, out, lang2=None):
             if j and n != show[j - 1] + 1:
                 text.append("   ...")
             e, k = entries[n], keys[n]
-            who = f"{SPEAKERS.get(e['speaker'], e['speaker'])} | {e.get('notes') or GROUP[e['id']]}"
+            label = e.get("notes") or f"{GROUP[e['id']]} {limit_label(e)}"
+            who = f"{SPEAKERS.get(e['speaker'], e['speaker'])} | {label}"
             text.append(f"{'>>' if k in want else '  '} {k} | {who} | {e['jp'].replace('{br}', ' / ')}")
             text.append(f"   {english[k]}")
             if lang2:
@@ -594,6 +614,10 @@ def main(argv):
         return split(int(args[args.index("--size") + 1]) if "--size" in args else 3500)
     if cmd == "terms":
         return terms()
+    if cmd == "coverage":
+        left = unreviewed()
+        print("\n".join(left) + f"\n{len(left)} lines unreviewed" if left else "every line was reviewed as it stands")
+        return bool(left)
     if cmd == "fit":
         box, key = opt(args, "--box"), opt(args, "--id")
         return fit(" ".join(args), box, key)

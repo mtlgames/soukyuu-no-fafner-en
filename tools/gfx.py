@@ -1,13 +1,15 @@
 """Redraw the Japanese textures of docs/re/graphics.md in English: verified disc -> gfx/out/<member path>.png.
 
     python -X utf8 tools/gfx.py [--only NAME]      needs Pillow and the ROM; the results are committed
-    python -X utf8 tools/gfx.py --check            every row exists, has the original's size and encodes
+    python -X utf8 tools/gfx.py --check            gfx/out/ is the current redraw of every gfx/survey.tsv row
 
 Edit the wording in the tables below. encode() is what the build calls.
 """
 import argparse
 import io
+import math
 import sys
+from concurrent.futures import ProcessPoolExecutor
 from functools import cache
 from pathlib import Path
 
@@ -27,6 +29,7 @@ FONTS = {
     "narrow": ("sairaextracondensed/SairaExtraCondensed-Bold.ttf", None),
     "logo": ("cinzel/Cinzel-wght.ttf", 900),
     "black": ("pirataone/PirataOne-Regular.ttf", None),
+    "pixel": ("tiny5/Tiny5-VF.ttf", None),  # drawn on an 8 px grid
 }
 TITLE = "data/menu/title/"
 MENU = {"ti_men0": "New Game", "ti_men1": "Advance Mode", "ti_men2": "Continue", "ti_men3": "Sound Settings",
@@ -38,6 +41,8 @@ PLATES = {"imit_bk00": "Tatsumiya Island", "imit_bk01": "Alvis", "imit_bk02": "B
           "imit_bk04": "Devilray", "imit_bk05": "Neo UN Base"}
 CARDS = ["Paradise", "Battlefield", "Lindwurm", "Comrades", "New Foes", "Departure", "The Trap", "Ruins", "Assault",
          "Sein", "The Return", "The End", "Homeland", "Soaring"]
+SCROLL = ["A calm mind,", "a steady hand."]
+RULES = ["Dojo Rules", "1. Bow first", "2. Stay calm", "3. Train hard"]
 
 
 @cache
@@ -65,8 +70,18 @@ def source(path):
 
 
 def mask(text, font, size, width=None, height=None, tracking=0):
-    """Antialiased coverage of text, cropped to its ink, squeezed to width and stretched to height when given."""
+    """Coverage of text cropped to its ink. Above 11 px antialiased, squeezed to width and stretched to height when
+    given. Up to 11 px hard-edged at native size: smoothing loses thin strokes in the palette."""
     name, weight = FONTS[font]
+    if size <= 11:
+        face = ImageFont.truetype(str(ROOT / "fonts" / name), size)
+        flat = Image.new("L", (int(face.getlength(text)) + 20, size * 3), 0)
+        pen = ImageDraw.Draw(flat)
+        pen.fontmode = "1"
+        pen.text((10, size), text, 255, face)
+        flat = flat.crop(flat.getbbox())
+        assert not width or flat.width <= width, f"{text}: {flat.width} px, {width} free"
+        return flat
     face = ImageFont.truetype(str(ROOT / "fonts" / name), size * 8)
     if weight:
         face.set_variation_by_axes([weight])
@@ -85,6 +100,11 @@ def mask(text, font, size, width=None, height=None, tracking=0):
     return big.resize((max(1, round(w)), height or max(1, round(h))), Image.LANCZOS)
 
 
+def rise(text, font, pt):
+    """Height of the ink above the baseline."""
+    return mask("".join(c for c in text if c not in "gjpqy,") or "x", font, pt).height
+
+
 def ink(size, m, at, colour):
     """Layer of one colour with m as its alpha at the given corner."""
     alpha = Image.new("L", size, 0)
@@ -100,7 +120,7 @@ def label(size, text, font, pt, colour, align="center", blank=(255, 255, 255, 0)
     m = mask(text, font, pt, w - 2)
     cap = mask("H", font, pt).height
     base = baseline or (h + cap) // 2
-    up = mask("".join(c for c in text if c not in "gjpqy,") or "x", font, pt).height
+    up = rise(text, font, pt)
     x = (w - m.width) // 2 if align == "center" else 1
     out = Image.new("RGBA", size, blank)
     return Image.alpha_composite(out, ink(size, m, (x, base - up), colour))
@@ -110,8 +130,7 @@ def plate(im, text):
     """Interval map name tag: flat fill at x354..475, y4..28 inside a two-pixel border."""
     im.paste((*im.getpixel((356, 6))[:3], 255), (354, 4, 476, 29))
     m = mask(text, "sans", 15, 114)
-    up = mask("".join(c for c in text if c not in "gjpqy"), "sans", 15).height
-    x, y = 353 + (124 - m.width) // 2, 22 - up
+    x, y = 353 + (124 - m.width) // 2, 22 - rise(text, "sans", 15)
     im.alpha_composite(ink(im.size, m, (x + 1, y + 1), (1, 45, 99)))
     im.alpha_composite(ink(im.size, m, (x, y), (255, 255, 255)))
     return im
@@ -199,7 +218,12 @@ def place(im, layer, at):
 
 def signed(im, box, text, font, pt, colour, angle=0.0, width=None, centre=None):
     m = mask(text, font, pt, width or box[2] - box[0])
-    if angle:
+    if angle and pt <= 11:  # shift whole columns, so hard edges stay hard
+        rise = math.tan(math.radians(angle))
+        flat, m = m, Image.new("L", (m.width, m.height + math.ceil(m.width * rise)), 0)
+        for x in range(m.width):
+            m.paste(flat.crop((x, 0, x + 1, flat.height)), (x, round((m.width - 1 - x) * rise)))
+    elif angle:
         big = m.resize((m.width * 4, m.height * 4), Image.LANCZOS)
         m = big.rotate(angle, Image.BICUBIC, expand=True)
         m = m.resize((max(1, m.width // 4), max(1, m.height // 4)), Image.LANCZOS)
@@ -207,10 +231,78 @@ def signed(im, box, text, font, pt, colour, angle=0.0, width=None, centre=None):
     return Image.alpha_composite(im, ink(im.size, m, (cx - m.width // 2, cy - m.height // 2), colour))
 
 
+def wipe(im, box, keep=lambda r, g, b: False):
+    """Paint the brush strokes inside box over with the paper colour of their row.
+    Returns the image and the mask of its paper; pixels for which keep(r, g, b) holds are in front of it."""
+    front = grown(im, keep, box, 1)
+    px, fp = im.convert("RGB").load(), front.load()
+    free = Image.new("L", im.size, 0)
+    free.paste(255, box)
+    free = ImageChops.subtract(free, front)
+    paper = []
+    for y in range(box[1], box[3]):
+        row = sorted((px[x, y] for x in range(box[0], box[2]) if not fp[x, y]), key=sum, reverse=True)
+        paper.append(row[len(row) // 8])
+    ink_, fill = Image.new("L", im.size, 0), im.copy()
+    ip, out = ink_.load(), fill.load()
+    for n, y in enumerate(range(box[1], box[3])):
+        near = paper[max(0, n - 2):n + 3]
+        tone = tuple(sum(c) // len(near) for c in zip(*near))
+        for x in range(box[0], box[2]):
+            ip[x, y] = 255 if sum(px[x, y]) < sum(tone) - 24 else 0
+            out[x, y] = (*tone, out[x, y][3])
+    ink_ = ImageChops.multiply(ink_.filter(ImageFilter.MaxFilter(3)), free)
+    return Image.composite(fill, im, ink_), free
+
+
+def brush(im, free, text, font, pt, colour, at, down=0):
+    """Ink on the wiped paper only, from the left end of the baseline.
+    down: the length in pixels of a line that runs down the scroll, from its top left corner instead."""
+    m = mask(text, font, pt, down or None)
+    if down:
+        m = m.transpose(Image.ROTATE_270)
+    else:
+        at = at[0], at[1] - rise(text, font, pt)
+    layer = ink(im.size, m, at, colour)
+    layer.putalpha(ImageChops.multiply(layer.getchannel("A"), free))
+    return Image.alpha_composite(im, layer)
+
+
+def dojo():
+    """The Kaname dojo from two sides. Its writing is mock calligraphy apart from the plaque 要流, so the rules and
+    the scroll are invented; both views say the same."""
+    path = "data/character/bg_tat_gym.gim"
+    im = source(path)
+    box = (140, 55, 272, 86)
+    im = heal(im, grown(im, lambda r, g, b: r + g + b < 170, box, 1))
+    im = signed(im, box, "KANAME STYLE", "serif", 23, (38, 24, 18), width=118)
+    im, free = wipe(im, (185, 108, 212, 198))
+    for x, text in ((199, SCROLL[0]), (186, SCROLL[1])):
+        im = brush(im, free, text, "serif", 14, (48, 46, 40), (x, 112), down=82)
+    im, free = wipe(im, (322, 64, 385, 103))
+    for n, text in enumerate(RULES):
+        im = brush(im, free, text, "pixel", 8, (72, 70, 62), (330, 73 + 9 * n))
+    yield path, im
+
+    path = "data/character/end_sak.gim"
+
+    def hair(r, g, b):
+        return r > g + 3 and r < 190
+    im, free = wipe(source(path), (77, 0, 128, 38), hair)
+    im = brush(im, free, "KANAME", "serif", 62, (8, 18, 26), (84, 35))
+    im, free = wipe(im, (101, 98, 147, 252), hair)
+    for x, text in ((126, SCROLL[0]), (103, SCROLL[1])):
+        im = brush(im, free, text, "serif", 24, (44, 66, 70), (x, 132), down=116)
+    im, free = wipe(im, (320, 21, 422, 76))
+    for n, text in enumerate(RULES):
+        im = brush(im, free, text, "sans", 12, (92, 100, 88), (328, 33 + 13 * n))
+    yield path, im
+
+
 def scenes():
     """Text on artwork, and the logo over pictures."""
     im = source(f"{TITLE}ti_copy.gim")
-    yield f"{TITLE}ti_copy.gim", label(im.size, "© XEBEC, Tatsumiya Island Town Hall    © BANDAI 2005", "sans", 11,
+    yield f"{TITLE}ti_copy.gim", label(im.size, "© XEBEC, Tatsumiya Island Town Hall    © BANDAI 2005", "sans", 12,
                                        (255, 255, 255), baseline=10)
 
     path = "data/battle/interface/2d/areagai0.gim"
@@ -227,16 +319,12 @@ def scenes():
     path = "data/menu/rat/cp_00.gim"
     yield path, label(source(path).size, "No.", "serif", 28, (255, 255, 255), align="left", baseline=26)
 
-    path = "data/character/bg_tat_gym.gim"
-    im = source(path)
-    box = (140, 55, 272, 86)
-    im = heal(im, grown(im, lambda r, g, b: r + g + b < 170, box, 1))
-    yield path, signed(im, box, "KANAME STYLE", "serif", 23, (38, 24, 18), width=118)
+    yield from dojo()
 
     path = "data/character/bg_tat_town_2.gim"
     im = source(path)
     ImageDraw.Draw(im).polygon([(168, 126), (228, 118), (228, 141), (168, 148)], fill=(214, 209, 182, 255))
-    im = signed(im, (168, 118, 228, 148), "Candy & Toys", "sans", 8, (90, 80, 70), 6, 48, (198, 127))
+    im = signed(im, (168, 118, 228, 148), "Candy & Toys", "pixel", 8, (90, 80, 70), 6, 48, (198, 128))
     yield path, signed(im, (168, 118, 228, 148), "NISHIO STORE", "narrow", 14, (40, 74, 122), 6, 54, (198, 138))
 
     sky = source(f"{TITLE}ti_back.gim")
@@ -288,21 +376,48 @@ def encode(path, original):
     return gim.encode(original, gim.parse(original)[0], rows)
 
 
+def survey():
+    """{member path: "redraw" or "keep"} from gfx/survey.tsv."""
+    lines = (ROOT / "gfx/survey.tsv").read_text("utf-8").splitlines()
+    rows = [line.split("\t") for line in lines if line and not line.startswith("#")]
+    assert all(len(r) == 3 and r[1] in ("redraw", "keep") and r[2] for r in rows), "gfx/survey.tsv: bad row"
+    return {path: action for path, action, _ in rows}
+
+
+def check():
+    """What stops gfx/out/ from being the current redraw of every survey row."""
+    rows = survey()
+    want = {path for path, action in rows.items() if action == "redraw"}
+    have = {png.relative_to(OUT).as_posix().removesuffix(".png") for png in OUT.rglob("*.png")}
+    have = {path if path in members() else "/" + path for path in have}
+    out = [f"{path}: in gfx/survey.tsv but not on the disc" for path in rows if path not in members()]
+    out += [f"{path}: no redraw in gfx/out/" for path in sorted(want - have)]
+    out += [f"{path}: redraw without a survey row" for path in sorted(have - want)]
+    drawn = dict(draw())
+    out += [f"{path}: gfx.py draws no such row" for path in sorted(want - drawn.keys())]
+    for path in sorted(want & have & drawn.keys() & members().keys()):
+        im = Image.open(OUT / f"{path.lstrip('/')}.png").convert("RGBA")
+        if im.size != source(path).size:
+            out.append(f"{path}: {im.size}, the original is {source(path).size}")
+        elif im.tobytes() != drawn[path].convert("RGBA").tobytes():
+            out.append(f"{path}: stale, run gfx.py")
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--only", default="")
     ap.add_argument("--check", action="store_true")
     args = ap.parse_args()
     if args.check:
-        files = sorted(OUT.rglob("*.png"))
-        for png in files:
-            path = png.relative_to(OUT).as_posix().removesuffix(".png")
-            path = path if path in members() else "/" + path
-            old = source(path)
-            assert Image.open(png).size == old.size, path
-            assert encode(path, members()[path]) != members()[path], path
-        print(f"{len(files)} redraws encode")
-        return 0
+        bad = check()
+        if not bad:
+            paths = [path for path, action in survey().items() if action == "redraw"]
+            old = [members()[path] for path in paths]
+            with ProcessPoolExecutor(6) as pool:  # pure Python, 30 s in one process
+                bad = [f"{p}: encodes to the original" for p, a, b in zip(paths, old, pool.map(encode, paths, old)) if a == b]
+        print("\n".join(bad) or f"{len(paths)} survey rows redrawn, current and encodable")
+        return bool(bad)
     for path, im in draw():
         if args.only in path:
             png = OUT / f"{path.lstrip('/')}.png"
