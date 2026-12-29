@@ -8,7 +8,7 @@ Run `git config core.hooksPath tools/hooks` once per clone.
 - Build:    `python -X utf8 build.py` -> build/fafner_en.iso (checks the dump against `rom.sha1` first)
 - Check:    `python -X utf8 tools/check.py` (all tests; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/fafner_en.iso --out work/qa/smoke --route tools/routes/boot.txt --smoke`
-- Warp:     not written yet (phase 2; PPSSPP has no Lua). Never ask the user to play to a scene.
+- Warp:     `python -X utf8 tools/debug/warp.py regen tools/debug/scenes.tsv --rom build/fafner_en.iso --out work/states --jobs 3 --resume --sav-cases "work/saves/case_*" --verify-viewer` (single scene: `warp.py run <scene> --rom ... --out ... [--god]`; string viewer: `tools/debug/viewer.py`; save editor: `tools/debug/save.py`). Never ask the user to play to a scene.
 - Release:  `python -X utf8 tools/release.py` (not written yet: phase 9; patch + verify; never publish without the user)
 - Clean:    `python -X utf8 "$(python tools/skill.py)/scripts/clean.py"` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 - Unpack:   `python -X utf8 tools/iso9660.py x "rom/Soukyuu no Fafner.iso" work/iso`

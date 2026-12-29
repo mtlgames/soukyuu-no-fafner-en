@@ -1,0 +1,66 @@
+# Scene list for Soukyuu no Fafner: Dead Aggressor (ULJS-00006)
+# Format: scene<TAB>kind<TAB>params<TAB>proof_check<TAB>frames
+# proof_check: comma-separated RAM checks (addr=hexval or addr!=hexval); all must hold at save time.
+#
+# Title, Omake, Sound, Save/Load
+title	title	cleared=0	0x09e5b108=1,0x088ca090=0	240
+title_clear	title	cleared=1	0x09e5b108=1,0x088ca090=1	240
+sound_config	title	cleared=0;keys=down,down,circle	0x09e5b108=1	360
+omake	title	cleared=1;keys=down,down,down,circle	0x09e5b108=1,0x088ca090=1	360
+omake_album	title	cleared=1;keys=down,down,down,circle,wait90,circle	0x09e5b108=1,0x088ca090=1	480
+omake_album_cg	title	cleared=1;keys=down,down,down,circle,wait90,circle,wait90,circle	0x09e5b108=1,0x088ca090=1	600
+omake_bgm	title	cleared=1;keys=down,down,down,circle,wait90,down,circle	0x09e5b108=1,0x088ca090=1	480
+omake_freeplay	title	cleared=1;keys=down,down,down,circle,wait90,down,down,circle	0x09e5b108=1,0x088ca090=1	480
+continue_load	title	cleared=0;sav=work/saves/case_stage05_briefing;keys=down,circle	0x09e5b108=1	420
+clear_save_prompt	clear_save	-	0x088ca090=1	240
+between_stage_save	stage_save	stage=2	0x088ca000=1	240
+
+# Chapter cards + all 14 Stage Prologues (dialogue box active in STAGE01..14.FES)
+stage01_card	card	stage=1	0x088ca000=0	180
+stage02_card	card	stage=2	0x088ca000=1	180
+stage01	prologue	stage=1	0x088ca000=0,0x0896f2e8!=0	420
+stage02	prologue	stage=2	0x088ca000=1,0x0896f2e8!=0	420
+stage03	prologue	stage=3	0x088ca000=2,0x0896f2e8!=0	420
+stage04	prologue	stage=4	0x088ca000=3,0x0896f2e8!=0	420
+stage05	prologue	stage=5	0x088ca000=4,0x0896f2e8!=0	420
+stage06	prologue	stage=6	0x088ca000=5,0x0896f2e8!=0	420
+stage07	prologue	stage=7	0x088ca000=6,0x0896f2e8!=0	420
+stage08	prologue	stage=8	0x088ca000=7,0x0896f2e8!=0	420
+stage09	prologue	stage=9	0x088ca000=8,0x0896f2e8!=0	420
+stage10	prologue	stage=10	0x088ca000=9,0x0896f2e8!=0	420
+stage11	prologue	stage=11	0x088ca000=10,0x0896f2e8!=0	420
+stage12	prologue	stage=12	0x088ca000=11,0x0896f2e8!=0	420
+stage13	prologue	stage=13;skip=1	0x088ca000=12,0x0896f2e8!=0	420
+stage14	prologue	stage=14	0x088ca000=13,0x0896f2e8!=0	420
+
+# Briefing & every tactical submenu
+weapon_unlock	briefing	stage=1;weapons=0	0x088ca000=0	240
+briefing	briefing	stage=11;weapons=0xffff	0x088ca000=10	240
+briefing_intel	briefing	stage=11;weapons=0xffff;keys=circle,wait60,circle	0x088ca000=10	360
+briefing_victory	briefing	stage=11;weapons=0xffff;keys=down,circle	0x088ca000=10	360
+briefing_equip	briefing	stage=11;weapons=0xffff;keys=down,down,circle	0x088ca000=10	360
+briefing_equip_list	briefing	stage=11;weapons=0xffff;keys=down,down,circle,wait60,circle,wait30,down	0x088ca000=10	450
+briefing_wingman	briefing	stage=11;weapons=0xffff;keys=down,down,down,circle	0x088ca000=10	360
+briefing_sortie	briefing	stage=11;weapons=0xffff;keys=down,down,down,down,circle	0x088ca000=10	360
+briefing_system	briefing	stage=11;weapons=0xffff;keys=down,down,down,down,down,circle	0x088ca000=10	360
+
+# Battle, Pause, Results, Post-battle events, Game Over
+battle_s01	battle	stage=1;weapons=0x0011	0x088ca000=0,0x088c9810!=0	420
+battle_s11	battle	stage=11;weapons=0xffff	0x088ca000=10,0x088c9810!=0	420
+battle_pause	battle	stage=1;weapons=0x0011;after=select	0x088ca000=0,0x088c9810!=0	480
+result_screen	battle	stage=1;weapons=0x0011;outcome=win	0x088ca000=0,0x088ca010=0	540
+game_over	battle	stage=1;weapons=0x0011;outcome=lose	0x088ca000=0,0x088ca010=1	540
+result_good	post_battle	stage=1;rank=4	0x088ca000=0,0x0896f2e8!=0	360
+result_normal	post_battle	stage=1;rank=1	0x088ca000=0,0x0896f2e8!=0	360
+result_bad	post_battle	stage=2;rank=0	0x088ca000=1,0x0896f2e8!=0	360
+
+# Interval (Tatsumiya Island map & character conversation)
+interval_map	interval	stage=1	0x088ca000=0	240
+interval_talk	interval	stage=1;keys=circle	0x088ca000=0,0x0896f2e8!=0	420
+interval_s11	interval	stage=11	0x088ca000=10	240
+
+# Endings & Credits (Route B = Stage 12, Route A = Stage 14)
+ending_b_movie	ending	stage=12;skip_movie=0	0x088ca000=11	420
+ending_b_epilogue	ending	stage=12;skip_movie=1	0x088ca000=11,0x0896f2e8!=0	420
+ending_a_movie	ending	stage=14;skip_movie=0	0x088ca000=13	420
+ending_a_epilogue	ending	stage=14;skip_movie=1	0x088ca000=13,0x088c9ff8!=0	120
