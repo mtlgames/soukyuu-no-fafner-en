@@ -164,6 +164,15 @@ def visible(text, idx):
     return text.removeprefix("!").removeprefix("#")
 
 
+def font_file():
+    with extract.ISO.open("rb") as disc:
+        lba, size = next((l, n) for path, l, n, _ in iso9660.listing(disc) if path.endswith("/FAFNIR.DAT"))
+        disc.seek(lba * 2048)
+        dat = disc.read(size)
+    path, off, size, _ = next(r for r in pidx.entries(dat) if r[0].endswith("/fontlist.fnt"))
+    return {path: insert.font(dat[off:off+size])}
+
+
 def replacements():
     files = {}
     lines = ["#id\tgroup\tjp\ten"]
@@ -194,12 +203,7 @@ def replacements():
             files["/PSP_GAME/SYSDIR/BOOT.BIN"] = insert.executable(data, values)
         else:
             files[f"data/script/{bank}.fes"] = insert.stage(data, values)
-    with extract.ISO.open("rb") as disc:
-        lba, size = next((l, n) for path, l, n, _ in iso9660.listing(disc) if path.endswith("/FAFNIR.DAT"))
-        disc.seek(lba * 2048)
-        dat = disc.read(size)
-        path, off, size, _ = next(r for r in pidx.entries(dat) if r[0].endswith("/fontlist.fnt"))
-        files[path] = insert.font(dat[off:off+size])
+    files.update(font_file())
     PROOF.mkdir(parents=True, exist_ok=True)
     (PROOF / "text.tsv").write_text("\n".join(lines) + "\n", encoding="utf-8")
     return files

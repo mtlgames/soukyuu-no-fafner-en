@@ -24,10 +24,22 @@ again in phase 8. Paths are under `data/` in the unpacked archives; every copy o
 | `CHARA:data/character/bg_school_room, bg_tat_bath, bg_tat_gym, bg_tat_town_2, end_sak` | signs, posters, scrolls in background art (要流, 菓子・玩具 西尾商店; rest unreadable at sheet size) |
 | `CHARA:data/character/*.gfp` frame at offset 0x20 (scst_nml_fpc, sfmi_fem_fav, smya_{agm,fem,hpm,nmh,sdm,spm}_ffc, stba_fem_fav, syki_{fem,sdm}_fav) | unfinished-expression placeholders: mood, character name, 正面. Unknown whether any scene shows them |
 
+### Redrawn in phase 6 (`tools/gfx.py`, results in `gfx/out/`, `--check` encodes all of them)
+Every row above, except what stays as it is:
+- `bg_school_room`, `bg_tat_bath`: the posters are a few pixels high, no legible character.
+- `end_sak`: brush calligraphy on hanging scrolls and a sliver of the dojo plaque, art behind the character. The plaque
+  itself is redrawn in `bg_tat_gym`.
+- 16 `.gfp` portraits of exactly 131,824 bytes (scst_nml_fpc, sfmi_fem_{fav,fpc}, smya_{agm,fem,hpm,nmh,nml,sdh,sdm,spm}_ffc,
+  stba_fem_fav, syki_{fem,sdm}_{fav,fpc}) are stick-figure dummies. The stage scripts load portraits by name
+  (`mya_agm_fav` is in all 14) and none names a dummy, so no scene can show one.
+- `cp_NN_b` (kana placeholder) is blanked: the chapter card draws its number with the font.
+
 ## Movies (`DATA/MOVIE`)
 - `OPENING.PMF`, `ENDING_A.PMF`, `ENDING_B.PMF`: Japanese staff credits (and cast, in the endings) burned in; D3: English.
 - `MOV_00..07`: no lettering in the sampled frames.
-- Voice in any movie: unchecked (ffmpeg lists only video in a PMF; record the audio from PPSSPP).
+- Voice: the ATRAC3+ track is private stream 1 (0xBD). Extracted and run through faster-whisper large-v3 in phase 6: only
+  `MOV_01` has speech (two lines, 28.5 to 36.4 s, `gfx/subtitles.tsv`). `MOV_00` and `MOV_02..07` are music and effects.
+- `tools/movies.py` makes the English movies from `gfx/credits.tsv` and `gfx/subtitles.tsv`.
 
 ## Already English (no work; fonts to match)
 HUD labels and weapon/target name plates (`battle/interface/2d`), NOW LOADING, mission banners (MISSION COMPLETE,

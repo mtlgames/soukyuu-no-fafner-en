@@ -7,13 +7,13 @@
   ],
   "encoding": "cp932",
   "jp": "なぁ総士。お前この島のこと{br}いつから知ってたんだ？",
-  "en": "",
+  "en": "Hey, Soshi. How long have you known about this island?",
   "max": 49,
   "box": "dialogue",
   "speaker": "KAZ",
   "voice": "S3-KAZ-0001",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "PROLOGUE"
  },
  {
   "id": "s03_1159",
@@ -23,13 +23,13 @@
   ],
   "encoding": "cp932",
   "jp": "それほど昔じゃない。{br}僕が島を出る少し前からだ。",
-  "en": "",
+  "en": "Not all that long. Since a little before I left the island.",
   "max": 47,
   "box": "dialogue",
   "speaker": "SOU",
   "voice": "S3-SOU-0001",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "PROLOGUE"
  },
  {
   "id": "s03_1195",
@@ -39,13 +39,13 @@
   ],
   "encoding": "cp932",
   "jp": "俺はまだ信じられないよ。",
-  "en": "",
+  "en": "I still can't believe it.",
   "max": 24,
   "box": "dialogue",
   "speaker": "KAZ",
   "voice": "S3-KAZ-0002",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "PROLOGUE"
  },
  {
   "id": "s03_11ba",
@@ -55,13 +55,13 @@
   ],
   "encoding": "cp932",
   "jp": "自分の住んでた島が{br}まさか要塞だったなんて…",
-  "en": "",
+  "en": "I never thought the island I lived on was a fortress...",
   "max": 43,
   "box": "dialogue",
   "speaker": "KAZ",
   "voice": "S3-KAZ-0003",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "PROLOGUE"
  },
  {
   "id": "s03_11f2",
@@ -71,13 +71,13 @@
   ],
   "encoding": "cp932",
   "jp": "これが普通だったんだ。{br}この世界では…",
-  "en": "",
+  "en": "This is how it's always been. In this world...",
   "max": 37,
   "box": "dialogue",
   "speaker": "SOU",
   "voice": "S3-SOU-0002",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "PROLOGUE"
  },
  {
   "id": "s03_1224",
@@ -87,13 +87,13 @@
   ],
   "encoding": "cp932",
   "jp": "昨日までこの島だけが{br}楽園だったのさ。",
-  "en": "",
+  "en": "Until yesterday, only this island was paradise.",
   "max": 37,
   "box": "dialogue",
   "speaker": "SOU",
   "voice": "S3-SOU-0003",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "PROLOGUE"
  },
  {
   "id": "s03_1257",
@@ -103,13 +103,13 @@
   ],
   "encoding": "cp932",
   "jp": "……",
-  "en": "",
+  "en": "...",
   "max": 4,
   "box": "dialogue",
   "speaker": "KAZ",
   "voice": "#S3-KAZ-0004",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "PROLOGUE"
  },
  {
   "id": "s03_1268",
@@ -119,13 +119,13 @@
   ],
   "encoding": "cp932",
   "jp": "一騎。奴らはまた来る。{br}僕はこの島を守りたいんだ。",
-  "en": "",
+  "en": "Kazuki. They'll come again. I want to protect this island.",
   "max": 49,
   "box": "dialogue",
   "speaker": "SOU",
   "voice": "S3-SOU-0004",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "PROLOGUE"
  },
  {
   "id": "s03_12a6",
@@ -135,13 +135,13 @@
   ],
   "encoding": "cp932",
   "jp": "僕と一緒に戦ってくれるか？",
-  "en": "",
+  "en": "Will you fight alongside me?",
   "max": 26,
   "box": "dialogue",
   "speaker": "SOU",
   "voice": "S3-SOU-0005",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "PROLOGUE"
  },
  {
   "id": "s03_12cd",
@@ -151,13 +151,13 @@
   ],
   "encoding": "cp932",
   "jp": "でも俺はただの中学生だ。{br}ファフナーを動かすことはできるけど…",
-  "en": "",
+  "en": "But I'm just a middle school student. I can move the Fafner, but...",
   "max": 61,
   "box": "dialogue",
   "speaker": "KAZ",
   "voice": "S3-KAZ-0005",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "PROLOGUE"
  },
  {
   "id": "s03_1317",
@@ -167,13 +167,13 @@
   ],
   "encoding": "cp932",
   "jp": "一騎、僕はこの島が好きなんだ。{br}フェストゥムから守りたい。",
-  "en": "",
+  "en": "Kazuki, I love this island. I want to protect it from the Festum.",
   "max": 57,
   "box": "dialogue",
   "speaker": "SOU",
   "voice": "S3-SOU-0006",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "PROLOGUE"
  },
  {
   "id": "s03_135d",
@@ -183,13 +183,13 @@
   ],
   "encoding": "cp932",
   "jp": "人類の為とか、プロジェクトとか{br}そんな大袈裟なことじゃない…",
-  "en": "",
+  "en": "It's nothing so grand as doing it for humanity, or for the project...",
   "max": 59,
   "box": "dialogue",
   "speaker": "SOU",
   "voice": "S3-SOU-0007",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "PROLOGUE"
  },
  {
   "id": "s03_13a5",
@@ -199,13 +199,13 @@
   ],
   "encoding": "cp932",
   "jp": "僕はみんなとの思い出の詰まった{br}この島を守りたいんだ。",
-  "en": "",
+  "en": "I want to protect this island, and all the memories we've made here with everyone.",
   "max": 53,
   "box": "dialogue",
   "speaker": "SOU",
   "voice": "S3-SOU-0008",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "PROLOGUE"
  },
  {
   "id": "s03_13e7",
@@ -215,13 +215,13 @@
   ],
   "encoding": "cp932",
   "jp": "総士…",
-  "en": "",
+  "en": "Soshi...",
   "max": 6,
   "box": "dialogue",
   "speaker": "KAZ",
   "voice": "S3-KAZ-0006",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "PROLOGUE"
  },
  {
   "id": "s03_13fa",
@@ -231,13 +231,13 @@
   ],
   "encoding": "cp932",
   "jp": "一騎、僕に力を貸してくれ。",
-  "en": "",
+  "en": "Kazuki, lend me your strength.",
   "max": 26,
   "box": "dialogue",
   "speaker": "SOU",
   "voice": "S3-SOU-0009",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "PROLOGUE"
  },
  {
   "id": "s03_1421",
@@ -247,13 +247,13 @@
   ],
   "encoding": "cp932",
   "jp": "俺は…",
-  "en": "",
+  "en": "I...",
   "max": 6,
   "box": "dialogue",
   "speaker": "KAZ",
   "voice": "S3-KAZ-0007",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "PROLOGUE"
  },
  {
   "id": "s03_1434",
@@ -263,13 +263,13 @@
   ],
   "encoding": "cp932",
   "jp": "なんだ！？フェストゥムか！？",
-  "en": "",
+  "en": "What the...!? Is it the Festum!?",
   "max": 28,
   "box": "dialogue",
   "speaker": "KAZ",
   "voice": "S3-KAZ-0008",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "PROLOGUE"
  },
  {
   "id": "s03_145d",
@@ -279,13 +279,13 @@
   ],
   "encoding": "cp932",
   "jp": "さっそく来たか！{br}一騎！アルヴィスに戻ろう！",
-  "en": "",
+  "en": "They're here already! Kazuki! Let's get back to Alvis!",
   "max": 43,
   "box": "dialogue",
   "speaker": "SOU",
   "voice": "S3-SOU-0010",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "PROLOGUE"
  },
  {
   "id": "s03_1495",
@@ -295,13 +295,13 @@
   ],
   "encoding": "cp932",
   "jp": "一騎！",
-  "en": "",
+  "en": "Kazuki!",
   "max": 6,
   "box": "dialogue",
   "speaker": "FMI",
   "voice": "S3-FMI-0001",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "PROLOGUE"
  },
  {
   "id": "s03_14a8",
@@ -311,13 +311,13 @@
   ],
   "encoding": "cp932",
   "jp": "父さん！？{br}どうしてこんなところに？",
-  "en": "",
+  "en": "Dad!? What are you doing here?",
   "max": 35,
   "box": "dialogue",
   "speaker": "KAZ",
   "voice": "S3-KAZ-0009",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "PROLOGUE"
  },
  {
   "id": "s03_14d8",
@@ -327,13 +327,13 @@
   ],
   "encoding": "cp932",
   "jp": "どうしてと言われても{br}俺はここの司令官だからな。",
-  "en": "",
+  "en": "What am I doing here? I'm the commander.",
   "max": 47,
   "box": "dialogue",
   "speaker": "FMI",
   "voice": "S3-FMI-0002",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "PROLOGUE"
  },
  {
   "id": "s03_1514",
@@ -343,13 +343,13 @@
   ],
   "encoding": "cp932",
   "jp": "いないわけにはいかんだろう？",
-  "en": "",
+  "en": "I can hardly not be here, can I?",
   "max": 28,
   "box": "dialogue",
   "speaker": "FMI",
   "voice": "S3-FMI-0003",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "PROLOGUE"
  },
  {
   "id": "s03_153d",
@@ -359,13 +359,13 @@
   ],
   "encoding": "cp932",
   "jp": "父さんが司令？{br}俺、もう何がなんだか…",
-  "en": "",
+  "en": "You're the commander, Dad? I don't know what's going on anymore...",
   "max": 37,
   "box": "dialogue",
   "speaker": "KAZ",
   "voice": "S3-KAZ-0010",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "PROLOGUE"
  },
  {
   "id": "s03_156f",
@@ -375,13 +375,13 @@
   ],
   "encoding": "cp932",
   "jp": "そのことは後でゆっくり説明してやる。{br}今は目の前にいる敵のことを考えろ。",
-  "en": "",
+  "en": "I'll explain it all to you later. For now, think about the enemy in front of you.",
   "max": 71,
   "box": "dialogue",
   "speaker": "FMI",
   "voice": "S3-FMI-0004",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "PROLOGUE"
  },
  {
   "id": "s03_15c3",
@@ -391,13 +391,13 @@
   ],
   "encoding": "cp932",
   "jp": "今回は新兵器を投入する。",
-  "en": "",
+  "en": "This time, we're deploying a new weapon.",
   "max": 24,
   "box": "dialogue",
   "speaker": "FMI",
   "voice": "S3-FMI-0005",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "PROLOGUE"
  },
  {
   "id": "s03_15e8",
@@ -407,13 +407,13 @@
   ],
   "encoding": "cp932",
   "jp": "新兵器？",
-  "en": "",
+  "en": "A new weapon?",
   "max": 8,
   "box": "dialogue",
   "speaker": "KAZ",
   "voice": "S3-KAZ-0011",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "PROLOGUE"
  },
  {
   "id": "s03_15fd",
@@ -423,13 +423,13 @@
   ],
   "encoding": "cp932",
   "jp": "そうだ。詳しいことはブルクへ行って{br}説明を受けろ。",
-  "en": "",
+  "en": "Yes. Go to the Burg. They'll explain the details.",
   "max": 49,
   "box": "dialogue",
   "speaker": "FMI",
   "voice": "S3-FMI-0006",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "PROLOGUE"
  },
  {
   "id": "s03_163b",
@@ -439,13 +439,13 @@
   ],
   "encoding": "cp932",
   "jp": "わ、わかったよ。",
-  "en": "",
+  "en": "O-okay.",
   "max": 16,
   "box": "dialogue",
   "speaker": "KAZ",
   "voice": "S3-KAZ-0012",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "PROLOGUE"
  },
  {
   "id": "s03_1658",
@@ -455,13 +455,13 @@
   ],
   "encoding": "cp932",
   "jp": "急げ！",
-  "en": "",
+  "en": "Hurry!",
   "max": 6,
   "box": "dialogue",
   "speaker": "FMI",
   "voice": "S3-FMI-0007",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "PROLOGUE"
  },
  {
   "id": "s03_166b",
@@ -471,13 +471,13 @@
   ],
   "encoding": "cp932",
   "jp": "……がんばれよ。",
-  "en": "",
+  "en": "...Do your best.",
   "max": 16,
   "box": "dialogue",
   "speaker": "FMI",
   "voice": "S3-FMI-0008",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "PROLOGUE"
  },
  {
   "id": "s03_1688",
@@ -487,13 +487,13 @@
   ],
   "encoding": "cp932",
   "jp": "よう一騎くん。来たな。",
-  "en": "",
+  "en": "Hey there, Kazuki-kun. You made it.",
   "max": 22,
   "box": "dialogue",
   "speaker": "TMT",
   "voice": "S4-TMT-0001",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "PROLOGUE"
  },
  {
   "id": "s03_16ab",
@@ -503,13 +503,13 @@
   ],
   "encoding": "cp932",
   "jp": "小楯のおじさん！？{br}何でこんなところに？",
-  "en": "",
+  "en": "Mr. Kodate!? What are you doing here?",
   "max": 39,
   "box": "dialogue",
   "speaker": "KAZ",
   "voice": "S3-KAZ-0013",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "PROLOGUE"
  },
  {
   "id": "s03_16df",
@@ -519,13 +519,13 @@
   ],
   "encoding": "cp932",
   "jp": "俺はファフナーのメカニック担当だ。{br}よろしくな。",
-  "en": "",
+  "en": "I'm the mechanic in charge of the Fafners. Good to have you aboard.",
   "max": 47,
   "box": "dialogue",
   "speaker": "TMT",
   "voice": "S4-TMT-0002",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "PROLOGUE"
  },
  {
   "id": "s03_171b",
@@ -535,13 +535,13 @@
   ],
   "encoding": "cp932",
   "jp": "よ、よろしく…",
-  "en": "",
+  "en": "Th-thank you, sir...",
   "max": 14,
   "box": "dialogue",
   "speaker": "KAZ",
   "voice": "S3-KAZ-0014",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "PROLOGUE"
  },
  {
   "id": "s03_1736",
@@ -551,13 +551,13 @@
   ],
   "encoding": "cp932",
   "jp": "それじゃあ早速、新兵器について{br}説明しておこう。",
-  "en": "",
+  "en": "Now then, let me tell you about our new weapon.",
   "max": 47,
   "box": "dialogue",
   "speaker": "TMT",
   "voice": "S4-TMT-0003",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "PROLOGUE"
  },
  {
   "id": "s03_1772",
@@ -567,13 +567,13 @@
   ],
   "encoding": "cp932",
   "jp": "今回は「リンドブルム」を使う。",
-  "en": "",
+  "en": "This time, we'll be using the \"Lindwurm.\"",
   "max": 30,
   "box": "dialogue",
   "speaker": "TMT",
   "voice": "S4-TMT-0004",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "PROLOGUE"
  },
  {
   "id": "s03_179d",
@@ -583,13 +583,13 @@
   ],
   "encoding": "cp932",
   "jp": "リンドブルム？",
-  "en": "",
+  "en": "Lindwurm?",
   "max": 14,
   "box": "dialogue",
   "speaker": "KAZ",
   "voice": "S3-KAZ-0015",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "PROLOGUE"
  },
  {
   "id": "s03_17b8",
@@ -599,13 +599,13 @@
   ],
   "encoding": "cp932",
   "jp": "そう。簡単に言えばファフナーの{br}飛行ユニットだ。",
-  "en": "",
+  "en": "That's right. Put simply, it's a flight unit for the Fafner.",
   "max": 47,
   "box": "dialogue",
   "speaker": "TMT",
   "voice": "S4-TMT-0005",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "PROLOGUE"
  },
  {
   "id": "s03_17f4",
@@ -615,13 +615,13 @@
   ],
   "encoding": "cp932",
   "jp": "えーと…それを使うとファフナーが{br}空を飛べるようになるってことですか？",
-  "en": "",
+  "en": "Um... So if we use that, the Fafner will be able to fly?",
   "max": 69,
   "box": "dialogue",
   "speaker": "KAZ",
   "voice": "S3-KAZ-0016",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "PROLOGUE"
  },
  {
   "id": "s03_1846",
@@ -631,13 +631,13 @@
   ],
   "encoding": "cp932",
   "jp": "そういうことだ。",
-  "en": "",
+  "en": "That's the idea.",
   "max": 16,
   "box": "dialogue",
   "speaker": "TMT",
   "voice": "S4-TMT-0006",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "PROLOGUE"
  },
  {
   "id": "s03_1863",
@@ -647,13 +647,13 @@
   ],
   "encoding": "cp932",
   "jp": "リンドブルムはマークエルフに飛行能力と{br}追加武装を付加する機能を持つ。",
-  "en": "",
+  "en": "The Lindwurm gives Mark Elf the ability to fly, plus some extra weapons.",
   "max": 69,
   "box": "dialogue",
   "speaker": "TMT",
   "voice": "S4-TMT-0007",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "PROLOGUE"
  },
  {
   "id": "s03_18b5",
@@ -663,13 +663,13 @@
   ],
   "encoding": "cp932",
   "jp": "これでマークエルフをより能動的に{br}運用できるようになった。",
-  "en": "",
+  "en": "Now we can put Mark Elf to work in a more active role.",
   "max": 57,
   "box": "dialogue",
   "speaker": "TMT",
   "voice": "S4-TMT-0008",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "PROLOGUE"
  },
  {
   "id": "s03_18fb",
@@ -679,13 +679,13 @@
   ],
   "encoding": "cp932",
   "jp": "今回はそれを使うんですね？",
-  "en": "",
+  "en": "And we're using it this time, right, sir?",
   "max": 26,
   "box": "dialogue",
   "speaker": "KAZ",
   "voice": "S3-KAZ-0017",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "PROLOGUE"
  },
  {
   "id": "s03_1922",
@@ -695,13 +695,13 @@
   ],
   "encoding": "cp932",
   "jp": "そうだ。くどくど説明するより実際に{br}試してもらったほうが早いな。",
-  "en": "",
+  "en": "Right. Trying it out for yourself will be quicker than me rambling on about it.",
   "max": 63,
   "box": "dialogue",
   "speaker": "TMT",
   "voice": "S4-TMT-0009",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "PROLOGUE"
  },
  {
   "id": "s03_196e",
@@ -711,13 +711,13 @@
   ],
   "encoding": "cp932",
   "jp": "戦闘区域まではリンドブルムに{br}乗っていく。",
-  "en": "",
+  "en": "You'll ride the Lindwurm out to the combat zone.",
   "max": 41,
   "box": "dialogue",
   "speaker": "TMT",
   "voice": "S4-TMT-0010",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "PROLOGUE"
  },
  {
   "id": "s03_19a4",
@@ -727,13 +727,13 @@
   ],
   "encoding": "cp932",
   "jp": "慣れないだろうが我慢してくれ。",
-  "en": "",
+  "en": "It'll feel strange at first, but bear with it.",
   "max": 30,
   "box": "dialogue",
   "speaker": "TMT",
   "voice": "S4-TMT-0011",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "PROLOGUE"
  },
  {
   "id": "s03_19cf",
@@ -743,13 +743,13 @@
   ],
   "encoding": "cp932",
   "jp": "わかりました。",
-  "en": "",
+  "en": "Yes, sir.",
   "max": 14,
   "box": "dialogue",
   "speaker": "KAZ",
   "voice": "S3-KAZ-0018",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "PROLOGUE"
  },
  {
   "id": "s03_19ea",
@@ -759,13 +759,13 @@
   ],
   "encoding": "cp932",
   "jp": "おっと、狩谷先生がお待ちだ。{br}俺からは以上だ。がんばれよ！",
-  "en": "",
+  "en": "Whoops, Kariya-sensei's waiting for you. That's all from me. Good luck!",
   "max": 57,
   "box": "dialogue",
   "speaker": "TMT",
   "voice": "S4-TMT-0012",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "PROLOGUE"
  },
  {
   "id": "s03_1a30",
@@ -775,13 +775,13 @@
   ],
   "encoding": "cp932",
   "jp": "はい！",
-  "en": "",
+  "en": "Yes, sir!",
   "max": 6,
   "box": "dialogue",
   "speaker": "KAZ",
   "voice": "S3-KAZ-0019",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "PROLOGUE"
  },
  {
   "id": "s03_1a4f",
@@ -791,13 +791,13 @@
   ],
   "encoding": "cp932",
   "jp": "上出来よ、真壁。",
-  "en": "",
+  "en": "Excellent work, Makabe.",
   "max": 16,
   "box": "dialogue",
   "speaker": "YKI",
   "voice": "S3-YKI-0017",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "RESULT_GOOD"
  },
  {
   "id": "s03_1a6c",
@@ -807,13 +807,13 @@
   ],
   "encoding": "cp932",
   "jp": "ありがとうございます。",
-  "en": "",
+  "en": "Thank you, ma'am.",
   "max": 22,
   "box": "dialogue",
   "speaker": "KAZ",
   "voice": "S3-KAZ-0021",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "RESULT_GOOD"
  },
  {
   "id": "s03_1a8f",
@@ -823,13 +823,13 @@
   ],
   "encoding": "cp932",
   "jp": "次回もこの調子で島を守りきるのよ。",
-  "en": "",
+  "en": "Keep this up next time, and protect the island to the end.",
   "max": 34,
   "box": "dialogue",
   "speaker": "YKI",
   "voice": "S3-YKI-0004",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "RESULT_GOOD"
  },
  {
   "id": "s03_1abe",
@@ -839,13 +839,13 @@
   ],
   "encoding": "cp932",
   "jp": "はい。",
-  "en": "",
+  "en": "Yes, ma'am.",
   "max": 6,
   "box": "dialogue",
   "speaker": "KAZ",
   "voice": "S3-KAZ-0022",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "RESULT_GOOD"
  },
  {
   "id": "s03_1ad1",
@@ -855,13 +855,13 @@
   ],
   "encoding": "cp932",
   "jp": "あなたには期待できそうね。",
-  "en": "",
+  "en": "It seems I can expect great things from you.",
   "max": 26,
   "box": "dialogue",
   "speaker": "YKI",
   "voice": "S3-YKI-0005",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "RESULT_GOOD"
  },
  {
   "id": "s03_1b06",
@@ -871,13 +871,13 @@
   ],
   "encoding": "cp932",
   "jp": "思ったより味方の損害が多いわね。",
-  "en": "",
+  "en": "Our losses are heavier than I expected.",
   "max": 32,
   "box": "dialogue",
   "speaker": "YKI",
   "voice": "S3-YKI-0006",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "RESULT_NORMAL"
  },
  {
   "id": "s03_1b34",
@@ -887,13 +887,13 @@
   ],
   "encoding": "cp932",
   "jp": "……",
-  "en": "",
+  "en": "...",
   "max": 4,
   "box": "dialogue",
   "speaker": "KAZ",
   "voice": "#S3-KAZ-0023",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "RESULT_NORMAL"
  },
  {
   "id": "s03_1b45",
@@ -903,13 +903,13 @@
   ],
   "encoding": "cp932",
   "jp": "前に言わなかったかしら？{br}この島の物資には限りがあるのよ。",
-  "en": "",
+  "en": "Didn't I tell you before? Supplies on this island are limited.",
   "max": 57,
   "box": "dialogue",
   "speaker": "YKI",
   "voice": "S3-YKI-0007",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "RESULT_NORMAL"
  },
  {
   "id": "s03_1b8b",
@@ -919,13 +919,13 @@
   ],
   "encoding": "cp932",
   "jp": "真壁。もう少し頭を使いなさい！",
-  "en": "",
+  "en": "Makabe. Use your head a little more!",
   "max": 30,
   "box": "dialogue",
   "speaker": "YKI",
   "voice": "S3-YKI-0008",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "RESULT_NORMAL"
  },
  {
   "id": "s03_1bb6",
@@ -935,13 +935,13 @@
   ],
   "encoding": "cp932",
   "jp": "はい…",
-  "en": "",
+  "en": "Yes, ma'am...",
   "max": 6,
   "box": "dialogue",
   "speaker": "KAZ",
   "voice": "S3-KAZ-0024",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "RESULT_NORMAL"
  },
  {
   "id": "s03_1bc9",
@@ -951,13 +951,13 @@
   ],
   "encoding": "cp932",
   "jp": "とはいえ、敵を倒したのには違いないわ。",
-  "en": "",
+  "en": "Still, you did defeat the enemy.",
   "max": 38,
   "box": "dialogue",
   "speaker": "YKI",
   "voice": "S3-YKI-0009",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "RESULT_NORMAL"
  },
  {
   "id": "s03_1bfc",
@@ -967,13 +967,13 @@
   ],
   "encoding": "cp932",
   "jp": "その点については文句ナシよ。{br}良くやったわ。",
-  "en": "",
+  "en": "I have no complaints on that point. Well done.",
   "max": 43,
   "box": "dialogue",
   "speaker": "YKI",
   "voice": "S3-YKI-0010",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "RESULT_NORMAL"
  },
  {
   "id": "s03_1c34",
@@ -983,13 +983,13 @@
   ],
   "encoding": "cp932",
   "jp": "はい。",
-  "en": "",
+  "en": "Yes, ma'am.",
   "max": 6,
   "box": "dialogue",
   "speaker": "KAZ",
   "voice": "S3-KAZ-0025",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "RESULT_NORMAL"
  },
  {
   "id": "s03_1c47",
@@ -999,13 +999,13 @@
   ],
   "encoding": "cp932",
   "jp": "戻って休みなさい。",
-  "en": "",
+  "en": "Go back and get some rest.",
   "max": 18,
   "box": "dialogue",
   "speaker": "YKI",
   "voice": "S3-YKI-0011",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "RESULT_NORMAL"
  },
  {
   "id": "s03_1c71",
@@ -1015,13 +1015,13 @@
   ],
   "encoding": "cp932",
   "jp": "…真壁。{br}あなた、やる気あるの？",
-  "en": "",
+  "en": "...Makabe. Are you even trying?",
   "max": 31,
   "box": "dialogue",
   "speaker": "YKI",
   "voice": "S3-YKI-0012",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "RESULT_BAD"
  },
  {
   "id": "s03_1c9e",
@@ -1031,13 +1031,13 @@
   ],
   "encoding": "cp932",
   "jp": "……",
-  "en": "",
+  "en": "...",
   "max": 4,
   "box": "dialogue",
   "speaker": "KAZ",
   "voice": "#S3-KAZ-0026",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "RESULT_BAD"
  },
  {
   "id": "s03_1caf",
@@ -1047,13 +1047,13 @@
   ],
   "encoding": "cp932",
   "jp": "このままではとてもアルヴィスを{br}守りきれないわ！",
-  "en": "",
+  "en": "At this rate, you will never be able to protect Alvis!",
   "max": 47,
   "box": "dialogue",
   "speaker": "YKI",
   "voice": "S3-YKI-0013",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "RESULT_BAD"
  },
  {
   "id": "s03_1ceb",
@@ -1063,13 +1063,13 @@
   ],
   "encoding": "cp932",
   "jp": "いつまでも学生気分でいるんじゃない！{br}あなたは今、戦争をやってるのよ！",
-  "en": "",
+  "en": "Stop acting like you are still just a student! You are fighting a war now!",
   "max": 69,
   "box": "dialogue",
   "speaker": "YKI",
   "voice": "S3-YKI-0014",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "RESULT_BAD"
  },
  {
   "id": "s03_1d3e",
@@ -1079,13 +1079,13 @@
   ],
   "encoding": "cp932",
   "jp": "！",
-  "en": "",
+  "en": "!",
   "max": 2,
   "box": "dialogue",
   "speaker": "KAZ",
   "voice": "#S3-KAZ-0027",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "RESULT_BAD"
  },
  {
   "id": "s03_1d4d",
@@ -1095,13 +1095,13 @@
   ],
   "encoding": "cp932",
   "jp": "自分の置かれた状況をよく考えることね。",
-  "en": "",
+  "en": "Think long and hard about the situation you are in.",
   "max": 38,
   "box": "dialogue",
   "speaker": "YKI",
   "voice": "S3-YKI-0015",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "RESULT_BAD"
  },
  {
   "id": "s03_1d80",
@@ -1111,13 +1111,13 @@
   ],
   "encoding": "cp932",
   "jp": "下がっていいわ。",
-  "en": "",
+  "en": "You are dismissed.",
   "max": 16,
   "box": "dialogue",
   "speaker": "YKI",
   "voice": "S3-YKI-0016",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "RESULT_BAD"
  },
  {
   "id": "s03_1dac",
@@ -1127,13 +1127,13 @@
   ],
   "encoding": "cp932",
   "jp": "お帰り、一騎。{br}空を飛んだ気分はどうだ？",
-  "en": "",
+  "en": "Welcome back, Kazuki. How did it feel to fly?",
   "max": 39,
   "box": "dialogue",
   "speaker": "SOU",
   "voice": "S3-SOU-0011",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "INTERVAL_SOSHI"
  },
  {
   "id": "s03_1de0",
@@ -1143,13 +1143,13 @@
   ],
   "encoding": "cp932",
   "jp": "最高…ってわけにはいかないな。{br}特に着陸は最低だ。",
-  "en": "",
+  "en": "The best... Well, maybe not. The landing was the worst.",
   "max": 49,
   "box": "dialogue",
   "speaker": "KAZ",
   "voice": "S3-KAZ-0028",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "INTERVAL_SOSHI"
  },
  {
   "id": "s03_1e1e",
@@ -1159,13 +1159,13 @@
   ],
   "encoding": "cp932",
   "jp": "そのうち慣れるさ。",
-  "en": "",
+  "en": "You'll get used to it eventually.",
   "max": 18,
   "box": "dialogue",
   "speaker": "SOU",
   "voice": "S3-SOU-0012",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "INTERVAL_SOSHI"
  },
  {
   "id": "s03_1e3d",
@@ -1175,13 +1175,13 @@
   ],
   "encoding": "cp932",
   "jp": "だといいけどな…",
-  "en": "",
+  "en": "I hope so...",
   "max": 16,
   "box": "dialogue",
   "speaker": "KAZ",
   "voice": "S3-KAZ-0029",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "INTERVAL_SOSHI"
  },
  {
   "id": "s03_1e5a",
@@ -1191,13 +1191,13 @@
   ],
   "encoding": "cp932",
   "jp": "慣れてもらわなければ困る。",
-  "en": "",
+  "en": "You'll have to get used to it.",
   "max": 26,
   "box": "dialogue",
   "speaker": "SOU",
   "voice": "S3-SOU-0013",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "INTERVAL_SOSHI"
  },
  {
   "id": "s03_1e81",
@@ -1207,13 +1207,13 @@
   ],
   "encoding": "cp932",
   "jp": "今のところお前はこの島唯一の{br}ファフナーパイロットだ。",
-  "en": "",
+  "en": "For now, you're the only Fafner pilot on this island.",
   "max": 53,
   "box": "dialogue",
   "speaker": "SOU",
   "voice": "S3-SOU-0014",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "INTERVAL_SOSHI"
  },
  {
   "id": "s03_1ec4",
@@ -1223,13 +1223,13 @@
   ],
   "encoding": "cp932",
   "jp": "……",
-  "en": "",
+  "en": "...",
   "max": 4,
   "box": "dialogue",
   "speaker": "KAZ",
   "voice": "#S3-KAZ-0030",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "INTERVAL_SOSHI"
  },
  {
   "id": "s03_1ed5",
@@ -1239,13 +1239,13 @@
   ],
   "encoding": "cp932",
   "jp": "だが…いつまでもこんな状況は{br}続かないさ。",
-  "en": "",
+  "en": "But... things won't stay this way forever.",
   "max": 41,
   "box": "dialogue",
   "speaker": "SOU",
   "voice": "S3-SOU-0015",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "INTERVAL_SOSHI"
  },
  {
   "id": "s03_1f0b",
@@ -1255,13 +1255,13 @@
   ],
   "encoding": "cp932",
   "jp": "新しいパイロットが来るのか？",
-  "en": "",
+  "en": "Are we getting a new pilot?",
   "max": 28,
   "box": "dialogue",
   "speaker": "KAZ",
   "voice": "S3-KAZ-0031",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "INTERVAL_SOSHI"
  },
  {
   "id": "s03_1f34",
@@ -1271,13 +1271,13 @@
   ],
   "encoding": "cp932",
   "jp": "…いずれわかる。{br}じゃあ、また。",
-  "en": "",
+  "en": "...You'll find out in time. See you later.",
   "max": 31,
   "box": "dialogue",
   "speaker": "SOU",
   "voice": "S3-SOU-0016",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "INTERVAL_SOSHI"
  },
  {
   "id": "s03_1f5a",
@@ -1287,13 +1287,13 @@
   ],
   "encoding": "cp932",
   "jp": "……",
-  "en": "",
+  "en": "...",
   "max": 4,
   "box": "dialogue",
   "speaker": "",
   "voice": "empty",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "INTERVAL_SOSHI"
  },
  {
   "id": "s03_1f7b",
@@ -1303,13 +1303,13 @@
   ],
   "encoding": "cp932",
   "jp": "めずらしいね。{br}一騎が道場に来るなんて。",
-  "en": "",
+  "en": "Well, here's a surprise! You at the dojo, Kazuki?",
   "max": 39,
   "box": "dialogue",
   "speaker": "SAK",
   "voice": "S3-SAK-0001",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "INTERVAL_SAKURA"
  },
  {
   "id": "s03_1faf",
@@ -1319,13 +1319,13 @@
   ],
   "encoding": "cp932",
   "jp": "少しは体を鍛えないとまずいと思って。",
-  "en": "",
+  "en": "I figured I should get in shape a little.",
   "max": 36,
   "box": "dialogue",
   "speaker": "KAZ",
   "voice": "S3-KAZ-0033",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "INTERVAL_SAKURA"
  },
  {
   "id": "s03_1fe0",
@@ -1335,13 +1335,13 @@
   ],
   "encoding": "cp932",
   "jp": "いい心がけだね！{br}それじゃ、私がみっちり鍛えてやるよ！",
-  "en": "",
+  "en": "That's the spirit! C'mon, then, I'll give you a real workout!",
   "max": 53,
   "box": "dialogue",
   "speaker": "SAK",
   "voice": "S3-SAK-0002",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "INTERVAL_SAKURA"
  },
  {
   "id": "s03_2022",
@@ -1351,13 +1351,13 @@
   ],
   "encoding": "cp932",
   "jp": "ちょ、ちょっと待てっ！",
-  "en": "",
+  "en": "W-wait! Time out!",
   "max": 22,
   "box": "dialogue",
   "speaker": "KAZ",
   "voice": "S3-KAZ-0034",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "INTERVAL_SAKURA"
  },
  {
   "id": "s03_2045",
@@ -1367,13 +1367,13 @@
   ],
   "encoding": "cp932",
   "jp": "待ったなしっ！",
-  "en": "",
+  "en": "No time-outs!",
   "max": 14,
   "box": "dialogue",
   "speaker": "SAK",
   "voice": "S3-SAK-0003",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "INTERVAL_SAKURA"
  },
  {
   "id": "s03_2060",
@@ -1383,13 +1383,13 @@
   ],
   "encoding": "cp932",
   "jp": "うっ！！",
-  "en": "",
+  "en": "Ugh!!",
   "max": 8,
   "box": "dialogue",
   "speaker": "KAZ",
   "voice": "S3-KAZ-0035",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "INTERVAL_SAKURA"
  },
  {
   "id": "s03_2075",
@@ -1399,13 +1399,13 @@
   ],
   "encoding": "cp932",
   "jp": "うあっ！",
-  "en": "",
+  "en": "Uwah!",
   "max": 8,
   "box": "dialogue",
   "speaker": "KAZ",
   "voice": "S3-KAZ-0036",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "INTERVAL_SAKURA"
  },
  {
   "id": "s03_208a",
@@ -1415,13 +1415,13 @@
   ],
   "encoding": "cp932",
   "jp": "まだまだっ！",
-  "en": "",
+  "en": "We're not done yet!",
   "max": 12,
   "box": "dialogue",
   "speaker": "SAK",
   "voice": "S3-SAK-0004",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "INTERVAL_SAKURA"
  },
  {
   "id": "s03_20a3",
@@ -1431,13 +1431,13 @@
   ],
   "encoding": "cp932",
   "jp": "うーん…",
-  "en": "",
+  "en": "Ohhh...",
   "max": 8,
   "box": "dialogue",
   "speaker": "KAZ",
   "voice": "S3-KAZ-0037",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "INTERVAL_SAKURA"
  },
  {
   "id": "s03_20b8",
@@ -1447,13 +1447,13 @@
   ],
   "encoding": "cp932",
   "jp": "だらしないな！{br}これぐらいで目を回すなんて！",
-  "en": "",
+  "en": "You're pathetic! Seeing stars from a little thing like that!",
   "max": 43,
   "box": "dialogue",
   "speaker": "SAK",
   "voice": "S3-SAK-0005",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "INTERVAL_SAKURA"
  },
  {
   "id": "s03_20f0",
@@ -1463,13 +1463,13 @@
   ],
   "encoding": "cp932",
   "jp": "もうちょっと鍛えて出直してきな！",
-  "en": "",
+  "en": "Go toughen up a bit more, then come back and try again!",
   "max": 32,
   "box": "dialogue",
   "speaker": "SAK",
   "voice": "S3-SAK-0006",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "INTERVAL_SAKURA"
  },
  {
   "id": "s03_211d",
@@ -1479,13 +1479,13 @@
   ],
   "encoding": "cp932",
   "jp": "そ、そうするよ…",
-  "en": "",
+  "en": "I-I'll do that...",
   "max": 16,
   "box": "dialogue",
   "speaker": "KAZ",
   "voice": "S3-KAZ-0038",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "INTERVAL_SAKURA"
  },
  {
   "id": "s03_2149",
@@ -1495,13 +1495,13 @@
   ],
   "encoding": "cp932",
   "jp": "あれ？剣司？何してるんだ？",
-  "en": "",
+  "en": "Huh? Kenji? What are you doing?",
   "max": 26,
   "box": "dialogue",
   "speaker": "KAZ",
   "voice": "S3-KAZ-0039",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "INTERVAL_KENJI"
  },
  {
   "id": "s03_2170",
@@ -1511,13 +1511,13 @@
   ],
   "encoding": "cp932",
   "jp": "なんだ一騎か。どうした？",
-  "en": "",
+  "en": "Oh, it's just you, Kazuki. What's up?",
   "max": 24,
   "box": "dialogue",
   "speaker": "KEN",
   "voice": "S3-KEN-0001",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "INTERVAL_KENJI"
  },
  {
   "id": "s03_2195",
@@ -1527,13 +1527,13 @@
   ],
   "encoding": "cp932",
   "jp": "お前、どうして今頃学校なんかに{br}いるんだ？",
-  "en": "",
+  "en": "What are you doing at school at this hour?",
   "max": 41,
   "box": "dialogue",
   "speaker": "KAZ",
   "voice": "S3-KAZ-0040",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "INTERVAL_KENJI"
  },
  {
   "id": "s03_21cb",
@@ -1543,13 +1543,13 @@
   ],
   "encoding": "cp932",
   "jp": "生徒会の仕事だよ。{br}俺は生徒会長だからな。",
-  "en": "",
+  "en": "Student council work, man. I'm the president, after all.",
   "max": 41,
   "box": "dialogue",
   "speaker": "KEN",
   "voice": "S3-KEN-0002",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "INTERVAL_KENJI"
  },
  {
   "id": "s03_2201",
@@ -1559,13 +1559,13 @@
   ],
   "encoding": "cp932",
   "jp": "え？",
-  "en": "",
+  "en": "Huh?",
   "max": 4,
   "box": "dialogue",
   "speaker": "KAZ",
   "voice": "S3-KAZ-0041",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "INTERVAL_KENJI"
  },
  {
   "id": "s03_2212",
@@ -1575,13 +1575,13 @@
   ],
   "encoding": "cp932",
   "jp": "なんだよ。何を驚いてんだ？？",
-  "en": "",
+  "en": "What? What're you so surprised about??",
   "max": 28,
   "box": "dialogue",
   "speaker": "KEN",
   "voice": "S3-KEN-0003",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "INTERVAL_KENJI"
  },
  {
   "id": "s03_223b",
@@ -1591,13 +1591,13 @@
   ],
   "encoding": "cp932",
   "jp": "い、いや…お前、生徒会長だっけ？",
-  "en": "",
+  "en": "N-no, it's just... You're the student council president?",
   "max": 32,
   "box": "dialogue",
   "speaker": "KAZ",
   "voice": "S3-KAZ-0042",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "INTERVAL_KENJI"
  },
  {
   "id": "s03_2268",
@@ -1607,13 +1607,13 @@
   ],
   "encoding": "cp932",
   "jp": "そうだよ。当たり前だろ。",
-  "en": "",
+  "en": "Yeah. Obviously.",
   "max": 24,
   "box": "dialogue",
   "speaker": "KEN",
   "voice": "S3-KEN-0004",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "INTERVAL_KENJI"
  },
  {
   "id": "s03_228d",
@@ -1623,13 +1623,13 @@
   ],
   "encoding": "cp932",
   "jp": "あ、そうか…そういえば{br}生徒会長の選挙の時…",
-  "en": "",
+  "en": "Oh, right... Come to think of it, in the student council election...",
   "max": 43,
   "box": "dialogue",
   "speaker": "KAZ",
   "voice": "S3-KAZ-0043",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "INTERVAL_KENJI"
  },
  {
   "id": "s03_22c5",
@@ -1639,13 +1639,13 @@
   ],
   "encoding": "cp932",
   "jp": "剣司の他に立候補者がいなくて{br}そのままなし崩し的に…",
-  "en": "",
+  "en": "Nobody ran except you, Kenji, so you just sort of ended up with the job...",
   "max": 51,
   "box": "dialogue",
   "speaker": "KAZ",
   "voice": "S3-KAZ-0044",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "INTERVAL_KENJI"
  },
  {
   "id": "s03_2305",
@@ -1655,13 +1655,13 @@
   ],
   "encoding": "cp932",
   "jp": "いちいち引っかかる言い方をする奴だな。{br}お前のそういうところが嫌なんだ。",
-  "en": "",
+  "en": "Everything you say rubs me the wrong way. That's what I can't stand about you.",
   "max": 71,
   "box": "dialogue",
   "speaker": "KEN",
   "voice": "S3-KEN-0005",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "INTERVAL_KENJI"
  },
  {
   "id": "s03_2359",
@@ -1671,13 +1671,13 @@
   ],
   "encoding": "cp932",
   "jp": "まあ、いいや。{br}とにかく俺は忙しい身の上だ。",
-  "en": "",
+  "en": "Ah, whatever. Anyway, yours truly is a busy man.",
   "max": 43,
   "box": "dialogue",
   "speaker": "KEN",
   "voice": "S3-KEN-0006",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "INTERVAL_KENJI"
  },
  {
   "id": "s03_2391",
@@ -1687,13 +1687,13 @@
   ],
   "encoding": "cp932",
   "jp": "用がなければもう行くぜ。",
-  "en": "",
+  "en": "If you don't need anything, I'm outta here.",
   "max": 24,
   "box": "dialogue",
   "speaker": "KEN",
   "voice": "S3-KEN-0007",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "INTERVAL_KENJI"
  },
  {
   "id": "s03_23b6",
@@ -1703,13 +1703,13 @@
   ],
   "encoding": "cp932",
   "jp": "あ、ああ。邪魔して悪かった。{br}頑張ってくれよな。",
-  "en": "",
+  "en": "Y-yeah. Sorry to bother you. Good luck with it.",
   "max": 47,
   "box": "dialogue",
   "speaker": "KAZ",
   "voice": "S3-KAZ-0045",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "INTERVAL_KENJI"
  },
  {
   "id": "s03_23f2",
@@ -1719,13 +1719,13 @@
   ],
   "encoding": "cp932",
   "jp": "ああ。それじゃな。",
-  "en": "",
+  "en": "Yeah. Later, man.",
   "max": 18,
   "box": "dialogue",
   "speaker": "KEN",
   "voice": "S3-KEN-0008",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "INTERVAL_KENJI"
  },
  {
   "id": "s03_2411",
@@ -1735,13 +1735,13 @@
   ],
   "encoding": "cp932",
   "jp": "大丈夫なのか？…うちの生徒会。",
-  "en": "",
+  "en": "Is it going to be okay...? Our student council.",
   "max": 30,
   "box": "dialogue",
   "speaker": "KAZ",
   "voice": "S3-KAZ-0046",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "INTERVAL_KENJI"
  },
  {
   "id": "s03_244c",
@@ -1751,13 +1751,13 @@
   ],
   "encoding": "cp932",
   "jp": "おーい！一騎！",
-  "en": "",
+  "en": "Heeey! Kazuki!",
   "max": 14,
   "box": "dialogue",
   "speaker": "MAM",
   "voice": "S3-MAM-0001",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "INTERVAL_MAMORU"
  },
  {
   "id": "s03_2467",
@@ -1767,13 +1767,13 @@
   ],
   "encoding": "cp932",
   "jp": "衛。買い物か？",
-  "en": "",
+  "en": "Mamoru. Out shopping?",
   "max": 14,
   "box": "dialogue",
   "speaker": "KAZ",
   "voice": "S3-KAZ-0047",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "INTERVAL_MAMORU"
  },
  {
   "id": "s03_2482",
@@ -1783,13 +1783,13 @@
   ],
   "encoding": "cp932",
   "jp": "うん！コミック誌の最新号！{br}今日が発売日だからね！",
-  "en": "",
+  "en": "Yeah! For the new issue of my manga magazine! It comes out today!",
   "max": 49,
   "box": "dialogue",
   "speaker": "MAM",
   "voice": "S3-MAM-0002",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "INTERVAL_MAMORU"
  },
  {
   "id": "s03_24c0",
@@ -1799,13 +1799,13 @@
   ],
   "encoding": "cp932",
   "jp": "あ、そうか。{br}毎号欠かさず買ってるもんな。",
-  "en": "",
+  "en": "Oh, right. You buy every single issue.",
   "max": 41,
   "box": "dialogue",
   "speaker": "KAZ",
   "voice": "S3-KAZ-0048",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "INTERVAL_MAMORU"
  },
  {
   "id": "s03_24f6",
@@ -1815,13 +1815,13 @@
   ],
   "encoding": "cp932",
   "jp": "『機動侍ゴウバイン』を{br}読み逃したくないからね！！",
-  "en": "",
+  "en": "'Cause I don't wanna miss any 'Mobile Samurai Goubain'!!",
   "max": 49,
   "box": "dialogue",
   "speaker": "MAM",
   "voice": "S3-MAM-0003",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "INTERVAL_MAMORU"
  },
  {
   "id": "s03_2534",
@@ -1831,13 +1831,13 @@
   ],
   "encoding": "cp932",
   "jp": "そんなに面白いか？ゴウバイン。",
-  "en": "",
+  "en": "Is it really that good? Goubain.",
   "max": 30,
   "box": "dialogue",
   "speaker": "KAZ",
   "voice": "S3-KAZ-0049",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "INTERVAL_MAMORU"
  },
  {
   "id": "s03_255f",
@@ -1847,13 +1847,13 @@
   ],
   "encoding": "cp932",
   "jp": "あったりまえだよ！ここ数年で{br}最高に面白いね！これは！",
-  "en": "",
+  "en": "Of course it is! It's the best thing to come out in years! It really is!",
   "max": 53,
   "box": "dialogue",
   "speaker": "MAM",
   "voice": "S3-MAM-0004",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "INTERVAL_MAMORU"
  },
  {
   "id": "s03_25a1",
@@ -1863,13 +1863,13 @@
   ],
   "encoding": "cp932",
   "jp": "それじゃ、僕は早くゴウバインを{br}読みたいから帰るよ！",
-  "en": "",
+  "en": "Well, I'm going home, 'cause I wanna hurry up and read Goubain!",
   "max": 51,
   "box": "dialogue",
   "speaker": "MAM",
   "voice": "S3-MAM-0005",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "INTERVAL_MAMORU"
  },
  {
   "id": "s03_25e1",
@@ -1879,13 +1879,13 @@
   ],
   "encoding": "cp932",
   "jp": "ああ、またな。",
-  "en": "",
+  "en": "Yeah, see you.",
   "max": 14,
   "box": "dialogue",
   "speaker": "KAZ",
   "voice": "S3-KAZ-0050",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "INTERVAL_MAMORU"
  },
  {
   "id": "s03_25fc",
@@ -1895,13 +1895,13 @@
   ],
   "encoding": "cp932",
   "jp": "うん！また！",
-  "en": "",
+  "en": "Yeah! See you!",
   "max": 12,
   "box": "dialogue",
   "speaker": "MAM",
   "voice": "S3-MAM-0006",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "INTERVAL_MAMORU"
  },
  {
   "id": "s03_2615",
@@ -1911,13 +1911,13 @@
   ],
   "encoding": "cp932",
   "jp": "よくあそこまでハマれるよなぁ…{br}ある意味すごいよ。",
-  "en": "",
+  "en": "I can't believe how hooked he is... In a way, it's impressive.",
   "max": 49,
   "box": "dialogue",
   "speaker": "KAZ",
   "voice": "S3-KAZ-0051",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "INTERVAL_MAMORU"
  },
  {
   "id": "s03_266b",
@@ -1927,13 +1927,13 @@
   ],
   "encoding": "cp932",
   "jp": "今回の任務は輸送船をフェストゥムから{br}守ることよ。",
-  "en": "",
+  "en": "Your mission this time is to protect a transport ship from the Festum.",
   "max": 49,
   "box": "dialogue",
   "speaker": "YKI",
   "voice": "S3-YKI-0001",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "BRIEFING"
  },
  {
   "id": "s03_26a9",
@@ -1943,13 +1943,13 @@
   ],
   "encoding": "cp932",
   "jp": "輸送船ですか？",
-  "en": "",
+  "en": "A transport ship, ma'am?",
   "max": 14,
   "box": "dialogue",
   "speaker": "KAZ",
   "voice": "S3-KAZ-0020",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "BRIEFING"
  },
  {
   "id": "s03_26c4",
@@ -1959,13 +1959,13 @@
   ],
   "encoding": "cp932",
   "jp": "そう。この輸送船にはファフナー用の{br}新兵器のパーツが積み込まれているわ。",
-  "en": "",
+  "en": "Yes. This transport ship is carrying parts for a new Fafner weapon.",
   "max": 71,
   "box": "dialogue",
   "speaker": "YKI",
   "voice": "S3-YKI-0002",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "BRIEFING"
  },
  {
   "id": "s03_2718",
@@ -1975,13 +1975,13 @@
   ],
   "encoding": "cp932",
   "jp": "なんとしても船を守るのよ。",
-  "en": "",
+  "en": "Protect that ship at all costs.",
   "max": 26,
   "box": "dialogue",
   "speaker": "YKI",
   "voice": "S3-YKI-0003",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "BRIEFING"
  },
  {
   "id": "s03_2753",
@@ -1991,13 +1991,13 @@
   ],
   "encoding": "cp932",
   "jp": "うおおおお！",
-  "en": "",
+  "en": "Uoooooh!",
   "max": 12,
   "box": "battle_text",
   "speaker": "KAZ",
   "voice": "B1-KAZ-0015",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "HOLDING"
  },
  {
   "id": "s03_276c",
@@ -2007,13 +2007,13 @@
   ],
   "encoding": "cp932",
   "jp": "落ち着け一騎！{br}ヤツはおまえを同化しようとしている！",
-  "en": "",
+  "en": "Calm down, Kazuki! It's trying to assimilate you!",
   "max": 51,
   "box": "battle_text",
   "speaker": "SOU",
   "voice": "B1-SOU-0043",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "HOLDING"
  },
  {
   "id": "s03_27ac",
@@ -2023,13 +2023,13 @@
   ],
   "encoding": "cp932",
   "jp": "完全に同化される前にそいつから離れろ！",
-  "en": "",
+  "en": "Get away from it before you're completely assimilated!",
   "max": 38,
   "box": "battle_text",
   "speaker": "SOU",
   "voice": "B1-SOU-0044",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "HOLDING"
  },
  {
   "id": "s03_27ec",
@@ -2039,13 +2039,13 @@
   ],
   "encoding": "cp932",
   "jp": "照準の中心に{br}敵が映っているな。",
-  "en": "",
+  "en": "You should see the enemy in the center of your sights.",
   "max": 31,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B2-SOU-0040",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "CHANGE_SNIPE"
  },
  {
   "id": "s03_2818",
@@ -2055,13 +2055,13 @@
   ],
   "encoding": "cp932",
   "jp": "敵の移動先を{br}予測して照準を{br}合わせるんだ。",
-  "en": "",
+  "en": "Predict where the enemy will move and line up your sights.",
   "max": 42,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B2-SOU-0041",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "CHANGE_SNIPE"
  },
  {
   "id": "s03_2843",
@@ -2071,13 +2071,13 @@
   ],
   "encoding": "cp932",
   "jp": "照準を敵に合わせて、○ボタンで発射。",
-  "en": "",
+  "en": "Line up your sights on the enemy and press ○ to fire.",
   "max": 36,
   "box": "tutorial",
   "speaker": "",
   "voice": "",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "CHANGE_SNIPE"
  },
  {
   "id": "s03_2881",
@@ -2087,13 +2087,13 @@
   ],
   "encoding": "cp932",
   "jp": "敵を閉じ込めた！？",
-  "en": "",
+  "en": "It trapped the enemy!?",
   "max": 18,
   "box": "battle_text",
   "speaker": "KAZ",
   "voice": "B2-KAZ-0008",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "NORN_BARRIER"
  },
  {
   "id": "s03_28a0",
@@ -2103,13 +2103,13 @@
   ],
   "encoding": "cp932",
   "jp": "一騎、今だ！{br}ノルンが足止めしている間に攻撃しろ！",
-  "en": "",
+  "en": "Now, Kazuki! Attack while the Norn is holding it in place!",
   "max": 49,
   "box": "battle_text",
   "speaker": "SOU",
   "voice": "B2-SOU-0008",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "NORN_BARRIER"
  },
  {
   "id": "s03_28de",
@@ -2119,13 +2119,13 @@
   ],
   "encoding": "cp932",
   "jp": "わかった！",
-  "en": "",
+  "en": "Got it!",
   "max": 10,
   "box": "battle_text",
   "speaker": "KAZ",
   "voice": "B2-KAZ-0009",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "NORN_BARRIER"
  },
  {
   "id": "s03_2906",
@@ -2135,13 +2135,13 @@
   ],
   "encoding": "cp932",
   "jp": "マインブレードは{br}常に内蔵されている{br}接近戦用の武器だ。",
-  "en": "",
+  "en": "The Mine Blade is a built-in close combat weapon.",
   "max": 54,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B1-SOU-0047",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "CHANGE_MINEBLADE"
  },
  {
   "id": "s03_2949",
@@ -2151,13 +2151,13 @@
   ],
   "encoding": "cp932",
   "jp": "相手を捉えて{br}攻撃する時は{br}同化に気をつけろ。",
-  "en": "",
+  "en": "Beware of assimilation when you grab and attack an enemy.",
   "max": 44,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B1-SOU-0050",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "CHANGE_MINEBLADE"
  },
  {
   "id": "s03_2976",
@@ -2167,13 +2167,13 @@
   ],
   "encoding": "cp932",
   "jp": "ロックオン状態で敵に近づいて{br}□ボタンを押すと敵をホールドします。",
-  "en": "",
+  "en": "While locked on, approach an enemy and press □ to hold it.",
   "max": 65,
   "box": "tutorial",
   "speaker": "",
   "voice": "",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "CHANGE_MINEBLADE"
  },
  {
   "id": "s03_29d3",
@@ -2183,13 +2183,13 @@
   ],
   "encoding": "cp932",
   "jp": "レールガンは電磁力{br}を使って弾丸を{br}撃ち出す射撃武器だ。",
-  "en": "",
+  "en": "The Railgun fires rounds using electromagnetic force.",
   "max": 54,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B1-SOU-0048",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "CHANGE_RAILGUN"
  },
  {
   "id": "s03_2a16",
@@ -2199,13 +2199,13 @@
   ],
   "encoding": "cp932",
   "jp": "高速で威力も高いが{br}弾数は少ない。{br}落ち着いて狙え。",
-  "en": "",
+  "en": "It's fast and powerful, but ammo is limited. Stay calm and aim.",
   "max": 50,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B1-SOU-0049",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "CHANGE_RAILGUN"
  },
  {
   "id": "s03_2a68",
@@ -2215,13 +2215,13 @@
   ],
   "encoding": "cp932",
   "jp": "ドラゴントゥースは{br}望遠スコープを備え{br}た狙撃銃だ。",
-  "en": "",
+  "en": "The Dragon Tooth is a sniper rifle with a telescopic sight.",
   "max": 50,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B2-SOU-0035",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "CHANGE_DRAGONTOOTH"
  },
  {
   "id": "s03_2aa7",
@@ -2231,13 +2231,13 @@
   ],
   "encoding": "cp932",
   "jp": "高速で威力も高いが{br}弾数は少ない。",
-  "en": "",
+  "en": "It's fast and powerful, but ammo is limited.",
   "max": 33,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B2-SOU-0037",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "CHANGE_DRAGONTOOTH"
  },
  {
   "id": "s03_2ad5",
@@ -2247,13 +2247,13 @@
   ],
   "encoding": "cp932",
   "jp": "狙撃体勢時は無防備{br}になる。敵が複数い{br}る時は気をつけろ。",
-  "en": "",
+  "en": "You're defenseless while sniping. Beware of multiple enemies.",
   "max": 56,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B2-SOU-0038",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "CHANGE_DRAGONTOOTH"
  },
  {
   "id": "s03_2b27",
@@ -2263,13 +2263,13 @@
   ],
   "encoding": "cp932",
   "jp": "ロングソードは{br}長い間合いを持つ{br}接近戦用の刀だ。",
-  "en": "",
+  "en": "The Long Sword is a close combat blade with a long reach.",
   "max": 48,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B2-SOU-0036",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "CHANGE_SWORD"
  },
  {
   "id": "s03_2b64",
@@ -2279,13 +2279,13 @@
   ],
   "encoding": "cp932",
   "jp": "使い手の技術次第{br}で、強力な攻撃力{br}を発揮する。",
-  "en": "",
+  "en": "In skilled hands, it has tremendous attack power.",
   "max": 46,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B2-SOU-0039",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "CHANGE_SWORD"
  },
  {
   "id": "s03_2bac",
@@ -2295,13 +2295,13 @@
   ],
   "encoding": "cp932",
   "jp": "ピラムは伸縮性のあ{br}る刀身を持つ{br}接近戦用の武器だ。",
-  "en": "",
+  "en": "The Pilum is a close combat weapon with an extending blade.",
   "max": 50,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B4-SOU-0050",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "CHANGE_PILUM"
  },
  {
   "id": "s03_2beb",
@@ -2311,13 +2311,13 @@
   ],
   "encoding": "cp932",
   "jp": "突き刺した相手を{br}引き寄せる事が{br}できる。",
-  "en": "",
+  "en": "It can pull in an enemy you've impaled.",
   "max": 40,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B4-SOU-0051",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "CHANGE_PILUM"
  },
  {
   "id": "s03_2c32",
@@ -2327,13 +2327,13 @@
   ],
   "encoding": "cp932",
   "jp": "ルガーランスは{br}敵を突き刺す{br}接近戦用の槍だ。",
-  "en": "",
+  "en": "The Luger Lance is a close combat lance for impaling enemies.",
   "max": 44,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B3-SOU-0038",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "CHANGE_LUGERLANCE"
  },
  {
   "id": "s03_2c6b",
@@ -2343,13 +2343,13 @@
   ],
   "encoding": "cp932",
   "jp": "中心部にはプラズマ{br}を発射する機構を{br}備えている。",
-  "en": "",
+  "en": "Its center houses a mechanism that fires plasma.",
   "max": 48,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B3-SOU-0039",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "CHANGE_LUGERLANCE"
  },
  {
   "id": "s03_2cb8",
@@ -2359,13 +2359,13 @@
   ],
   "encoding": "cp932",
   "jp": "デュランダルは{br}携帯性に優れた{br}小型の拳銃だ。",
-  "en": "",
+  "en": "The Durandal is a small, highly portable handgun.",
   "max": 44,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B3-SOU-0040",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "CHANGE_DURANDAL"
  },
  {
   "id": "s03_2cf1",
@@ -2375,13 +2375,13 @@
   ],
   "encoding": "cp932",
   "jp": "予備兵装として{br}開発されたものだ。{br}威力は期待するな。",
-  "en": "",
+  "en": "It was developed as a backup. Don't expect much power.",
   "max": 52,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B3-SOU-0041",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "CHANGE_DURANDAL"
  },
  {
   "id": "s03_2d40",
@@ -2391,13 +2391,13 @@
   ],
   "encoding": "cp932",
   "jp": "ゲーグナーは自動で{br}エネルギーチャージ{br}される射撃武器だ。",
-  "en": "",
+  "en": "The Gegner is a gun that charges its energy automatically.",
   "max": 56,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B4-SOU-0052",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "CHANGE_GEGNER"
  },
  {
   "id": "s03_2d85",
@@ -2407,13 +2407,13 @@
   ],
   "encoding": "cp932",
   "jp": "威力は低めだが{br}連射性が高く、{br}弾切れも無い。",
-  "en": "",
+  "en": "Its power is low, but it fires rapidly and never runs dry.",
   "max": 44,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B4-SOU-0053",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "CHANGE_GEGNER"
  },
  {
   "id": "s03_2dbe",
@@ -2423,13 +2423,13 @@
   ],
   "encoding": "cp932",
   "jp": "全てのエネルギーを{br}一度に集約して放つ{br}事も可能だ。",
-  "en": "",
+  "en": "It can also focus all its energy into a single shot.",
   "max": 50,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B4-SOU-0055",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "CHANGE_GEGNER"
  },
  {
   "id": "s03_2e0c",
@@ -2439,13 +2439,13 @@
   ],
   "encoding": "cp932",
   "jp": "ガルム-44は通常弾{br}の他に誘導ミサイル{br}を備えた突撃銃だ。",
-  "en": "",
+  "en": "The Garm-44 assault rifle also fires homing missiles.",
   "max": 55,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B4-SOU-0054",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "CHANGE_GARUM44"
  },
  {
   "id": "s03_2e50",
@@ -2455,13 +2455,13 @@
   ],
   "encoding": "cp932",
   "jp": "ミサイルは弾数が{br}少ない。無駄撃ちに{br}気をつけろ。",
-  "en": "",
+  "en": "It has few missiles. Be careful not to waste them.",
   "max": 48,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B4-SOU-0056",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "CHANGE_GARUM44"
  },
  {
   "id": "s03_2e81",
@@ -2471,13 +2471,13 @@
   ],
   "encoding": "cp932",
   "jp": "○ボタンで通常弾を、{br}□ボタンで誘導ミサイルを撃ちます。",
-  "en": "",
+  "en": "Press ○ to fire normal rounds and □ to fire homing missiles.",
   "max": 55,
   "box": "tutorial",
   "speaker": "",
   "voice": "",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "CHANGE_GARUM44"
  },
  {
   "id": "s03_2ed6",
@@ -2487,13 +2487,13 @@
   ],
   "encoding": "cp932",
   "jp": "スコーピオンは{br}連射性能の高い{br}サブマシンガンだ。",
-  "en": "",
+  "en": "The Scorpion is a submachine gun with a high rate of fire.",
   "max": 48,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B10-SOU-0042",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "CHANGE_SCORPION"
  },
  {
   "id": "s03_2f14",
@@ -2503,13 +2503,13 @@
   ],
   "encoding": "cp932",
   "jp": "弾の消費が早いから{br}残弾数には{br}気をつけろ。",
-  "en": "",
+  "en": "It burns through ammo fast, so watch how much you have left.",
   "max": 42,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B10-SOU-0043",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "CHANGE_SCORPION"
  },
  {
   "id": "s03_2f5f",
@@ -2519,13 +2519,13 @@
   ],
   "encoding": "cp932",
   "jp": "プラズマライフルは{br}２種類のプラズマ弾{br}を発射可能な銃だ。",
-  "en": "",
+  "en": "The Plasma Rifle can fire two types of plasma rounds.",
   "max": 56,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B10-SOU-0044",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "CHANGE_PLASMARIFLE"
  },
  {
   "id": "s03_2fa5",
@@ -2535,13 +2535,13 @@
   ],
   "encoding": "cp932",
   "jp": "特殊弾の方はエネル{br}ギー消費を多くして{br}威力を高めている。",
-  "en": "",
+  "en": "The special rounds use more energy for greater power.",
   "max": 56,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B10-SOU-0045",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "CHANGE_PLASMARIFLE"
  },
  {
   "id": "s03_2fde",
@@ -2551,13 +2551,13 @@
   ],
   "encoding": "cp932",
   "jp": "○ボタンで球状のプラズマを、{br}□ボタンで長めのプラズマを発射します。",
-  "en": "",
+  "en": "Press ○ to fire a sphere of plasma and □ to fire an elongated plasma shot.",
   "max": 67,
   "box": "tutorial",
   "speaker": "",
   "voice": "",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "CHANGE_PLASMARIFLE"
  },
  {
   "id": "s03_3040",
@@ -2567,13 +2567,13 @@
   ],
   "encoding": "cp932",
   "jp": "次元砲は、{br}まだ研究段階にある{br}試作武器だ。",
-  "en": "",
+  "en": "The Dimension Cannon is a prototype, still being researched.",
   "max": 42,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B14-SOU-0046",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "CHANGE_DIMENSION"
  },
  {
   "id": "s03_3078",
@@ -2583,13 +2583,13 @@
   ],
   "encoding": "cp932",
   "jp": "一発の発射で砲身が{br}崩壊してしまう。{br}よく狙って撃て。",
-  "en": "",
+  "en": "A single shot destroys its barrel. Aim carefully before firing.",
   "max": 52,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B14-SOU-0047",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "CHANGE_DIMENSION"
  },
  {
   "id": "s03_30c2",
@@ -2599,13 +2599,13 @@
   ],
   "encoding": "cp932",
   "jp": "リンドブルムを{br}攻撃に回してくれ。",
-  "en": "",
+  "en": "Send the Lindwurm in to attack.",
   "max": 33,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "KAZ",
   "voice": "FC-KAZ-81",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "LIN_ATTACK"
  },
  {
   "id": "s03_30ee",
@@ -2615,13 +2615,13 @@
   ],
   "encoding": "cp932",
   "jp": "わかった。",
-  "en": "",
+  "en": "All right.",
   "max": 10,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "FC-SOU-81",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "LIN_ATTACK"
  },
  {
   "id": "s03_3103",
@@ -2631,13 +2631,13 @@
   ],
   "encoding": "cp932",
   "jp": "リンドブルム、{br}攻撃に移ってくれ。",
-  "en": "",
+  "en": "Lindwurm, move in and attack.",
   "max": 33,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "KAZ",
   "voice": "FC-KAZ-82",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "LIN_ATTACK"
  },
  {
   "id": "s03_312f",
@@ -2647,13 +2647,13 @@
   ],
   "encoding": "cp932",
   "jp": "わかった。{br}攻撃態勢に{br}移行する。",
-  "en": "",
+  "en": "All right. Switching to attack formation.",
   "max": 32,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "FC-SOU-82",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "LIN_ATTACK"
  },
  {
   "id": "s03_3165",
@@ -2663,13 +2663,13 @@
   ],
   "encoding": "cp932",
   "jp": "リンドブルムを{br}近くに寄せてくれ。",
-  "en": "",
+  "en": "Bring the Lindwurm in close to me.",
   "max": 33,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "KAZ",
   "voice": "FC-KAZ-83",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "LIN_SUMMON"
  },
  {
   "id": "s03_3191",
@@ -2679,13 +2679,13 @@
   ],
   "encoding": "cp932",
   "jp": "わかった。{br}少し待っててくれ。",
-  "en": "",
+  "en": "All right. Wait a moment.",
   "max": 29,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "FC-SOU-83",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "LIN_SUMMON"
  },
  {
   "id": "s03_31b9",
@@ -2695,13 +2695,13 @@
   ],
   "encoding": "cp932",
   "jp": "リンドブルムを{br}こっちに{br}回してくれ。",
-  "en": "",
+  "en": "Send the Lindwurm over here.",
   "max": 36,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "KAZ",
   "voice": "FC-KAZ-84",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "LIN_SUMMON"
  },
  {
   "id": "s03_31e8",
@@ -2711,13 +2711,13 @@
   ],
   "encoding": "cp932",
   "jp": "わかった。{br}そちらに{br}向かわせる。",
-  "en": "",
+  "en": "All right. It's on its way to you.",
   "max": 32,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "FC-SOU-84",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "LIN_SUMMON"
  },
  {
   "id": "s03_3221",
@@ -2727,13 +2727,13 @@
   ],
   "encoding": "cp932",
   "jp": "輸送船を守るんだな。",
-  "en": "",
+  "en": "So we protect the transport ship, right?",
   "max": 20,
   "box": "battle_text",
   "speaker": "KAZ",
   "voice": "B3-KAZ-0002",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "BATTLESTART"
  },
  {
   "id": "s03_3242",
@@ -2743,13 +2743,13 @@
   ],
   "encoding": "cp932",
   "jp": "もちろんそうだが{br}剛瑠島にも目を向けて欲しい。",
-  "en": "",
+  "en": "Of course, but I want you to keep an eye on Goru Island as well.",
   "max": 45,
   "box": "battle_text",
   "speaker": "SOU",
   "voice": "B3-SOU-0003",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "BATTLESTART"
  },
  {
   "id": "s03_327c",
@@ -2759,13 +2759,13 @@
   ],
   "encoding": "cp932",
   "jp": "剛瑠島は重要な航空拠点だ。{br}できるだけ被害を抑えてくれ。",
-  "en": "",
+  "en": "Goru Island is an important air base. Keep the damage as low as you can.",
   "max": 55,
   "box": "battle_text",
   "speaker": "SOU",
   "voice": "B3-SOU-0004",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "BATTLESTART"
  },
  {
   "id": "s03_32d3",
@@ -2775,13 +2775,13 @@
   ],
   "encoding": "cp932",
   "jp": "輸送船が攻撃を{br}受けている！",
-  "en": "",
+  "en": "The transport ship is under attack!",
   "max": 27,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B3-SOU-0005",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "HIT_TPT_FROM_ENEMY"
  },
  {
   "id": "s03_32fb",
@@ -2791,13 +2791,13 @@
   ],
   "encoding": "cp932",
   "jp": "敵を輸送船から{br}引き離せないか？",
-  "en": "",
+  "en": "Can you draw the enemy away from the transport ship?",
   "max": 31,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B3-SOU-0006",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "HIT_TPT_FROM_ENEMY"
  },
  {
   "id": "s03_333a",
@@ -2807,13 +2807,13 @@
   ],
   "encoding": "cp932",
   "jp": "しまった！",
-  "en": "",
+  "en": "Oh, crap!",
   "max": 10,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "KAZ",
   "voice": "B3-KAZ-0003",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "HIT_TPT_FROM_MYFAF"
  },
  {
   "id": "s03_3351",
@@ -2823,13 +2823,13 @@
   ],
   "encoding": "cp932",
   "jp": "輸送船に攻撃が{br}当たっているぞ。{br}気をつけろ！",
-  "en": "",
+  "en": "You're hitting the transport ship. Be careful!",
   "max": 44,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B3-SOU-0007",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "HIT_TPT_FROM_MYFAF"
  },
  {
   "id": "s03_3394",
@@ -2839,13 +2839,13 @@
   ],
   "encoding": "cp932",
   "jp": "輸送船がやられた！",
-  "en": "",
+  "en": "We've lost the transport ship!",
   "max": 18,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B3-SOU-0008",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "VAN_TPT_1"
  },
  {
   "id": "s03_33b3",
@@ -2855,13 +2855,13 @@
   ],
   "encoding": "cp932",
   "jp": "守りきれなかった…",
-  "en": "",
+  "en": "I couldn't protect it...",
   "max": 18,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "KAZ",
   "voice": "B3-KAZ-0004",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "VAN_TPT_1"
  },
  {
   "id": "s03_33d2",
@@ -2871,13 +2871,13 @@
   ],
   "encoding": "cp932",
   "jp": "悔やんでも{br}仕方ない…",
-  "en": "",
+  "en": "There's no use regretting it...",
   "max": 21,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B3-SOU-0009",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "VAN_TPT_1"
  },
  {
   "id": "s03_33f4",
@@ -2887,13 +2887,13 @@
   ],
   "encoding": "cp932",
   "jp": "今はフェストゥムを{br}倒すしかない。",
-  "en": "",
+  "en": "All we can do now is defeat the Festum.",
   "max": 33,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B3-SOU-0010",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "VAN_TPT_1"
  },
  {
   "id": "s03_343a",
@@ -2903,13 +2903,13 @@
   ],
   "encoding": "cp932",
   "jp": "輸送船は戦闘区域を{br}脱出した。{br}もう大丈夫だ。",
-  "en": "",
+  "en": "The transport ship has left the combat zone. It's safe now.",
   "max": 44,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B3-SOU-0011",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "TPLANE_RUNAWAY"
  },
  {
   "id": "s03_3473",
@@ -2919,13 +2919,13 @@
   ],
   "encoding": "cp932",
   "jp": "あとはフェストゥム{br}を消滅させろ。",
-  "en": "",
+  "en": "Now eliminate the Festum.",
   "max": 33,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B3-SOU-0012",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "TPLANE_RUNAWAY"
  },
  {
   "id": "s03_34ab",
@@ -2935,13 +2935,13 @@
   ],
   "encoding": "cp932",
   "jp": "まずは一体！",
-  "en": "",
+  "en": "That's one down!",
   "max": 12,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "KAZ",
   "voice": "B3-KAZ-0005",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "VAN_SPH_1"
  },
  {
   "id": "s03_34c4",
@@ -2951,13 +2951,13 @@
   ],
   "encoding": "cp932",
   "jp": "一騎。正体不明の{br}フェストゥムが一体{br}近づいている。",
-  "en": "",
+  "en": "Kazuki. One unidentified Festum is approaching.",
   "max": 50,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B3-SOU-0013",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "VAN_SPH_1"
  },
  {
   "id": "s03_3503",
@@ -2967,13 +2967,13 @@
   ],
   "encoding": "cp932",
   "jp": "まだ来るのか！？",
-  "en": "",
+  "en": "There's more coming!?",
   "max": 16,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "KAZ",
   "voice": "B3-KAZ-0006",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "VAN_SPH_1"
  },
  {
   "id": "s03_3520",
@@ -2983,13 +2983,13 @@
   ],
   "encoding": "cp932",
   "jp": "レーダーの反応が{br}これまでより強い。{br}こいつは厄介だ…",
-  "en": "",
+  "en": "Its radar signal is the strongest yet. This one is trouble...",
   "max": 52,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B3-SOU-0014",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "VAN_SPH_1"
  },
  {
   "id": "s03_356b",
@@ -2999,13 +2999,13 @@
   ],
   "encoding": "cp932",
   "jp": "よし。{br}２体目を倒した！",
-  "en": "",
+  "en": "Good. That's the second one down!",
   "max": 23,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B3-SOU-0015",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "VAN_SPH_2"
  },
  {
   "id": "s03_3592",
@@ -3015,13 +3015,13 @@
   ],
   "encoding": "cp932",
   "jp": "例のフェストゥムが剛瑠島に{br}接近している。",
-  "en": "",
+  "en": "That unidentified Festum is approaching Goru Island.",
   "max": 41,
   "box": "battle_text",
   "speaker": "SOU",
   "voice": "B3-SOU-0016",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "VAN_SPH_2"
  },
  {
   "id": "s03_35e8",
@@ -3031,13 +3031,13 @@
   ],
   "encoding": "cp932",
   "jp": "こいつは…スフィンクスＢ型種か？",
-  "en": "",
+  "en": "Is this... a Sphinx Type B?",
   "max": 32,
   "box": "battle_text",
   "speaker": "SOU",
   "voice": "B3-SOU-0017",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "VAN_SPH_2"
  },
  {
   "id": "s03_3615",
@@ -3047,13 +3047,13 @@
   ],
   "encoding": "cp932",
   "jp": "Ｂ型種？",
-  "en": "",
+  "en": "Type B?",
   "max": 8,
   "box": "battle_text",
   "speaker": "KAZ",
   "voice": "B3-KAZ-0007",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "VAN_SPH_2"
  },
  {
   "id": "s03_362a",
@@ -3063,13 +3063,13 @@
   ],
   "encoding": "cp932",
   "jp": "そうだ。{br}今までのようにはいかないだろう。",
-  "en": "",
+  "en": "Yes. It won't be as easy as the ones before.",
   "max": 41,
   "box": "battle_text",
   "speaker": "SOU",
   "voice": "B3-SOU-0018",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "VAN_SPH_2"
  },
  {
   "id": "s03_366a",
@@ -3079,13 +3079,13 @@
   ],
   "encoding": "cp932",
   "jp": "スフィンクス{br}Ａ型種はこれで{br}最後だ！",
-  "en": "",
+  "en": "That's the last Sphinx Type A!",
   "max": 36,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "KAZ",
   "voice": "B3-KAZ-0008",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "VAN_SPH_3"
  },
  {
   "id": "s03_369b",
@@ -3095,13 +3095,13 @@
   ],
   "encoding": "cp932",
   "jp": "よくやった、一騎。",
-  "en": "",
+  "en": "Well done, Kazuki.",
   "max": 18,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B3-SOU-0019",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "VAN_SPH_3"
  },
  {
   "id": "s03_36c4",
@@ -3111,13 +3111,13 @@
   ],
   "encoding": "cp932",
   "jp": "やったぞ！",
-  "en": "",
+  "en": "I did it!",
   "max": 10,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "KAZ",
   "voice": "B3-KAZ-0009",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "VAN_SPE_1"
  },
  {
   "id": "s03_36db",
@@ -3127,13 +3127,13 @@
   ],
   "encoding": "cp932",
   "jp": "Ｂ型種は消滅した。{br}やったな、一騎。",
-  "en": "",
+  "en": "The Type B is gone. You did it, Kazuki.",
   "max": 35,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B3-SOU-0020",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "VAN_SPE_1"
  },
  {
   "id": "s03_3717",
@@ -3143,13 +3143,13 @@
   ],
   "encoding": "cp932",
   "jp": "索敵範囲内に敵影無し。{br}一騎、戻ろう。",
-  "en": "",
+  "en": "No enemies within detection range. Kazuki, let's head back.",
   "max": 37,
   "box": "battle_text",
   "speaker": "SOU",
   "voice": "B3-SOU-0021",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "STAGE_CLEAR"
  },
  {
   "id": "s03_3749",
@@ -3159,13 +3159,13 @@
   ],
   "encoding": "cp932",
   "jp": "わかった。",
-  "en": "",
+  "en": "Got it.",
   "max": 10,
   "box": "battle_text",
   "speaker": "KAZ",
   "voice": "B3-KAZ-0010",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "STAGE_CLEAR"
  },
  {
   "id": "s03_3777",
@@ -3175,13 +3175,13 @@
   ],
   "encoding": "cp932",
   "jp": "一騎！{br}島の兵器を壊すな！",
-  "en": "",
+  "en": "Kazuki! Don't destroy the island's weapons!",
   "max": 25,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B3-SOU-0022",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "HIT_LWEAPON_FROM_MYFAF"
  },
  {
   "id": "s03_37b4",
@@ -3191,13 +3191,13 @@
   ],
   "encoding": "cp932",
   "jp": "しまった！",
-  "en": "",
+  "en": "Oh, crap!",
   "max": 10,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "KAZ",
   "voice": "B2-KAZ-0011",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "HIT_KESTREL_FROM_MYFAF"
  },
  {
   "id": "s03_37cb",
@@ -3207,13 +3207,13 @@
   ],
   "encoding": "cp932",
   "jp": "一騎！{br}戦闘機を{br}攻撃するな！",
-  "en": "",
+  "en": "Kazuki! Don't attack our fighters!",
   "max": 28,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B4-SOU-0021",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "HIT_KESTREL_FROM_MYFAF"
  },
  {
   "id": "s03_380c",
@@ -3223,13 +3223,13 @@
   ],
   "encoding": "cp932",
   "jp": "リンドブルムを{br}攻撃するな！",
-  "en": "",
+  "en": "Don't attack the Lindwurm!",
   "max": 27,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B3-SOU-0023",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "HIT_LINDWURM_FROM_MYFAF"
  },
  {
   "id": "s03_3834",
@@ -3239,13 +3239,13 @@
   ],
   "encoding": "cp932",
   "jp": "すまない…",
-  "en": "",
+  "en": "Sorry...",
   "max": 10,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "KAZ",
   "voice": "B3-KAZ-0019",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "HIT_LINDWURM_FROM_MYFAF"
  },
  {
   "id": "s03_385f",
@@ -3255,13 +3255,13 @@
   ],
   "encoding": "cp932",
   "jp": "しまった！",
-  "en": "",
+  "en": "Oh, crap!",
   "max": 10,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "KAZ",
   "voice": "B2-KAZ-0012",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "HIT_NORN_FROM_MYFAF"
  },
  {
   "id": "s03_3876",
@@ -3271,13 +3271,13 @@
   ],
   "encoding": "cp932",
   "jp": "一騎！{br}ノルンは仲間だ。{br}気をつけろ！",
-  "en": "",
+  "en": "Kazuki! The Norn is on our side. Be careful!",
   "max": 36,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B2-SOU-0014",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "HIT_NORN_FROM_MYFAF"
  },
  {
   "id": "s03_38bf",
@@ -3287,13 +3287,13 @@
   ],
   "encoding": "cp932",
   "jp": "くそっ！",
-  "en": "",
+  "en": "Damn it!",
   "max": 8,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "KAZ",
   "voice": "B3-KAZ-0011",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "HIT_LANDINST_FROM_MYFAF"
  },
  {
   "id": "s03_38d4",
@@ -3303,13 +3303,13 @@
   ],
   "encoding": "cp932",
   "jp": "一騎！{br}お前が施設を{br}破壊してどうする！",
-  "en": "",
+  "en": "Kazuki! Why are you destroying our own facilities!?",
   "max": 38,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B3-SOU-0024",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "HIT_LANDINST_FROM_MYFAF"
  },
  {
   "id": "s03_391e",
@@ -3319,13 +3319,13 @@
   ],
   "encoding": "cp932",
   "jp": "剛瑠島の防衛設備が{br}攻撃にさらされて{br}いる！",
-  "en": "",
+  "en": "Goru Island's defenses are under attack!",
   "max": 42,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B3-SOU-0025",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "HIT_LWEAPON_FROM_ENEMY"
  },
  {
   "id": "s03_3955",
@@ -3335,13 +3335,13 @@
   ],
   "encoding": "cp932",
   "jp": "わかった！{br}すぐに行く！",
-  "en": "",
+  "en": "Got it! I'm on my way!",
   "max": 23,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "KAZ",
   "voice": "B3-KAZ-0012",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "HIT_LWEAPON_FROM_ENEMY"
  },
  {
   "id": "s03_3990",
@@ -3351,13 +3351,13 @@
   ],
   "encoding": "cp932",
   "jp": "戦闘機がやられた！",
-  "en": "",
+  "en": "They got a fighter!",
   "max": 18,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "KAZ",
   "voice": "B1-KAZ-0007",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "HIT_KESTREL_FROM_ENEMY"
  },
  {
   "id": "s03_39af",
@@ -3367,13 +3367,13 @@
   ],
   "encoding": "cp932",
   "jp": "島の貴重な戦力を…",
-  "en": "",
+  "en": "We can't spare those forces...",
   "max": 18,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B1-SOU-0025",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "HIT_KESTREL_FROM_ENEMY"
  },
  {
   "id": "s03_39d8",
@@ -3383,13 +3383,13 @@
   ],
   "encoding": "cp932",
   "jp": "リンドブルムが{br}やられた！？",
-  "en": "",
+  "en": "They got the Lindwurm!?",
   "max": 27,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "KAZ",
   "voice": "B3-KAZ-0013",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "VAN_LND_1"
  },
  {
   "id": "s03_3a00",
@@ -3399,13 +3399,13 @@
   ],
   "encoding": "cp932",
   "jp": "墜落を確認した。",
-  "en": "",
+  "en": "Crash confirmed.",
   "max": 16,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B3-SOU-0026",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "VAN_LND_1"
  },
  {
   "id": "s03_3a1d",
@@ -3415,13 +3415,13 @@
   ],
   "encoding": "cp932",
   "jp": "支援が少なくなるが{br}切り抜けてくれ。",
-  "en": "",
+  "en": "You'll have less support, but find a way through.",
   "max": 35,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B3-SOU-0027",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "VAN_LND_1"
  },
  {
   "id": "s03_3a57",
@@ -3431,13 +3431,13 @@
   ],
   "encoding": "cp932",
   "jp": "ノルンが{br}撃墜された。",
-  "en": "",
+  "en": "The Norn has been shot down.",
   "max": 21,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B3-SOU-0028",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "VAN_NRN_1"
  },
  {
   "id": "s03_3a79",
@@ -3447,13 +3447,13 @@
   ],
   "encoding": "cp932",
   "jp": "くっ！{br}フェストゥムめ！",
-  "en": "",
+  "en": "Ngh! Damn Festum!",
   "max": 23,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "KAZ",
   "voice": "B3-KAZ-0014",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "VAN_NRN_1"
  },
  {
   "id": "s03_3ab5",
@@ -3463,13 +3463,13 @@
   ],
   "encoding": "cp932",
   "jp": "一騎！街が{br}破壊されているぞ！",
-  "en": "",
+  "en": "Kazuki! The town is being destroyed!",
   "max": 29,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B1-SOU-0021",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "HIT_LANDINST_FROM_ENEMY"
  },
  {
   "id": "s03_3adf",
@@ -3479,13 +3479,13 @@
   ],
   "encoding": "cp932",
   "jp": "これ以上{br}フェストゥムの{br}好きにさせるな！",
-  "en": "",
+  "en": "Don't let the Festum do as they please any longer!",
   "max": 40,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B1-SOU-0022",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "HIT_LANDINST_FROM_ENEMY"
  },
  {
   "id": "s03_3b25",
@@ -3495,13 +3495,13 @@
   ],
   "encoding": "cp932",
   "jp": "剛瑠島が壊滅した。{br}一騎、僕たちは航空機動力を失った。",
-  "en": "",
+  "en": "Goru Island has been destroyed. Kazuki, we've lost our air mobility.",
   "max": 53,
   "box": "dialogue",
   "speaker": "SOU",
   "voice": "B3-SOU-0029",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "ISLAND_BREAKDOWN"
  },
  {
   "id": "s03_3b67",
@@ -3511,13 +3511,13 @@
   ],
   "encoding": "cp932",
   "jp": "くっ…！",
-  "en": "",
+  "en": "Ngh...!",
   "max": 8,
   "box": "dialogue",
   "speaker": "KAZ",
   "voice": "B3-KAZ-0015",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "ISLAND_BREAKDOWN"
  },
  {
   "id": "s03_3b94",
@@ -3527,13 +3527,13 @@
   ],
   "encoding": "cp932",
   "jp": "だめだ！{br}機体の水平を{br}保てない！",
-  "en": "",
+  "en": "It's no good! I can't keep it level!",
   "max": 32,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "KAZ",
   "voice": "B3-KAZ-0017",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "DOWN_MYFAF"
  },
  {
   "id": "s03_3bcd",
@@ -3543,13 +3543,13 @@
   ],
   "encoding": "cp932",
   "jp": "まずいな…{br}機体が不安定に{br}なっている。",
-  "en": "",
+  "en": "This is bad... Your Fafner is becoming unstable.",
   "max": 38,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B3-SOU-0032",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "HP_MYFAF_30"
  },
  {
   "id": "s03_3c0c",
@@ -3559,13 +3559,13 @@
   ],
   "encoding": "cp932",
   "jp": "うあああーッッ！！",
-  "en": "",
+  "en": "Uwaaaaah!!",
   "max": 18,
   "box": "battle_text",
   "speaker": "KAZ",
   "voice": "B2-KAZ-0015",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "HP_MYFAF_00"
  },
  {
   "id": "s03_3c2b",
@@ -3575,13 +3575,13 @@
   ],
   "encoding": "cp932",
   "jp": "一騎！どうした！",
-  "en": "",
+  "en": "Kazuki! What happened!?",
   "max": 16,
   "box": "battle_text",
   "speaker": "SOU",
   "voice": "B2-SOU-0020",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "HP_MYFAF_00"
  },
  {
   "id": "s03_3c66",
@@ -3591,13 +3591,13 @@
   ],
   "encoding": "cp932",
   "jp": "ぐぁぁぁーッ！！",
-  "en": "",
+  "en": "Gwaaaaah!!",
   "max": 16,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "KAZ",
   "voice": "B1-KAZ-0011",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "ASSIMIL_MYFAF_60"
  },
  {
   "id": "s03_3c83",
@@ -3607,13 +3607,13 @@
   ],
   "encoding": "cp932",
   "jp": "これ以上の接触は{br}危険だ！",
-  "en": "",
+  "en": "Any more contact is dangerous!",
   "max": 25,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B1-SOU-0034",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "ASSIMIL_MYFAF_60"
  },
  {
   "id": "s03_3cbb",
@@ -3623,13 +3623,13 @@
   ],
   "encoding": "cp932",
   "jp": "俺…何をしてるんだ？",
-  "en": "",
+  "en": "What... am I doing?",
   "max": 20,
   "box": "dialogue",
   "speaker": "KAZ",
   "voice": "B1-KAZ-0012",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "ASSIMIL_MYFAF_100"
  },
  {
   "id": "s03_3cdc",
@@ -3639,13 +3639,13 @@
   ],
   "encoding": "cp932",
   "jp": "一騎！？まさか…",
-  "en": "",
+  "en": "Kazuki!? It can't be...",
   "max": 16,
   "box": "dialogue",
   "speaker": "SOU",
   "voice": "B2-SOU-0022",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "ASSIMIL_MYFAF_100"
  },
  {
   "id": "s03_3cf9",
@@ -3655,13 +3655,13 @@
   ],
   "encoding": "cp932",
   "jp": "あなたは…{br}そこにいますか…",
-  "en": "",
+  "en": "Are you... there...?",
   "max": 27,
   "box": "dialogue",
   "speaker": "KAZ",
   "voice": "B1-KAZ-0014",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "ASSIMIL_MYFAF_100"
  },
  {
   "id": "s03_3d3a",
@@ -3671,13 +3671,13 @@
   ],
   "encoding": "cp932",
   "jp": "一騎、遠くへ{br}行き過ぎている。",
-  "en": "",
+  "en": "Kazuki, you're going too far out.",
   "max": 29,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B1-SOU-0038",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "ZONE_DANGER"
  },
  {
   "id": "s03_3d64",
@@ -3687,13 +3687,13 @@
   ],
   "encoding": "cp932",
   "jp": "戦闘区域を{br}外れてしまうぞ。",
-  "en": "",
+  "en": "You're about to leave the combat zone.",
   "max": 27,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B1-SOU-0039",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "ZONE_DANGER"
  },
  {
   "id": "s03_3d99",
@@ -3703,13 +3703,13 @@
   ],
   "encoding": "cp932",
   "jp": "一騎！どこへ行くんだ？応答しろ！",
-  "en": "",
+  "en": "Kazuki! Where are you going? Answer me!",
   "max": 32,
   "box": "battle_text",
   "speaker": "SOU",
   "voice": "B2-SOU-0025",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "ZONE_RUNAWAY"
  },
  {
   "id": "s03_3de4",
@@ -3719,13 +3719,13 @@
   ],
   "encoding": "cp932",
   "jp": "一騎！{br}止まっていては敵の{br}いい的になるぞ！",
-  "en": "",
+  "en": "Kazuki! If you stand still, you're a sitting duck!",
   "max": 42,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B3-SOU-0033",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "WAIT_TEN_SECONDS"
  },
  {
   "id": "s03_3e28",
@@ -3735,13 +3735,13 @@
   ],
   "encoding": "cp932",
   "jp": "くっ！武器が！",
-  "en": "",
+  "en": "Ngh! My weapon!",
   "max": 14,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "KAZ",
   "voice": "B3-KAZ-0018",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "WEAPON_BREAK"
  },
  {
   "id": "s03_3e43",
@@ -3751,13 +3751,13 @@
   ],
   "encoding": "cp932",
   "jp": "その武器は{br}もう使えない。",
-  "en": "",
+  "en": "That weapon is no longer usable.",
   "max": 25,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B3-SOU-0034",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "WEAPON_BREAK"
  },
  {
   "id": "s03_3e69",
@@ -3767,13 +3767,13 @@
   ],
   "encoding": "cp932",
   "jp": "別の武器の{br}換装を急げ！",
-  "en": "",
+  "en": "Hurry and switch to another weapon!",
   "max": 23,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B3-SOU-0035",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "WEAPON_BREAK"
  },
  {
   "id": "s03_3e9c",
@@ -3783,13 +3783,13 @@
   ],
   "encoding": "cp932",
   "jp": "この辺りに{br}換装地点がある。{br}見えるか？",
-  "en": "",
+  "en": "There's a re-arm point around here. Do you see it?",
   "max": 38,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B2-SOU-0030",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "NEAR_CWEAPON_A"
  },
  {
   "id": "s03_3ede",
@@ -3799,13 +3799,13 @@
   ],
   "encoding": "cp932",
   "jp": "近くに換装地点が{br}あるぞ。",
-  "en": "",
+  "en": "There's a re-arm point nearby.",
   "max": 25,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B2-SOU-0031",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "NEAR_CWEAPON_B"
  },
  {
   "id": "s03_3f13",
@@ -3815,13 +3815,13 @@
   ],
   "encoding": "cp932",
   "jp": "換装地点は{br}この辺りだ。",
-  "en": "",
+  "en": "The re-arm point is around here.",
   "max": 23,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B2-SOU-0032",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "NEAR_CWEAPON_C"
  },
  {
   "id": "s03_3f42",
@@ -3831,13 +3831,13 @@
   ],
   "encoding": "cp932",
   "jp": "リンドブルムは{br}ファフナーの武器を{br}搭載している。",
-  "en": "",
+  "en": "The Lindwurm carries weapons for your Fafner.",
   "max": 48,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B3-SOU-0036",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "GUIDE_LIND"
  },
  {
   "id": "s03_3f7f",
@@ -3847,13 +3847,13 @@
   ],
   "encoding": "cp932",
   "jp": "うまく活用{br}するんだ。",
-  "en": "",
+  "en": "Make good use of them.",
   "max": 21,
-  "box": "battle_text",
+  "box": "radio",
   "speaker": "SOU",
   "voice": "B3-SOU-0037",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "GUIDE_LIND"
  },
  {
   "id": "s03_3f95",
@@ -3863,13 +3863,13 @@
   ],
   "encoding": "cp932",
   "jp": "Ｌボタンを押すと{br}リンドブルムに指示を出せます。",
-  "en": "",
+  "en": "Press L to give orders to the Lindwurm.",
   "max": 47,
   "box": "tutorial",
   "speaker": "",
   "voice": "",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "GUIDE_LIND"
  },
  {
   "id": "s03_3fc5",
@@ -3879,12 +3879,12 @@
   ],
   "encoding": "cp932",
   "jp": "リンドブルムに触れると{br}装備している武器を変更できます。",
-  "en": "",
+  "en": "Touch the Lindwurm to change your equipped weapon.",
   "max": 55,
   "box": "tutorial",
   "speaker": "",
   "voice": "",
-  "status": "todo",
-  "notes": ""
+  "status": "done",
+  "notes": "GUIDE_LIND"
  }
 ]

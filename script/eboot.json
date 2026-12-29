@@ -7,12 +7,12 @@
   ],
   "encoding": "cp932",
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23,12 +23,12 @@
   ],
   "encoding": "cp932",
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,12 +39,12 @@
   ],
   "encoding": "cp932",
   "jp": "マークエルフ",
-  "en": "",
+  "en": "Mark Elf",
   "max": 15,
   "box": "unit",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -55,12 +55,12 @@
   ],
   "encoding": "cp932",
   "jp": "マークジーベン",
-  "en": "",
+  "en": "Mark Sieben",
   "max": 15,
   "box": "unit",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -71,12 +71,12 @@
   ],
   "encoding": "cp932",
   "jp": "マークゼクス",
-  "en": "",
+  "en": "Mark Sechs",
   "max": 15,
   "box": "unit",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -87,12 +87,12 @@
   ],
   "encoding": "cp932",
   "jp": "マークフィアー",
-  "en": "",
+  "en": "Mark Vier",
   "max": 15,
   "box": "unit",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -103,12 +103,12 @@
   ],
   "encoding": "cp932",
   "jp": "マークドライ",
-  "en": "",
+  "en": "Mark Drei",
   "max": 15,
   "box": "unit",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,12 +119,12 @@
   ],
   "encoding": "cp932",
   "jp": "マークアハト",
-  "en": "",
+  "en": "Mark Acht",
   "max": 15,
   "box": "unit",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -135,12 +135,12 @@
   ],
   "encoding": "cp932",
   "jp": "マークフュンフ",
-  "en": "",
+  "en": "Mark Funf",
   "max": 15,
   "box": "unit",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,12 +152,12 @@
   ],
   "encoding": "cp932",
   "jp": "メガセリオン",
-  "en": "",
+  "en": "Megatherion",
   "max": 15,
   "box": "unit",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -169,12 +169,12 @@
   ],
   "encoding": "cp932",
   "jp": "ベイバロン",
-  "en": "",
+  "en": "Babalon",
   "max": 11,
   "box": "unit",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -185,12 +185,12 @@
   ],
   "encoding": "cp932",
   "jp": "マークザイン",
-  "en": "",
+  "en": "Mark Sein",
   "max": 15,
   "box": "unit",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -202,12 +202,12 @@
   ],
   "encoding": "cp932",
   "jp": "グノーシス",
-  "en": "",
+  "en": "Gnosis",
   "max": 11,
   "box": "unit",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -218,12 +218,12 @@
   ],
   "encoding": "cp932",
   "jp": "ラスボス",
-  "en": "",
+  "en": "Final Boss",
   "max": 11,
   "box": "unit",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -234,12 +234,12 @@
   ],
   "encoding": "cp932",
   "jp": "真壁　一騎",
-  "en": "",
+  "en": "Kazuki Makabe",
   "max": 11,
   "box": "name",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -250,12 +250,12 @@
   ],
   "encoding": "cp932",
   "jp": "一騎",
-  "en": "",
+  "en": "Kazuki",
   "max": 7,
   "box": "name",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -266,12 +266,12 @@
   ],
   "encoding": "cp932",
   "jp": "遠見　真矢",
-  "en": "",
+  "en": "Maya Tomi",
   "max": 11,
   "box": "name",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -282,12 +282,12 @@
   ],
   "encoding": "cp932",
   "jp": "真矢",
-  "en": "",
+  "en": "Maya",
   "max": 7,
   "box": "name",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -298,12 +298,12 @@
   ],
   "encoding": "cp932",
   "jp": "羽佐間　翔子",
-  "en": "",
+  "en": "Shoko Hazama",
   "max": 15,
   "box": "name",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -314,12 +314,12 @@
   ],
   "encoding": "cp932",
   "jp": "翔子",
-  "en": "",
+  "en": "Shoko",
   "max": 7,
   "box": "name",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -330,12 +330,12 @@
   ],
   "encoding": "cp932",
   "jp": "春日井　甲洋",
-  "en": "",
+  "en": "Koyo Kasugai",
   "max": 15,
   "box": "name",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,12 +346,12 @@
   ],
   "encoding": "cp932",
   "jp": "甲洋",
-  "en": "",
+  "en": "Koyo",
   "max": 7,
   "box": "name",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -362,12 +362,12 @@
   ],
   "encoding": "cp932",
   "jp": "要　咲良",
-  "en": "",
+  "en": "Sakura Kaname",
   "max": 11,
   "box": "name",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -378,12 +378,12 @@
   ],
   "encoding": "cp932",
   "jp": "咲良",
-  "en": "",
+  "en": "Sakura",
   "max": 7,
   "box": "name",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -394,12 +394,12 @@
   ],
   "encoding": "cp932",
   "jp": "近藤　剣司",
-  "en": "",
+  "en": "Kenji Kondo",
   "max": 11,
   "box": "name",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -410,12 +410,12 @@
   ],
   "encoding": "cp932",
   "jp": "剣司",
-  "en": "",
+  "en": "Kenji",
   "max": 7,
   "box": "name",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -426,12 +426,12 @@
   ],
   "encoding": "cp932",
   "jp": "小楯　衛",
-  "en": "",
+  "en": "Mamoru Kodate",
   "max": 11,
   "box": "name",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -442,12 +442,12 @@
   ],
   "encoding": "cp932",
   "jp": "衛",
-  "en": "",
+  "en": "Mamoru",
   "max": 3,
   "box": "name",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -458,12 +458,12 @@
   ],
   "encoding": "cp932",
   "jp": "日野　道生",
-  "en": "",
+  "en": "Michio Hino",
   "max": 11,
   "box": "name",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -474,12 +474,12 @@
   ],
   "encoding": "cp932",
   "jp": "道生",
-  "en": "",
+  "en": "Michio",
   "max": 7,
   "box": "name",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -490,12 +490,12 @@
   ],
   "encoding": "cp932",
   "jp": "カノン・メンフィス",
-  "en": "",
+  "en": "Canon Memphis",
   "max": 19,
   "box": "name",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -506,12 +506,12 @@
   ],
   "encoding": "cp932",
   "jp": "カノン",
-  "en": "",
+  "en": "Canon",
   "max": 7,
   "box": "name",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -522,12 +522,12 @@
   ],
   "encoding": "cp932",
   "jp": "皆城　総士",
-  "en": "",
+  "en": "Soshi Minashiro",
   "max": 11,
   "box": "name",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -538,12 +538,12 @@
   ],
   "encoding": "cp932",
   "jp": "総士",
-  "en": "",
+  "en": "Soshi",
   "max": 7,
   "box": "name",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -554,12 +554,12 @@
   ],
   "encoding": "cp932",
   "jp": "皆城　乙姫",
-  "en": "",
+  "en": "Tsubaki Minashiro",
   "max": 11,
   "box": "name",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -570,12 +570,12 @@
   ],
   "encoding": "cp932",
   "jp": "乙姫",
-  "en": "",
+  "en": "Tsubaki",
   "max": 7,
   "box": "name",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -586,12 +586,12 @@
   ],
   "encoding": "cp932",
   "jp": "謎の少女",
-  "en": "",
+  "en": "Mysterious Girl",
   "max": 11,
   "box": "name",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -605,12 +605,12 @@
   ],
   "encoding": "cp932",
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "max": 7,
   "box": "name",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -621,12 +621,12 @@
   ],
   "encoding": "cp932",
   "jp": "真壁　史彦",
-  "en": "",
+  "en": "Fumihiko Makabe",
   "max": 11,
   "box": "name",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -637,12 +637,12 @@
   ],
   "encoding": "cp932",
   "jp": "史彦",
-  "en": "",
+  "en": "Fumihiko",
   "max": 7,
   "box": "name",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -653,12 +653,12 @@
   ],
   "encoding": "cp932",
   "jp": "ハイスピード",
-  "en": "",
+  "en": "High Speed",
   "max": 15,
   "box": "skill",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -669,12 +669,12 @@
   ],
   "encoding": "cp932",
   "jp": "移動技能。{br}×ボタンでの高速移動が{br}さらにスピードがアップ{br}する。",
-  "en": "",
+  "en": "Movement skill. High-speed movement with × becomes even faster.",
   "max": 63,
   "box": "skill",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -685,12 +685,12 @@
   ],
   "encoding": "cp932",
   "jp": "ツインショット",
-  "en": "",
+  "en": "Twin Shot",
   "max": 15,
   "box": "skill",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -701,12 +701,12 @@
   ],
   "encoding": "cp932",
   "jp": "射撃技能。{br}同じタイプの射撃武装を{br}２つ装備すると、同時に{br}発射するようになる。",
-  "en": "",
+  "en": "Shooting skill. Equip two guns of the same type to fire both at once.",
   "max": 79,
   "box": "skill",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -717,12 +717,12 @@
   ],
   "encoding": "cp932",
   "jp": "連続斬り",
-  "en": "",
+  "en": "Combo Slash",
   "max": 11,
   "box": "skill",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -733,12 +733,12 @@
   ],
   "encoding": "cp932",
   "jp": "格闘技能。{br}ロングソードを最大３回{br}連続して振ることができ{br}るようになる。",
-  "en": "",
+  "en": "Melee skill. Swing the Long Sword up to three times in a row.",
   "max": 71,
   "box": "skill",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -749,12 +749,12 @@
   ],
   "encoding": "cp932",
   "jp": "スピンターン",
-  "en": "",
+  "en": "Spin Turn",
   "max": 15,
   "box": "skill",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -765,12 +765,12 @@
   ],
   "encoding": "cp932",
   "jp": "移動技能。{br}方向キー右（左）を押し{br}ているときに素早く反対{br}側を押すと、機体が回転{br}して急激な回避を行う。",
-  "en": "",
+  "en": "Movement skill. Hold right (left) and quickly tap the opposite way to spin and dodge.",
   "max": 103,
   "box": "skill",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -781,12 +781,12 @@
   ],
   "encoding": "cp932",
   "jp": "忍耐",
-  "en": "",
+  "en": "Endurance",
   "max": 7,
   "box": "skill",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -797,12 +797,12 @@
   ],
   "encoding": "cp932",
   "jp": "防御技能。{br}大きなダメージを受けて{br}も転倒しにくくなる。",
-  "en": "",
+  "en": "Defense skill. Makes the unit harder to knock down, even by heavy damage.",
   "max": 55,
   "box": "skill",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -813,12 +813,12 @@
   ],
   "encoding": "cp932",
   "jp": "パワースラッシュ",
-  "en": "",
+  "en": "Power Slash",
   "max": 19,
   "box": "skill",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -829,12 +829,12 @@
   ],
   "encoding": "cp932",
   "jp": "攻撃技能。{br}格闘用の武装で攻撃する{br}とき、○ボタンを押し続{br}けることで攻撃力が増大{br}する。",
-  "en": "",
+  "en": "Attack skill. Hold ○ with a melee weapon to increase its attack power.",
   "max": 87,
   "box": "skill",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -845,12 +845,12 @@
   ],
   "encoding": "cp932",
   "jp": "不屈",
-  "en": "",
+  "en": "Fortitude",
   "max": 7,
   "box": "skill",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -861,12 +861,12 @@
   ],
   "encoding": "cp932",
   "jp": "防御技能。{br}大ダメージで転倒したと{br}き、立ち上がるまでの時{br}間が短縮される。",
-  "en": "",
+  "en": "Defense skill. Shortens the time needed to stand up after heavy damage.",
   "max": 75,
   "box": "skill",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -877,12 +877,12 @@
   ],
   "encoding": "cp932",
   "jp": "集中",
-  "en": "",
+  "en": "Focus",
   "max": 7,
   "box": "skill",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -893,12 +893,12 @@
   ],
   "encoding": "cp932",
   "jp": "攻撃技能。{br}射撃や格闘の命中精度が{br}上がる。",
-  "en": "",
+  "en": "Attack skill. Raises the accuracy of shooting and melee attacks.",
   "max": 43,
   "box": "skill",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -909,12 +909,12 @@
   ],
   "encoding": "cp932",
   "jp": "覚醒",
-  "en": "",
+  "en": "Awakening",
   "max": 7,
   "box": "skill",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -925,12 +925,12 @@
   ],
   "encoding": "cp932",
   "jp": "特殊技能。{br}耐久力が減り、ピンチに{br}なると、ファフナーの性{br}能が飛躍的に向上する。",
-  "en": "",
+  "en": "Special skill. Greatly boosts the Fafner's abilities when it is badly damaged and in a pinch.",
   "max": 79,
   "box": "skill",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -941,12 +941,12 @@
   ],
   "encoding": "cp932",
   "jp": "同調",
-  "en": "",
+  "en": "Attunement",
   "max": 7,
   "box": "skill",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -957,12 +957,12 @@
   ],
   "encoding": "cp932",
   "jp": "特殊技能。{br}シナジェティック・コー{br}ド形成率がアップして、{br}移動速度や同化への耐性{br}が向上する。",
-  "en": "",
+  "en": "Special skill. Raises the Synergetic Code rate, improving speed and assimilation resistance.",
   "max": 95,
   "box": "skill",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -973,12 +973,12 @@
   ],
   "encoding": "cp932",
   "jp": "応援",
-  "en": "",
+  "en": "Support",
   "max": 7,
   "box": "skill",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -989,12 +989,12 @@
   ],
   "encoding": "cp932",
   "jp": "援護",
-  "en": "",
+  "en": "Cover",
   "max": 7,
   "box": "skill",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1005,12 +1005,12 @@
   ],
   "encoding": "cp932",
   "jp": "スフィンクスＡ型種",
-  "en": "",
+  "en": "Sphinx Type A",
   "max": 19,
   "box": "enemy",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1025,12 +1025,12 @@
   ],
   "encoding": "cp932",
   "jp": "ワームスフィア",
-  "en": "",
+  "en": "Worm Sphere",
   "max": 15,
   "box": "enemy",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1043,12 +1043,12 @@
   ],
   "encoding": "cp932",
   "jp": "ワームショット",
-  "en": "",
+  "en": "Worm Shot",
   "max": 15,
   "box": "enemy",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1061,12 +1061,12 @@
   ],
   "encoding": "cp932",
   "jp": "アームスラッシュ",
-  "en": "",
+  "en": "Arm Slash",
   "max": 19,
   "box": "enemy",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1077,12 +1077,12 @@
   ],
   "encoding": "cp932",
   "jp": "スフィンクスＢ型種",
-  "en": "",
+  "en": "Sphinx Type B",
   "max": 19,
   "box": "enemy",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1093,12 +1093,12 @@
   ],
   "encoding": "cp932",
   "jp": "スフィンクスＤ型種",
-  "en": "",
+  "en": "Sphinx Type D",
   "max": 19,
   "box": "enemy",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1109,12 +1109,12 @@
   ],
   "encoding": "cp932",
   "jp": "ワームシュート",
-  "en": "",
+  "en": "Worm Shoot",
   "max": 15,
   "box": "enemy",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1125,12 +1125,12 @@
   ],
   "encoding": "cp932",
   "jp": "イドゥンスフィンクスタイプ",
-  "en": "",
+  "en": "Idun Sphinx Type",
   "max": 27,
   "box": "enemy",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1141,12 +1141,12 @@
   ],
   "encoding": "cp932",
   "jp": "ニードルレイン",
-  "en": "",
+  "en": "Needle Rain",
   "max": 15,
   "box": "enemy",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1157,12 +1157,12 @@
   ],
   "encoding": "cp932",
   "jp": "アルヘノテルス型",
-  "en": "",
+  "en": "Arrhenothelys Type",
   "max": 19,
   "box": "enemy",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1174,12 +1174,12 @@
   ],
   "encoding": "cp932",
   "jp": "増殖",
-  "en": "",
+  "en": "Multiply",
   "max": 7,
   "box": "enemy",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1190,12 +1190,12 @@
   ],
   "encoding": "cp932",
   "jp": "グレンデル型",
-  "en": "",
+  "en": "Grendel Type",
   "max": 15,
   "box": "enemy",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1206,12 +1206,12 @@
   ],
   "encoding": "cp932",
   "jp": "噛み付き",
-  "en": "",
+  "en": "Bite",
   "max": 11,
   "box": "enemy",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1222,12 +1222,12 @@
   ],
   "encoding": "cp932",
   "jp": "コアギュラ型",
-  "en": "",
+  "en": "Coagula Type",
   "max": 15,
   "box": "enemy",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1238,12 +1238,12 @@
   ],
   "encoding": "cp932",
   "jp": "同化",
-  "en": "",
+  "en": "Assimilation",
   "max": 7,
   "box": "enemy",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1254,12 +1254,12 @@
   ],
   "encoding": "cp932",
   "jp": "プレアデス型",
-  "en": "",
+  "en": "Pleiades Type",
   "max": 15,
   "box": "enemy",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1270,12 +1270,12 @@
   ],
   "encoding": "cp932",
   "jp": "ライトニングショット",
-  "en": "",
+  "en": "Lightning Shot",
   "max": 23,
   "box": "enemy",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1286,12 +1286,12 @@
   ],
   "encoding": "cp932",
   "jp": "アルキオネ型",
-  "en": "",
+  "en": "Alcyone Type",
   "max": 15,
   "box": "enemy",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1303,12 +1303,12 @@
   ],
   "encoding": "cp932",
   "jp": "自爆",
-  "en": "",
+  "en": "Self-Destruct",
   "max": 7,
   "box": "enemy",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1319,12 +1319,12 @@
   ],
   "encoding": "cp932",
   "jp": "未確認型フェストゥム",
-  "en": "",
+  "en": "Unidentified Festum",
   "max": 23,
   "box": "enemy",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1335,12 +1335,12 @@
   ],
   "encoding": "cp932",
   "jp": "破片フェストム",
-  "en": "",
+  "en": "Festum Fragment",
   "max": 15,
   "box": "enemy",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1351,12 +1351,12 @@
   ],
   "encoding": "cp932",
   "jp": "レールガン",
-  "en": "",
+  "en": "Railgun",
   "max": 11,
   "box": "enemy",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1367,12 +1367,12 @@
   ],
   "encoding": "cp932",
   "jp": "バルカン",
-  "en": "",
+  "en": "Vulcan",
   "max": 11,
   "box": "enemy",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1383,12 +1383,12 @@
   ],
   "encoding": "cp932",
   "jp": "プラズマライフル",
-  "en": "",
+  "en": "Plasma Rifle",
   "max": 19,
   "box": "enemy",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1400,12 +1400,12 @@
   ],
   "encoding": "cp932",
   "jp": "アームナックル",
-  "en": "",
+  "en": "Arm Knuckle",
   "max": 15,
   "box": "enemy",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1416,12 +1416,12 @@
   ],
   "encoding": "cp932",
   "jp": "スコーピオン",
-  "en": "",
+  "en": "Scorpion",
   "max": 15,
   "box": "enemy",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1432,12 +1432,12 @@
   ],
   "encoding": "cp932",
   "jp": "護衛艦",
-  "en": "",
+  "en": "Escort Ship",
   "max": 7,
   "box": "enemy",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1449,12 +1449,12 @@
   ],
   "encoding": "cp932",
   "jp": "大型ミサイル",
-  "en": "",
+  "en": "Large Missile",
   "max": 15,
   "box": "enemy",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1468,12 +1468,12 @@
   ],
   "encoding": "cp932",
   "jp": "機銃",
-  "en": "",
+  "en": "Machine Gun",
   "max": 7,
   "box": "enemy",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1485,12 +1485,12 @@
   ],
   "encoding": "cp932",
   "jp": "自走砲",
-  "en": "",
+  "en": "Self-Propelled Gun",
   "max": 7,
   "box": "enemy",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1505,12 +1505,12 @@
   ],
   "encoding": "cp932",
   "jp": "小型ミサイル",
-  "en": "",
+  "en": "Small Missile",
   "max": 15,
   "box": "enemy",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1522,12 +1522,12 @@
   ],
   "encoding": "cp932",
   "jp": "対空砲",
-  "en": "",
+  "en": "Anti-Air Gun",
   "max": 7,
   "box": "enemy",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1539,12 +1539,12 @@
   ],
   "encoding": "cp932",
   "jp": "ミサイルランチャー",
-  "en": "",
+  "en": "Missile Launcher",
   "max": 19,
   "box": "enemy",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1555,12 +1555,12 @@
   ],
   "encoding": "cp932",
   "jp": "戦闘機",
-  "en": "",
+  "en": "Fighter",
   "max": 7,
   "box": "enemy",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1572,12 +1572,12 @@
   ],
   "encoding": "cp932",
   "jp": "リンドブルム",
-  "en": "",
+  "en": "Lindwurm",
   "max": 15,
   "box": "enemy",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1588,12 +1588,12 @@
   ],
   "encoding": "cp932",
   "jp": "ノルン",
-  "en": "",
+  "en": "Norn",
   "max": 7,
   "box": "enemy",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1604,12 +1604,12 @@
   ],
   "encoding": "cp932",
   "jp": "ビームショット",
-  "en": "",
+  "en": "Beam Shot",
   "max": 15,
   "box": "enemy",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1620,12 +1620,12 @@
   ],
   "encoding": "cp932",
   "jp": "デルタフィールド",
-  "en": "",
+  "en": "Delta Field",
   "max": 19,
   "box": "enemy",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1636,12 +1636,12 @@
   ],
   "encoding": "cp932",
   "jp": "輸送機",
-  "en": "",
+  "en": "Transport Plane",
   "max": 7,
   "box": "enemy",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1652,12 +1652,12 @@
   ],
   "encoding": "cp932",
   "jp": "輸送船",
-  "en": "",
+  "en": "Transport Ship",
   "max": 7,
   "box": "enemy",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1668,12 +1668,12 @@
   ],
   "encoding": "cp932",
   "jp": "楽園",
-  "en": "",
+  "en": "Paradise",
   "max": 7,
   "box": "mission",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1685,12 +1685,12 @@
   ],
   "encoding": "cp932",
   "jp": "スフィンクス型を撃破せよ",
-  "en": "",
+  "en": "Defeat the Sphinx Type",
   "max": 27,
   "box": "mission",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1705,12 +1705,12 @@
   ],
   "encoding": "cp932",
   "jp": "島の被害を最小限に抑えよ",
-  "en": "",
+  "en": "Keep damage to the island low",
   "max": 27,
   "box": "mission",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1721,12 +1721,12 @@
   ],
   "encoding": "cp932",
   "jp": "戦場",
-  "en": "",
+  "en": "Battlefield",
   "max": 7,
   "box": "mission",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1742,12 +1742,12 @@
   ],
   "encoding": "cp932",
   "jp": "フェストゥムを全て撃破せよ",
-  "en": "",
+  "en": "Defeat all Festum",
   "max": 27,
   "box": "mission",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1758,12 +1758,12 @@
   ],
   "encoding": "cp932",
   "jp": "戦友",
-  "en": "",
+  "en": "Comrades",
   "max": 7,
   "box": "mission",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1774,12 +1774,12 @@
   ],
   "encoding": "cp932",
   "jp": "新手",
-  "en": "",
+  "en": "New Foes",
   "max": 7,
   "box": "mission",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1791,12 +1791,12 @@
   ],
   "encoding": "cp932",
   "jp": "新国連軍兵器を全て撃破せよ",
-  "en": "",
+  "en": "Destroy all Neo UN weapons",
   "max": 27,
   "box": "mission",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1807,12 +1807,12 @@
   ],
   "encoding": "cp932",
   "jp": "出発",
-  "en": "",
+  "en": "Departure",
   "max": 7,
   "box": "mission",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1823,12 +1823,12 @@
   ],
   "encoding": "cp932",
   "jp": "罠",
-  "en": "",
+  "en": "The Trap",
   "max": 3,
   "box": "mission",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1840,12 +1840,12 @@
   ],
   "encoding": "cp932",
   "jp": "輸送機を守れ",
-  "en": "",
+  "en": "Protect the transport plane",
   "max": 15,
   "box": "mission",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1856,12 +1856,12 @@
   ],
   "encoding": "cp932",
   "jp": "廃墟",
-  "en": "",
+  "en": "Ruins",
   "max": 7,
   "box": "mission",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1872,12 +1872,12 @@
   ],
   "encoding": "cp932",
   "jp": "強襲",
-  "en": "",
+  "en": "Assault",
   "max": 7,
   "box": "mission",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1888,12 +1888,12 @@
   ],
   "encoding": "cp932",
   "jp": "新国連軍機を全て撃破せよ",
-  "en": "",
+  "en": "Destroy all Neo UN machines",
   "max": 27,
   "box": "mission",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1904,12 +1904,12 @@
   ],
   "encoding": "cp932",
   "jp": "基地装備を無力化せよ",
-  "en": "",
+  "en": "Disable the base's defenses",
   "max": 23,
   "box": "mission",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1920,12 +1920,12 @@
   ],
   "encoding": "cp932",
   "jp": "規定時間内に達成せよ",
-  "en": "",
+  "en": "Finish within the time limit",
   "max": 23,
   "box": "mission",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1936,12 +1936,12 @@
   ],
   "encoding": "cp932",
   "jp": "ザイン",
-  "en": "",
+  "en": "Sein",
   "max": 7,
   "box": "mission",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1952,12 +1952,12 @@
   ],
   "encoding": "cp932",
   "jp": "帰還",
-  "en": "",
+  "en": "The Return",
   "max": 7,
   "box": "mission",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1968,12 +1968,12 @@
   ],
   "encoding": "cp932",
   "jp": "終焉",
-  "en": "",
+  "en": "The End",
   "max": 7,
   "box": "mission",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1985,12 +1985,12 @@
   ],
   "encoding": "cp932",
   "jp": "未確認型フェストゥムを撃破せよ",
-  "en": "",
+  "en": "Defeat the unidentified Festum",
   "max": 31,
   "box": "mission",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2001,12 +2001,12 @@
   ],
   "encoding": "cp932",
   "jp": "故郷",
-  "en": "",
+  "en": "Homeland",
   "max": 7,
   "box": "mission",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2017,12 +2017,12 @@
   ],
   "encoding": "cp932",
   "jp": "飛翔",
-  "en": "",
+  "en": "Soaring",
   "max": 7,
   "box": "mission",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2033,12 +2033,12 @@
   ],
   "encoding": "cp932",
   "jp": "リトライ",
-  "en": "",
+  "en": "Retry",
   "max": 11,
   "box": "result",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2049,12 +2049,12 @@
   ],
   "encoding": "cp932",
   "jp": "イージー",
-  "en": "",
+  "en": "Easy",
   "max": 11,
   "box": "result",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2065,12 +2065,12 @@
   ],
   "encoding": "cp932",
   "jp": "終了",
-  "en": "",
+  "en": "Quit",
   "max": 7,
   "box": "result",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2081,12 +2081,12 @@
   ],
   "encoding": "cp932",
   "jp": "タイトル",
-  "en": "",
+  "en": "Title",
   "max": 11,
   "box": "result",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2097,12 +2097,12 @@
   ],
   "encoding": "cp932",
   "jp": "リプレイ",
-  "en": "",
+  "en": "Replay",
   "max": 11,
   "box": "result",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2113,12 +2113,12 @@
   ],
   "encoding": "cp932",
   "jp": "次へ進む",
-  "en": "",
+  "en": "Next",
   "max": 11,
   "box": "result",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2129,12 +2129,12 @@
   ],
   "encoding": "cp932",
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2145,12 +2145,12 @@
   ],
   "encoding": "cp932",
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2161,12 +2161,12 @@
   ],
   "encoding": "cp932",
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2177,12 +2177,12 @@
   ],
   "encoding": "cp932",
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2193,12 +2193,12 @@
   ],
   "encoding": "cp932",
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2209,12 +2209,12 @@
   ],
   "encoding": "cp932",
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2225,12 +2225,12 @@
   ],
   "encoding": "cp932",
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2241,12 +2241,12 @@
   ],
   "encoding": "cp932",
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2257,12 +2257,12 @@
   ],
   "encoding": "cp932",
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2273,12 +2273,12 @@
   ],
   "encoding": "cp932",
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2289,12 +2289,12 @@
   ],
   "encoding": "cp932",
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2305,12 +2305,12 @@
   ],
   "encoding": "cp932",
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2321,12 +2321,12 @@
   ],
   "encoding": "cp932",
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2337,12 +2337,12 @@
   ],
   "encoding": "cp932",
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2353,12 +2353,12 @@
   ],
   "encoding": "cp932",
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2369,12 +2369,12 @@
   ],
   "encoding": "cp932",
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2385,12 +2385,12 @@
   ],
   "encoding": "cp932",
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2401,12 +2401,12 @@
   ],
   "encoding": "cp932",
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2417,12 +2417,12 @@
   ],
   "encoding": "cp932",
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2433,12 +2433,12 @@
   ],
   "encoding": "cp932",
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2449,12 +2449,12 @@
   ],
   "encoding": "cp932",
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2465,12 +2465,12 @@
   ],
   "encoding": "cp932",
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2484,12 +2484,12 @@
   ],
   "encoding": "cp932",
   "jp": "１２３４５６７８９０{br}あいうえおかきくけこ",
-  "en": "",
+  "en": "1234567890 ABCDEFGHIJ",
   "max": 43,
   "box": "test",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2503,12 +2503,12 @@
   ],
   "encoding": "cp932",
   "jp": "MEMORY CARD(PSP)から{br}ロードしています...",
-  "en": "",
+  "en": "Loading from the MEMORY CARD(PSP)...",
   "max": 43,
   "box": "test",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2522,12 +2522,12 @@
   ],
   "encoding": "cp932",
   "jp": "あいうえお{br}かきくけこ",
-  "en": "",
+  "en": "ABCDE FGHIJ",
   "max": 23,
   "box": "test",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2541,12 +2541,12 @@
   ],
   "encoding": "cp932",
   "jp": "もけもけもけ{br}けもけもけも{br}もけもけもけ{br}けもけもけも",
-  "en": "",
+  "en": "Test test test test test test",
   "max": 51,
   "box": "test",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2557,12 +2557,12 @@
   ],
   "encoding": "cp932",
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2573,12 +2573,12 @@
   ],
   "encoding": "cp932",
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2589,12 +2589,12 @@
   ],
   "encoding": "cp932",
   "jp": "マインブレード",
-  "en": "",
+  "en": "Mine Blade",
   "max": 15,
   "box": "weapon",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2605,12 +2605,12 @@
   ],
   "encoding": "cp932",
   "jp": "ファフナーに内蔵{br}されているナイフ{br}状の格闘武器。{br}威力は低いが壊れ{br}ることがない。",
-  "en": "",
+  "en": "A knife-like melee weapon built into the Fafner. Weak, but it never breaks.",
   "max": 83,
   "box": "weapon",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2622,12 +2622,12 @@
   ],
   "encoding": "cp932",
   "jp": "ロングソード",
-  "en": "",
+  "en": "Long Sword",
   "max": 15,
   "box": "weapon",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2638,12 +2638,12 @@
   ],
   "encoding": "cp932",
   "jp": "刃にプラズマを発{br}生して切断する接{br}近戦用の武装。{br}弾数を気にせずに{br}使用できる。{br}右手に装備可能。",
-  "en": "",
+  "en": "A melee weapon with a plasma-edged blade. Needs no ammo. Fits the right hand.",
   "max": 95,
   "box": "weapon",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2654,12 +2654,12 @@
   ],
   "encoding": "cp932",
   "jp": "ゲーグナー(左)",
-  "en": "",
+  "en": "Left Gegner",
   "max": 15,
   "box": "weapon",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2672,12 +2672,12 @@
   ],
   "encoding": "cp932",
   "jp": "レーザーを発射す{br}る射撃武装。{br}射撃しても弾数が{br}回復するので弾切{br}れがない。{br}両腕に装備可能。",
-  "en": "",
+  "en": "A laser gun. Its ammo recharges, so it never runs dry. Fits either arm.",
   "max": 91,
   "box": "weapon",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2688,12 +2688,12 @@
   ],
   "encoding": "cp932",
   "jp": "ゲーグナー(右)",
-  "en": "",
+  "en": "Right Gegner",
   "max": 15,
   "box": "weapon",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2704,12 +2704,12 @@
   ],
   "encoding": "cp932",
   "jp": "ゲーグナー(両)",
-  "en": "",
+  "en": "Twin Gegners",
   "max": 15,
   "box": "weapon",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2720,12 +2720,12 @@
   ],
   "encoding": "cp932",
   "jp": "メドーサ(左)",
-  "en": "",
+  "en": "Left Medusa",
   "max": 15,
   "box": "weapon",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2736,12 +2736,12 @@
   ],
   "encoding": "cp932",
   "jp": "メドーサ(右)",
-  "en": "",
+  "en": "Right Medusa",
   "max": 15,
   "box": "weapon",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2752,12 +2752,12 @@
   ],
   "encoding": "cp932",
   "jp": "レールガン(右)",
-  "en": "",
+  "en": "Right Railgun",
   "max": 15,
   "box": "weapon",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2768,12 +2768,12 @@
   ],
   "encoding": "cp932",
   "jp": "電磁力で、弾丸を{br}高速発射する射撃{br}武装。{br}威力は高いが、弾{br}数が少ない。{br}右腕に装備可能。",
-  "en": "",
+  "en": "Fires shells at high speed by magnetic force. Strong, but has few shots. Fits the right arm.",
   "max": 87,
   "box": "weapon",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2784,12 +2784,12 @@
   ],
   "encoding": "cp932",
   "jp": "ルガーランス",
-  "en": "",
+  "en": "Luger Lance",
   "max": 15,
   "box": "weapon",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2800,12 +2800,12 @@
   ],
   "encoding": "cp932",
   "jp": "敵に突き刺し、プ{br}ラズマを発射する{br}格闘用武装。{br}攻撃力は高め。{br}右手に装備可能。",
-  "en": "",
+  "en": "A lance that stabs, then fires plasma. High attack power. Fits the right hand.",
   "max": 79,
   "box": "weapon",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2816,12 +2816,12 @@
   ],
   "encoding": "cp932",
   "jp": "スコーピオン(左)",
-  "en": "",
+  "en": "Left Scorpion",
   "max": 19,
   "box": "weapon",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2834,12 +2834,12 @@
   ],
   "encoding": "cp932",
   "jp": "レーザーを高速で{br}連射する、小型の{br}射撃武装。{br}威力は低いが弾数{br}の多さでカバー。{br}両手に装備可能。",
-  "en": "",
+  "en": "A small gun with rapid laser fire. Weak, but holds plenty of ammo. Fits either hand.",
   "max": 95,
   "box": "weapon",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2850,12 +2850,12 @@
   ],
   "encoding": "cp932",
   "jp": "スコーピオン(右)",
-  "en": "",
+  "en": "Right Scorpion",
   "max": 19,
   "box": "weapon",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2866,12 +2866,12 @@
   ],
   "encoding": "cp932",
   "jp": "スコーピオン(両)",
-  "en": "",
+  "en": "Twin Scorpions",
   "max": 19,
   "box": "weapon",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2882,12 +2882,12 @@
   ],
   "encoding": "cp932",
   "jp": "ガルム－４４",
-  "en": "",
+  "en": "Garm-44",
   "max": 15,
   "box": "weapon",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2898,12 +2898,12 @@
   ],
   "encoding": "cp932",
   "jp": "弾丸のほかに、ミ{br}サイルを発射でき{br}る射撃武装。{br}攻撃力は中程度。{br}右手に装備可能。",
-  "en": "",
+  "en": "Fires missiles as well as bullets. Medium attack power. Fits the right hand.",
   "max": 83,
   "box": "weapon",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2914,12 +2914,12 @@
   ],
   "encoding": "cp932",
   "jp": "ドラゴントゥース",
-  "en": "",
+  "en": "Dragon Tooth",
   "max": 19,
   "box": "weapon",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2930,12 +2930,12 @@
   ],
   "encoding": "cp932",
   "jp": "大型で長距離射撃{br}が可能な狙撃銃。{br}最高レベルの破壊{br}力だが、陸上でし{br}か使えない。{br}右手に装備可能。",
-  "en": "",
+  "en": "A big long-range sniper rifle. Top power, but only works on land. Fits the right hand.",
   "max": 99,
   "box": "weapon",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2946,12 +2946,12 @@
   ],
   "encoding": "cp932",
   "jp": "プラズマライフル(左)",
-  "en": "",
+  "en": "Left Plasma Rifle",
   "max": 23,
   "box": "weapon",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2964,12 +2964,12 @@
   ],
   "encoding": "cp932",
   "jp": "プラズマを発射す{br}る射撃武装。{br}球形と線形の２種{br}類のプラズマを発{br}射できる。{br}両手に装備可能。",
-  "en": "",
+  "en": "A plasma gun that fires both round and linear shots. Fits either hand.",
   "max": 91,
   "box": "weapon",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2980,12 +2980,12 @@
   ],
   "encoding": "cp932",
   "jp": "プラズマライフル(右)",
-  "en": "",
+  "en": "Right Plasma Rifle",
   "max": 23,
   "box": "weapon",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2996,12 +2996,12 @@
   ],
   "encoding": "cp932",
   "jp": "プラズマライフル(両)",
-  "en": "",
+  "en": "Twin Plasma Rifles",
   "max": 23,
   "box": "weapon",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3012,12 +3012,12 @@
   ],
   "encoding": "cp932",
   "jp": "デュランダル(左)",
-  "en": "",
+  "en": "Left Durandal",
   "max": 19,
   "box": "weapon",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3030,12 +3030,12 @@
   ],
   "encoding": "cp932",
   "jp": "弾丸を発射する、{br}小型の射撃武装。{br}弾薬消費を抑える{br}３点バースト機構{br}を搭載している。{br}両腕に装備可能。",
-  "en": "",
+  "en": "A small gun. Its 3-round burst saves ammo. Fits either arm.",
   "max": 103,
   "box": "weapon",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3046,12 +3046,12 @@
   ],
   "encoding": "cp932",
   "jp": "デュランダル(右)",
-  "en": "",
+  "en": "Right Durandal",
   "max": 19,
   "box": "weapon",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3062,12 +3062,12 @@
   ],
   "encoding": "cp932",
   "jp": "デュランダル(両)",
-  "en": "",
+  "en": "Twin Durandals",
   "max": 19,
   "box": "weapon",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3078,12 +3078,12 @@
   ],
   "encoding": "cp932",
   "jp": "次元砲",
-  "en": "",
+  "en": "Dimension Cannon",
   "max": 7,
   "box": "weapon",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3094,12 +3094,12 @@
   ],
   "encoding": "cp932",
   "jp": "ファフナーのコア{br}から直接エネルギ{br}ーを取り出して発{br}射する大型砲。{br}使用は１回限り。{br}右手に装備可能。",
-  "en": "",
+  "en": "A huge gun fed by the Fafner core itself. Fires only once. Fits the right hand.",
   "max": 99,
   "box": "weapon",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3110,12 +3110,12 @@
   ],
   "encoding": "cp932",
   "jp": "ピラム(右)",
-  "en": "",
+  "en": "Right Pilum",
   "max": 11,
   "box": "weapon",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3126,12 +3126,12 @@
   ],
   "encoding": "cp932",
   "jp": "槍状の先端を発射{br}して、敵に突き刺{br}し、引き寄せるこ{br}とができる。{br}右手に装備可能。",
-  "en": "",
+  "en": "Fires its spear tip to pierce an enemy and pull it closer. Fits the right hand.",
   "max": 83,
   "box": "weapon",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3142,12 +3142,12 @@
   ],
   "encoding": "cp932",
   "jp": "刃にプラズマを発{br}生して切断する格{br}闘用の武装。{br}弾数を気にせずに{br}使用できる。{br}右手に装備可能。",
-  "en": "",
+  "en": "A melee weapon with a plasma-edged blade. Needs no ammo. Fits the right hand.",
   "max": 95,
   "box": "weapon",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3158,12 +3158,12 @@
   ],
   "encoding": "cp932",
   "jp": "イージス",
-  "en": "",
+  "en": "Aegis",
   "max": 11,
   "box": "weapon",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3174,12 +3174,12 @@
   ],
   "encoding": "cp932",
   "jp": "腕レーザー",
-  "en": "",
+  "en": "Arm Laser",
   "max": 11,
   "box": "weapon",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3190,12 +3190,12 @@
   ],
   "encoding": "cp932",
   "jp": "肩レーザー",
-  "en": "",
+  "en": "Shoulder Laser",
   "max": 11,
   "box": "weapon",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3206,12 +3206,12 @@
   ],
   "encoding": "cp932",
   "jp": "衝撃波",
-  "en": "",
+  "en": "Shock Wave",
   "max": 7,
   "box": "weapon",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3222,12 +3222,12 @@
   ],
   "encoding": "cp932",
   "jp": "アームブレード（ニヒト）",
-  "en": "",
+  "en": "Arm Blade (Nicht)",
   "max": 27,
   "box": "weapon",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3238,12 +3238,12 @@
   ],
   "encoding": "cp932",
   "jp": "アームブレード",
-  "en": "",
+  "en": "Arm Blade",
   "max": 15,
   "box": "weapon",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3254,12 +3254,12 @@
   ],
   "encoding": "cp932",
   "jp": "格闘",
-  "en": "",
+  "en": "Melee",
   "max": 7,
   "box": "weapon",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3270,12 +3270,12 @@
   ],
   "encoding": "cp932",
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3286,12 +3286,12 @@
   ],
   "encoding": "cp932",
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3302,12 +3302,12 @@
   ],
   "encoding": "cp932",
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3318,12 +3318,12 @@
   ],
   "encoding": "cp932",
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3334,12 +3334,12 @@
   ],
   "encoding": "cp932",
   "jp": "ビルボード",
-  "en": "",
+  "en": "Billboard",
   "max": 11,
   "box": "debug",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3350,12 +3350,12 @@
   ],
   "encoding": "cp932",
   "jp": "大爆発",
-  "en": "",
+  "en": "Large Explosion",
   "max": 7,
   "box": "debug",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3366,12 +3366,12 @@
   ],
   "encoding": "cp932",
   "jp": "中爆発",
-  "en": "",
+  "en": "Medium Explosion",
   "max": 7,
   "box": "debug",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3382,12 +3382,12 @@
   ],
   "encoding": "cp932",
   "jp": "小爆発",
-  "en": "",
+  "en": "Small Explosion",
   "max": 7,
   "box": "debug",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3398,12 +3398,12 @@
   ],
   "encoding": "cp932",
   "jp": "地上中爆発",
-  "en": "",
+  "en": "Medium Ground Blast",
   "max": 11,
   "box": "debug",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3414,12 +3414,12 @@
   ],
   "encoding": "cp932",
   "jp": "地上小爆発",
-  "en": "",
+  "en": "Small Ground Blast",
   "max": 11,
   "box": "debug",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3430,12 +3430,12 @@
   ],
   "encoding": "cp932",
   "jp": "海上中爆発",
-  "en": "",
+  "en": "Medium Sea Blast",
   "max": 11,
   "box": "debug",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3446,12 +3446,12 @@
   ],
   "encoding": "cp932",
   "jp": "海上小爆発",
-  "en": "",
+  "en": "Small Sea Blast",
   "max": 11,
   "box": "debug",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3462,12 +3462,12 @@
   ],
   "encoding": "cp932",
   "jp": "煙",
-  "en": "",
+  "en": "Smoke",
   "max": 3,
   "box": "debug",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3478,12 +3478,12 @@
   ],
   "encoding": "cp932",
   "jp": "晴れ",
-  "en": "",
+  "en": "Clear",
   "max": 7,
   "box": "debug",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3494,12 +3494,12 @@
   ],
   "encoding": "cp932",
   "jp": "砂嵐",
-  "en": "",
+  "en": "Sandstorm",
   "max": 7,
   "box": "debug",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3510,12 +3510,12 @@
   ],
   "encoding": "cp932",
   "jp": "雨",
-  "en": "",
+  "en": "Rain",
   "max": 3,
   "box": "debug",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3526,12 +3526,12 @@
   ],
   "encoding": "cp932",
   "jp": "エフェクトテスト",
-  "en": "",
+  "en": "Effect Test",
   "max": 19,
   "box": "debug",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3542,12 +3542,12 @@
   ],
   "encoding": "cp932",
   "jp": "デバッグ情報表示",
-  "en": "",
+  "en": "Show Debug Info",
   "max": 19,
   "box": "debug",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3558,12 +3558,12 @@
   ],
   "encoding": "cp932",
   "jp": "描画高速化",
-  "en": "",
+  "en": "Fast Drawing",
   "max": 11,
   "box": "debug",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3574,12 +3574,12 @@
   ],
   "encoding": "cp932",
   "jp": "無敵",
-  "en": "",
+  "en": "Invincible",
   "max": 7,
   "box": "debug",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3590,12 +3590,12 @@
   ],
   "encoding": "cp932",
   "jp": "ビュー変更",
-  "en": "",
+  "en": "Change View",
   "max": 11,
   "box": "debug",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3606,12 +3606,12 @@
   ],
   "encoding": "cp932",
   "jp": "カメラ変更",
-  "en": "",
+  "en": "Change Camera",
   "max": 11,
   "box": "debug",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3622,12 +3622,12 @@
   ],
   "encoding": "cp932",
   "jp": "インジケータ非表示",
-  "en": "",
+  "en": "Hide Indicators",
   "max": 19,
   "box": "debug",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3638,12 +3638,12 @@
   ],
   "encoding": "cp932",
   "jp": "スキル全オン・オフ",
-  "en": "",
+  "en": "All Skills On/Off",
   "max": 19,
   "box": "debug",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3654,12 +3654,12 @@
   ],
   "encoding": "cp932",
   "jp": "クリッピング表示",
-  "en": "",
+  "en": "Show Clipping",
   "max": 19,
   "box": "debug",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3670,12 +3670,12 @@
   ],
   "encoding": "cp932",
   "jp": "フェストム瀕死",
-  "en": "",
+  "en": "Weaken Festum",
   "max": 15,
   "box": "debug",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3686,12 +3686,12 @@
   ],
   "encoding": "cp932",
   "jp": "弾リチャージ",
-  "en": "",
+  "en": "Recharge Ammo",
   "max": 15,
   "box": "debug",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3702,12 +3702,12 @@
   ],
   "encoding": "cp932",
   "jp": "天候",
-  "en": "",
+  "en": "Weather",
   "max": 7,
   "box": "debug",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3718,12 +3718,12 @@
   ],
   "encoding": "cp932",
   "jp": "破壊モデル",
-  "en": "",
+  "en": "Broken Models",
   "max": 11,
   "box": "debug",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3734,12 +3734,12 @@
   ],
   "encoding": "cp932",
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3750,12 +3750,12 @@
   ],
   "encoding": "cp932",
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3769,12 +3769,12 @@
   ],
   "encoding": "cp932",
   "jp": "%sが破壊されました",
-  "en": "",
+  "en": "%s was destroyed",
   "max": 19,
   "box": "battle",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3788,12 +3788,12 @@
   ],
   "encoding": "cp932",
   "jp": "%sを破棄します",
-  "en": "",
+  "en": "Discarding %s",
   "max": 15,
   "box": "battle",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3807,12 +3807,12 @@
   ],
   "encoding": "cp932",
   "jp": "%sと%sを破棄します",
-  "en": "",
+  "en": "Discarding %s and %s",
   "max": 19,
   "box": "battle",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3824,12 +3824,12 @@
   ],
   "encoding": "cp932",
   "jp": "攻撃",
-  "en": "",
+  "en": "Attack",
   "max": 7,
   "box": "battle",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3840,12 +3840,12 @@
   ],
   "encoding": "cp932",
   "jp": "全力",
-  "en": "",
+  "en": "Go All",
   "max": 7,
   "box": "battle",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3856,12 +3856,12 @@
   ],
   "encoding": "cp932",
   "jp": "援護",
-  "en": "",
+  "en": "Cover",
   "max": 7,
   "box": "battle",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3872,12 +3872,12 @@
   ],
   "encoding": "cp932",
   "jp": "回避",
-  "en": "",
+  "en": "Evade",
   "max": 7,
   "box": "battle",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3888,12 +3888,12 @@
   ],
   "encoding": "cp932",
   "jp": "待機",
-  "en": "",
+  "en": "Wait",
   "max": 7,
   "box": "battle",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3904,12 +3904,12 @@
   ],
   "encoding": "cp932",
   "jp": "召喚",
-  "en": "",
+  "en": "Summon",
   "max": 7,
   "box": "battle",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3923,12 +3923,12 @@
   ],
   "encoding": "cp932",
   "jp": "リンドブルム",
-  "en": "",
+  "en": "Lindwurm",
   "max": 15,
   "box": "battle",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3939,12 +3939,12 @@
   ],
   "encoding": "cp932",
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3955,12 +3955,12 @@
   ],
   "encoding": "cp932",
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3971,12 +3971,12 @@
   ],
   "encoding": "cp932",
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3987,12 +3987,12 @@
   ],
   "encoding": "cp932",
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4003,12 +4003,12 @@
   ],
   "encoding": "cp932",
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4019,12 +4019,12 @@
   ],
   "encoding": "cp932",
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4035,12 +4035,12 @@
   ],
   "encoding": "cp932",
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4051,12 +4051,12 @@
   ],
   "encoding": "cp932",
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4067,12 +4067,12 @@
   ],
   "encoding": "cp932",
   "jp": "マップ回転",
-  "en": "",
+  "en": "Rotate Map",
   "max": 11,
   "box": "briefing",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4083,12 +4083,12 @@
   ],
   "encoding": "cp932",
   "jp": "カメラズーム",
-  "en": "",
+  "en": "Camera Zoom",
   "max": 15,
   "box": "briefing",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4099,12 +4099,12 @@
   ],
   "encoding": "cp932",
   "jp": "名称",
-  "en": "",
+  "en": "Name",
   "max": 7,
   "box": "briefing",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4115,12 +4115,12 @@
   ],
   "encoding": "cp932",
   "jp": "タイプ",
-  "en": "",
+  "en": "Type",
   "max": 7,
   "box": "briefing",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4131,12 +4131,12 @@
   ],
   "encoding": "cp932",
   "jp": "攻撃力",
-  "en": "",
+  "en": "Attack",
   "max": 7,
   "box": "briefing",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4147,12 +4147,12 @@
   ],
   "encoding": "cp932",
   "jp": "装弾数",
-  "en": "",
+  "en": "Ammo",
   "max": 7,
   "box": "briefing",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4183,12 +4183,12 @@
   ],
   "encoding": "cp932",
   "jp": "耐久力",
-  "en": "",
+  "en": "Durability",
   "max": 7,
   "box": "briefing",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4199,12 +4199,12 @@
   ],
   "encoding": "cp932",
   "jp": "右手",
-  "en": "",
+  "en": "R. Hand",
   "max": 7,
   "box": "briefing",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4215,12 +4215,12 @@
   ],
   "encoding": "cp932",
   "jp": "左手",
-  "en": "",
+  "en": "L. Hand",
   "max": 7,
   "box": "briefing",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4231,12 +4231,12 @@
   ],
   "encoding": "cp932",
   "jp": "右腕",
-  "en": "",
+  "en": "R. Arm",
   "max": 7,
   "box": "briefing",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4247,12 +4247,12 @@
   ],
   "encoding": "cp932",
   "jp": "左腕",
-  "en": "",
+  "en": "L. Arm",
   "max": 7,
   "box": "briefing",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4263,12 +4263,12 @@
   ],
   "encoding": "cp932",
   "jp": "僚機",
-  "en": "",
+  "en": "Wingman",
   "max": 7,
   "box": "briefing",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4279,12 +4279,12 @@
   ],
   "encoding": "cp932",
   "jp": "僚機２",
-  "en": "",
+  "en": "Wing 2",
   "max": 7,
   "box": "briefing",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4295,12 +4295,12 @@
   ],
   "encoding": "cp932",
   "jp": "僚機３",
-  "en": "",
+  "en": "Wing 3",
   "max": 7,
   "box": "briefing",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4311,12 +4311,12 @@
   ],
   "encoding": "cp932",
   "jp": "情報確認",
-  "en": "",
+  "en": "Intel",
   "max": 11,
   "box": "briefing",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4331,12 +4331,12 @@
   ],
   "encoding": "cp932",
   "jp": "勝利条件",
-  "en": "",
+  "en": "Objectives",
   "max": 11,
   "box": "briefing",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4347,12 +4347,12 @@
   ],
   "encoding": "cp932",
   "jp": "装備変更",
-  "en": "",
+  "en": "Equipment",
   "max": 11,
   "box": "briefing",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4363,12 +4363,12 @@
   ],
   "encoding": "cp932",
   "jp": "僚機選択 ",
-  "en": "",
+  "en": "Wingmen ",
   "max": 11,
   "box": "briefing",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4379,12 +4379,12 @@
   ],
   "encoding": "cp932",
   "jp": "出撃",
-  "en": "",
+  "en": "Sortie",
   "max": 7,
   "box": "briefing",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4395,12 +4395,12 @@
   ],
   "encoding": "cp932",
   "jp": "システム",
-  "en": "",
+  "en": "System",
   "max": 11,
   "box": "briefing",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4430,12 +4430,12 @@
   ],
   "encoding": "cp932",
   "jp": "　",
-  "en": "",
+  "en": "  ",
   "max": 3,
   "box": "briefing",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4461,12 +4461,12 @@
   ],
   "encoding": "cp932",
   "jp": "－－－",
-  "en": "",
+  "en": "---",
   "max": 7,
   "box": "briefing",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4480,12 +4480,12 @@
   ],
   "encoding": "cp932",
   "jp": "特殊",
-  "en": "",
+  "en": "Special",
   "max": 7,
   "box": "briefing",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4499,12 +4499,12 @@
   ],
   "encoding": "cp932",
   "jp": "射撃",
-  "en": "",
+  "en": "Shoot",
   "max": 7,
   "box": "briefing",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4518,12 +4518,12 @@
   ],
   "encoding": "cp932",
   "jp": "狙撃",
-  "en": "",
+  "en": "Sniper",
   "max": 7,
   "box": "briefing",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4537,12 +4537,12 @@
   ],
   "encoding": "cp932",
   "jp": "格闘",
-  "en": "",
+  "en": "Melee",
   "max": 7,
   "box": "briefing",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4556,12 +4556,12 @@
   ],
   "encoding": "cp932",
   "jp": "－－",
-  "en": "",
+  "en": "--",
   "max": 7,
   "box": "briefing",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4579,12 +4579,12 @@
   ],
   "encoding": "cp932",
   "jp": "－－－－",
-  "en": "",
+  "en": "----",
   "max": 11,
   "box": "briefing",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4598,12 +4598,12 @@
   ],
   "encoding": "cp932",
   "jp": "タイプ：%s",
-  "en": "",
+  "en": "Type: %s",
   "max": 11,
   "box": "briefing",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4617,12 +4617,12 @@
   ],
   "encoding": "cp932",
   "jp": "装弾数：%s",
-  "en": "",
+  "en": "Ammo: %s",
   "max": 11,
   "box": "briefing",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4636,12 +4636,12 @@
   ],
   "encoding": "cp932",
   "jp": "%sが開発された",
-  "en": "",
+  "en": "%s has been developed",
   "max": 15,
   "box": "briefing",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4659,12 +4659,12 @@
   ],
   "encoding": "cp932",
   "jp": "搭乗機",
-  "en": "",
+  "en": "Unit",
   "max": 7,
   "box": "briefing",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4690,12 +4690,12 @@
   ],
   "encoding": "cp932",
   "jp": "装備",
-  "en": "",
+  "en": "Gear",
   "max": 7,
   "box": "briefing",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4717,12 +4717,12 @@
   ],
   "encoding": "cp932",
   "jp": "：",
-  "en": "",
+  "en": ":",
   "max": 3,
   "box": "briefing",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4740,12 +4740,12 @@
   ],
   "encoding": "cp932",
   "jp": "スキル",
-  "en": "",
+  "en": "Skills",
   "max": 7,
   "box": "briefing",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4759,12 +4759,12 @@
   ],
   "encoding": "cp932",
   "jp": "攻撃",
-  "en": "",
+  "en": "Attack",
   "max": 7,
   "box": "briefing",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4778,12 +4778,12 @@
   ],
   "encoding": "cp932",
   "jp": "出現数",
-  "en": "",
+  "en": "Enemies",
   "max": 7,
   "box": "briefing",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4797,12 +4797,12 @@
   ],
   "encoding": "cp932",
   "jp": "配備数",
-  "en": "",
+  "en": "Units",
   "max": 7,
   "box": "briefing",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4816,12 +4816,12 @@
   ],
   "encoding": "cp932",
   "jp": "特性",
-  "en": "",
+  "en": "Traits",
   "max": 7,
   "box": "briefing",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4835,12 +4835,12 @@
   ],
   "encoding": "cp932",
   "jp": "ファフナー装備交換",
-  "en": "",
+  "en": "Fafner Re-arming",
   "max": 19,
   "box": "briefing",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4858,12 +4858,12 @@
   ],
   "encoding": "cp932",
   "jp": "%s：%s",
-  "en": "",
+  "en": "%s: %s",
   "max": 7,
   "box": "briefing",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4877,12 +4877,12 @@
   ],
   "encoding": "cp932",
   "jp": "#%s：%s",
-  "en": "",
+  "en": "#%s: %s",
   "max": 7,
   "box": "briefing",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4900,12 +4900,12 @@
   ],
   "encoding": "cp932",
   "jp": "#換装地点",
-  "en": "",
+  "en": "#Re-arm Point",
   "max": 11,
   "box": "briefing",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4919,12 +4919,12 @@
   ],
   "encoding": "cp932",
   "jp": "自機：%s",
-  "en": "",
+  "en": "Own Unit: %s",
   "max": 11,
   "box": "briefing",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4938,12 +4938,12 @@
   ],
   "encoding": "cp932",
   "jp": "!%s：%s",
-  "en": "",
+  "en": "!%s: %s",
   "max": 7,
   "box": "briefing",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4957,12 +4957,12 @@
   ],
   "encoding": "cp932",
   "jp": "出撃しますか？",
-  "en": "",
+  "en": "Ready to sortie?",
   "max": 15,
   "box": "briefing",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4974,12 +4974,12 @@
   ],
   "encoding": "cp932",
   "jp": "選択",
-  "en": "",
+  "en": "Select",
   "max": 7,
   "box": "buttons",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4991,12 +4991,12 @@
   ],
   "encoding": "cp932",
   "jp": "決定",
-  "en": "",
+  "en": "Confirm",
   "max": 7,
   "box": "buttons",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5007,12 +5007,12 @@
   ],
   "encoding": "cp932",
   "jp": "戻る",
-  "en": "",
+  "en": "Back",
   "max": 7,
   "box": "buttons",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5023,12 +5023,12 @@
   ],
   "encoding": "cp932",
   "jp": "キャンセル",
-  "en": "",
+  "en": "Cancel",
   "max": 11,
   "box": "buttons",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5039,12 +5039,12 @@
   ],
   "encoding": "cp932",
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5055,12 +5055,12 @@
   ],
   "encoding": "cp932",
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5071,12 +5071,12 @@
   ],
   "encoding": "cp932",
   "jp": "選択",
-  "en": "",
+  "en": "Select",
   "max": 7,
   "box": "buttons",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5087,12 +5087,12 @@
   ],
   "encoding": "cp932",
   "jp": "決定",
-  "en": "",
+  "en": "Confirm",
   "max": 7,
   "box": "buttons",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5103,12 +5103,12 @@
   ],
   "encoding": "cp932",
   "jp": "廊下",
-  "en": "",
+  "en": "Corridor",
   "max": 7,
   "box": "interval",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5119,12 +5119,12 @@
   ],
   "encoding": "cp932",
   "jp": "医務室",
-  "en": "",
+  "en": "Infirmary",
   "max": 7,
   "box": "interval",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5135,12 +5135,12 @@
   ],
   "encoding": "cp932",
   "jp": "休憩室",
-  "en": "",
+  "en": "Lounge",
   "max": 7,
   "box": "interval",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5151,12 +5151,12 @@
   ],
   "encoding": "cp932",
   "jp": "トイレ",
-  "en": "",
+  "en": "Restroom",
   "max": 7,
   "box": "interval",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5167,12 +5167,12 @@
   ],
   "encoding": "cp932",
   "jp": "ひとり山",
-  "en": "",
+  "en": "Mt. Hitori",
   "max": 11,
   "box": "interval",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5183,12 +5183,12 @@
   ],
   "encoding": "cp932",
   "jp": "校庭",
-  "en": "",
+  "en": "Schoolyard",
   "max": 7,
   "box": "interval",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5199,12 +5199,12 @@
   ],
   "encoding": "cp932",
   "jp": "市街",
-  "en": "",
+  "en": "Town",
   "max": 7,
   "box": "interval",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5215,12 +5215,12 @@
   ],
   "encoding": "cp932",
   "jp": "要家道場",
-  "en": "",
+  "en": "Kaname Dojo",
   "max": 11,
   "box": "interval",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5231,12 +5231,12 @@
   ],
   "encoding": "cp932",
   "jp": "浜辺",
-  "en": "",
+  "en": "Beach",
   "max": 7,
   "box": "interval",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5247,12 +5247,12 @@
   ],
   "encoding": "cp932",
   "jp": "海岸",
-  "en": "",
+  "en": "Coast",
   "max": 7,
   "box": "interval",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5264,12 +5264,12 @@
   ],
   "encoding": "cp932",
   "jp": "ブルク",
-  "en": "",
+  "en": "Burg",
   "max": 7,
   "box": "interval",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5280,12 +5280,12 @@
   ],
   "encoding": "cp932",
   "jp": "機内",
-  "en": "",
+  "en": "On the Plane",
   "max": 7,
   "box": "interval",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5296,12 +5296,12 @@
   ],
   "encoding": "cp932",
   "jp": "シェルター",
-  "en": "",
+  "en": "Shelter",
   "max": 11,
   "box": "interval",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5312,12 +5312,12 @@
   ],
   "encoding": "cp932",
   "jp": "新国連基地Ａ",
-  "en": "",
+  "en": "Neo UN Base A",
   "max": 15,
   "box": "interval",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5328,12 +5328,12 @@
   ],
   "encoding": "cp932",
   "jp": "新国連基地Ｂ",
-  "en": "",
+  "en": "Neo UN Base B",
   "max": 15,
   "box": "interval",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5344,12 +5344,12 @@
   ],
   "encoding": "cp932",
   "jp": "システム",
-  "en": "",
+  "en": "System",
   "max": 11,
   "box": "interval",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5360,12 +5360,12 @@
   ],
   "encoding": "cp932",
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5376,12 +5376,12 @@
   ],
   "encoding": "cp932",
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5392,12 +5392,12 @@
   ],
   "encoding": "cp932",
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5408,12 +5408,12 @@
   ],
   "encoding": "cp932",
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5424,12 +5424,12 @@
   ],
   "encoding": "cp932",
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5440,12 +5440,12 @@
   ],
   "encoding": "cp932",
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5459,12 +5459,12 @@
   ],
   "encoding": "cp932",
   "jp": "不明",
-  "en": "",
+  "en": "Unknown",
   "max": 7,
   "box": "message",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5478,12 +5478,12 @@
   ],
   "encoding": "cp932",
   "jp": "スキル「%s」を習得した。",
-  "en": "",
+  "en": "Learned the skill \"%s\".",
   "max": 27,
   "box": "message",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5494,12 +5494,12 @@
   ],
   "encoding": "cp932",
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5510,12 +5510,12 @@
   ],
   "encoding": "cp932",
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5526,12 +5526,12 @@
   ],
   "encoding": "cp932",
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5542,12 +5542,12 @@
   ],
   "encoding": "cp932",
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5558,12 +5558,12 @@
   ],
   "encoding": "cp932",
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5574,12 +5574,12 @@
   ],
   "encoding": "cp932",
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5590,12 +5590,12 @@
   ],
   "encoding": "cp932",
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5606,12 +5606,12 @@
   ],
   "encoding": "cp932",
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5625,12 +5625,12 @@
   ],
   "encoding": "cp932",
   "jp": "タイプ",
-  "en": "",
+  "en": "Type",
   "max": 7,
   "box": "briefing",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5644,12 +5644,12 @@
   ],
   "encoding": "cp932",
   "jp": "攻撃力",
-  "en": "",
+  "en": "Attack",
   "max": 7,
   "box": "briefing",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5663,12 +5663,12 @@
   ],
   "encoding": "cp932",
   "jp": "装弾数",
-  "en": "",
+  "en": "Ammo",
   "max": 7,
   "box": "briefing",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5679,12 +5679,12 @@
   ],
   "encoding": "cp932",
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5695,12 +5695,12 @@
   ],
   "encoding": "cp932",
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5711,12 +5711,12 @@
   ],
   "encoding": "cp932",
   "jp": "テスト３",
-  "en": "",
+  "en": "Test 3",
   "max": 11,
   "box": "test",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5727,12 +5727,12 @@
   ],
   "encoding": "cp932",
   "jp": "テスト４",
-  "en": "",
+  "en": "Test 4",
   "max": 11,
   "box": "test",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5743,12 +5743,12 @@
   ],
   "encoding": "cp932",
   "jp": "テスト１",
-  "en": "",
+  "en": "Test 1",
   "max": 11,
   "box": "test",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5759,12 +5759,12 @@
   ],
   "encoding": "cp932",
   "jp": "テスト２",
-  "en": "",
+  "en": "Test 2",
   "max": 11,
   "box": "test",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5775,12 +5775,12 @@
   ],
   "encoding": "cp932",
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5791,12 +5791,12 @@
   ],
   "encoding": "cp932",
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5807,12 +5807,12 @@
   ],
   "encoding": "cp932",
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5823,12 +5823,12 @@
   ],
   "encoding": "cp932",
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5839,12 +5839,12 @@
   ],
   "encoding": "utf-8",
   "jp": "楽園 (ブリーフィング)",
-  "en": "",
+  "en": "Paradise (Briefing)",
   "max": 31,
   "box": "firmware",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5855,12 +5855,12 @@
   ],
   "encoding": "utf-8",
   "jp": "楽園 (インターバル)",
-  "en": "",
+  "en": "Paradise (Interval)",
   "max": 27,
   "box": "firmware",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5871,12 +5871,12 @@
   ],
   "encoding": "utf-8",
   "jp": "楽園 (ステージタイトル)",
-  "en": "",
+  "en": "Paradise (Stage Title)",
   "max": 35,
   "box": "firmware",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5887,12 +5887,12 @@
   ],
   "encoding": "utf-8",
   "jp": "戦場 (ブリーフィング)",
-  "en": "",
+  "en": "Battlefield (Briefing)",
   "max": 31,
   "box": "firmware",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5903,12 +5903,12 @@
   ],
   "encoding": "utf-8",
   "jp": "戦場 (インターバル)",
-  "en": "",
+  "en": "Battlefield (Interval)",
   "max": 27,
   "box": "firmware",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5919,12 +5919,12 @@
   ],
   "encoding": "utf-8",
   "jp": "戦場 (ステージタイトル)",
-  "en": "",
+  "en": "Battlefield (Stage Title)",
   "max": 35,
   "box": "firmware",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5935,12 +5935,12 @@
   ],
   "encoding": "utf-8",
   "jp": "リンドブルム (ブリーフィング)",
-  "en": "",
+  "en": "Lindwurm (Briefing)",
   "max": 43,
   "box": "firmware",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5951,12 +5951,12 @@
   ],
   "encoding": "utf-8",
   "jp": "リンドブルム (インターバル)",
-  "en": "",
+  "en": "Lindwurm (Interval)",
   "max": 39,
   "box": "firmware",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5967,12 +5967,12 @@
   ],
   "encoding": "utf-8",
   "jp": "リンドブルム (ステージタイトル)",
-  "en": "",
+  "en": "Lindwurm (Stage Title)",
   "max": 47,
   "box": "firmware",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5983,12 +5983,12 @@
   ],
   "encoding": "utf-8",
   "jp": "戦友 (ブリーフィング)",
-  "en": "",
+  "en": "Comrades (Briefing)",
   "max": 31,
   "box": "firmware",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5999,12 +5999,12 @@
   ],
   "encoding": "utf-8",
   "jp": "戦友 (インターバル)",
-  "en": "",
+  "en": "Comrades (Interval)",
   "max": 27,
   "box": "firmware",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6015,12 +6015,12 @@
   ],
   "encoding": "utf-8",
   "jp": "戦友 (ステージタイトル)",
-  "en": "",
+  "en": "Comrades (Stage Title)",
   "max": 35,
   "box": "firmware",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6031,12 +6031,12 @@
   ],
   "encoding": "utf-8",
   "jp": "新手 (ブリーフィング)",
-  "en": "",
+  "en": "New Foes (Briefing)",
   "max": 31,
   "box": "firmware",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6047,12 +6047,12 @@
   ],
   "encoding": "utf-8",
   "jp": "新手 (インターバル)",
-  "en": "",
+  "en": "New Foes (Interval)",
   "max": 27,
   "box": "firmware",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6063,12 +6063,12 @@
   ],
   "encoding": "utf-8",
   "jp": "新手 (ステージタイトル)",
-  "en": "",
+  "en": "New Foes (Stage Title)",
   "max": 35,
   "box": "firmware",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6079,12 +6079,12 @@
   ],
   "encoding": "utf-8",
   "jp": "出発 (ブリーフィング)",
-  "en": "",
+  "en": "Departure (Briefing)",
   "max": 31,
   "box": "firmware",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6095,12 +6095,12 @@
   ],
   "encoding": "utf-8",
   "jp": "出発 (インターバル)",
-  "en": "",
+  "en": "Departure (Interval)",
   "max": 27,
   "box": "firmware",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6111,12 +6111,12 @@
   ],
   "encoding": "utf-8",
   "jp": "出発 (ステージタイトル)",
-  "en": "",
+  "en": "Departure (Stage Title)",
   "max": 35,
   "box": "firmware",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6127,12 +6127,12 @@
   ],
   "encoding": "utf-8",
   "jp": "罠 (ブリーフィング)",
-  "en": "",
+  "en": "The Trap (Briefing)",
   "max": 27,
   "box": "firmware",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6143,12 +6143,12 @@
   ],
   "encoding": "utf-8",
   "jp": "罠 (インターバル)",
-  "en": "",
+  "en": "The Trap (Interval)",
   "max": 27,
   "box": "firmware",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6159,12 +6159,12 @@
   ],
   "encoding": "utf-8",
   "jp": "罠 (ステージタイトル)",
-  "en": "",
+  "en": "The Trap (Stage Title)",
   "max": 31,
   "box": "firmware",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6175,12 +6175,12 @@
   ],
   "encoding": "utf-8",
   "jp": "廃墟 (ブリーフィング)",
-  "en": "",
+  "en": "Ruins (Briefing)",
   "max": 31,
   "box": "firmware",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6191,12 +6191,12 @@
   ],
   "encoding": "utf-8",
   "jp": "廃墟 (インターバル)",
-  "en": "",
+  "en": "Ruins (Interval)",
   "max": 27,
   "box": "firmware",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6207,12 +6207,12 @@
   ],
   "encoding": "utf-8",
   "jp": "廃墟 (ステージタイトル)",
-  "en": "",
+  "en": "Ruins (Stage Title)",
   "max": 35,
   "box": "firmware",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6223,12 +6223,12 @@
   ],
   "encoding": "utf-8",
   "jp": "強襲 (ブリーフィング)",
-  "en": "",
+  "en": "Assault (Briefing)",
   "max": 31,
   "box": "firmware",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6240,12 +6240,12 @@
   ],
   "encoding": "utf-8",
   "jp": "強襲 (インターバル)",
-  "en": "",
+  "en": "Assault (Interval)",
   "max": 27,
   "box": "firmware",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6257,12 +6257,12 @@
   ],
   "encoding": "utf-8",
   "jp": "強襲 (ステージタイトル)",
-  "en": "",
+  "en": "Assault (Stage Title)",
   "max": 35,
   "box": "firmware",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6273,12 +6273,12 @@
   ],
   "encoding": "utf-8",
   "jp": "ザイン (ブリーフィング)",
-  "en": "",
+  "en": "Sein (Briefing)",
   "max": 35,
   "box": "firmware",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6289,12 +6289,12 @@
   ],
   "encoding": "utf-8",
   "jp": "ザイン (インターバル)",
-  "en": "",
+  "en": "Sein (Interval)",
   "max": 31,
   "box": "firmware",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6305,12 +6305,12 @@
   ],
   "encoding": "utf-8",
   "jp": "ザイン (ステージタイトル)",
-  "en": "",
+  "en": "Sein (Stage Title)",
   "max": 39,
   "box": "firmware",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6321,12 +6321,12 @@
   ],
   "encoding": "utf-8",
   "jp": "帰還 (ブリーフィング)",
-  "en": "",
+  "en": "The Return (Briefing)",
   "max": 31,
   "box": "firmware",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6337,12 +6337,12 @@
   ],
   "encoding": "utf-8",
   "jp": "帰還 (インターバル)",
-  "en": "",
+  "en": "The Return (Interval)",
   "max": 27,
   "box": "firmware",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6353,12 +6353,12 @@
   ],
   "encoding": "utf-8",
   "jp": "帰還 (ステージタイトル)",
-  "en": "",
+  "en": "The Return (Stage Title)",
   "max": 35,
   "box": "firmware",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6369,12 +6369,12 @@
   ],
   "encoding": "utf-8",
   "jp": "終焉 (ブリーフィング)",
-  "en": "",
+  "en": "The End (Briefing)",
   "max": 31,
   "box": "firmware",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6385,12 +6385,12 @@
   ],
   "encoding": "utf-8",
   "jp": "終焉 (インターバル)",
-  "en": "",
+  "en": "The End (Interval)",
   "max": 27,
   "box": "firmware",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6401,12 +6401,12 @@
   ],
   "encoding": "utf-8",
   "jp": "終焉 (ステージタイトル)",
-  "en": "",
+  "en": "The End (Stage Title)",
   "max": 35,
   "box": "firmware",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6417,12 +6417,12 @@
   ],
   "encoding": "utf-8",
   "jp": "故郷 (ブリーフィング)",
-  "en": "",
+  "en": "Homeland (Briefing)",
   "max": 31,
   "box": "firmware",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6433,12 +6433,12 @@
   ],
   "encoding": "utf-8",
   "jp": "故郷 (インターバル)",
-  "en": "",
+  "en": "Homeland (Interval)",
   "max": 27,
   "box": "firmware",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6449,12 +6449,12 @@
   ],
   "encoding": "utf-8",
   "jp": "故郷 (ステージタイトル)",
-  "en": "",
+  "en": "Homeland (Stage Title)",
   "max": 35,
   "box": "firmware",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6465,12 +6465,12 @@
   ],
   "encoding": "utf-8",
   "jp": "飛翔 (ブリーフィング)",
-  "en": "",
+  "en": "Soaring (Briefing)",
   "max": 31,
   "box": "firmware",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6481,12 +6481,12 @@
   ],
   "encoding": "utf-8",
   "jp": "飛翔 (インターバル)",
-  "en": "",
+  "en": "Soaring (Interval)",
   "max": 27,
   "box": "firmware",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6497,12 +6497,12 @@
   ],
   "encoding": "utf-8",
   "jp": "飛翔 (ステージタイトル)",
-  "en": "",
+  "en": "Soaring (Stage Title)",
   "max": 35,
   "box": "firmware",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6513,12 +6513,12 @@
   ],
   "encoding": "utf-8",
   "jp": "メモリースティック™が入っていません。セーブするには空き容量",
-  "en": "",
+  "en": "There is no Memory Stick™ inserted. To save, you need a Memory Stick™ with at least",
   "max": 91,
   "box": "firmware",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6529,12 +6529,12 @@
   ],
   "encoding": "utf-8",
   "jp": "KB以上のメモリースティック™が必要です。",
-  "en": "",
+  "en": "KB of free space.",
   "max": 59,
   "box": "firmware",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6545,12 +6545,12 @@
   ],
   "encoding": "utf-8",
   "jp": "メモリースティック™の空き容量が不足しています。セーブするには空き容量があと",
-  "en": "",
+  "en": "There is not enough free space on the Memory Stick™. To save, you need at least",
   "max": 115,
   "box": "firmware",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6561,12 +6561,12 @@
   ],
   "encoding": "utf-8",
   "jp": "KB以上必要です。",
-  "en": "",
+  "en": "KB more.",
   "max": 23,
   "box": "firmware",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6577,12 +6577,12 @@
   ],
   "encoding": "utf-8",
   "jp": "セーブが完了しました。",
-  "en": "",
+  "en": "Save completed.",
   "max": 35,
   "box": "firmware",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6593,12 +6593,12 @@
   ],
   "encoding": "utf-8",
   "jp": "蒼穹のファフナー",
-  "en": "",
+  "en": "Fafner in the Azure",
   "max": 27,
   "box": "firmware",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6609,12 +6609,12 @@
   ],
   "encoding": "utf-8",
   "jp": "セーブデータ",
-  "en": "",
+  "en": "Save Data",
   "max": 19,
   "box": "firmware",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6625,12 +6625,12 @@
   ],
   "encoding": "utf-8",
   "jp": "システムデータ",
-  "en": "",
+  "en": "System Data",
   "max": 23,
   "box": "firmware",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6641,12 +6641,12 @@
   ],
   "encoding": "utf-8",
   "jp": "詳細情報なし",
-  "en": "",
+  "en": "No Details",
   "max": 19,
   "box": "firmware",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6657,12 +6657,12 @@
   ],
   "encoding": "utf-8",
   "jp": "新規作成データ",
-  "en": "",
+  "en": "New Data",
   "max": 23,
   "box": "firmware",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6673,12 +6673,12 @@
   ],
   "encoding": "cp932",
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6689,12 +6689,12 @@
   ],
   "encoding": "cp932",
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6705,12 +6705,12 @@
   ],
   "encoding": "cp932",
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6721,12 +6721,12 @@
   ],
   "encoding": "cp932",
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6737,12 +6737,12 @@
   ],
   "encoding": "cp932",
   "jp": "音楽",
-  "en": "",
+  "en": "Music",
   "max": 7,
   "box": "system",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6753,12 +6753,12 @@
   ],
   "encoding": "cp932",
   "jp": "効果音",
-  "en": "",
+  "en": "Effects",
   "max": 7,
   "box": "system",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6769,12 +6769,12 @@
   ],
   "encoding": "cp932",
   "jp": "音声",
-  "en": "",
+  "en": "Voice",
   "max": 7,
   "box": "system",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6787,12 +6787,12 @@
   ],
   "encoding": "cp932",
   "jp": "選択",
-  "en": "",
+  "en": "Select",
   "max": 7,
   "box": "system",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6803,12 +6803,12 @@
   ],
   "encoding": "cp932",
   "jp": "調整",
-  "en": "",
+  "en": "Adjust",
   "max": 7,
   "box": "system",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6819,12 +6819,12 @@
   ],
   "encoding": "cp932",
   "jp": "音声テスト",
-  "en": "",
+  "en": "Voice Test",
   "max": 11,
   "box": "system",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6835,12 +6835,12 @@
   ],
   "encoding": "cp932",
   "jp": "セーブ",
-  "en": "",
+  "en": "Save",
   "max": 7,
   "box": "system",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6851,12 +6851,12 @@
   ],
   "encoding": "cp932",
   "jp": "ロード",
-  "en": "",
+  "en": "Load",
   "max": 7,
   "box": "system",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6872,12 +6872,12 @@
   ],
   "encoding": "cp932",
   "jp": "サウンド設定",
-  "en": "",
+  "en": "Sound Settings",
   "max": 15,
   "box": "system",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6889,12 +6889,12 @@
   ],
   "encoding": "cp932",
   "jp": "タイトルへ戻る",
-  "en": "",
+  "en": "Return to Title",
   "max": 15,
   "box": "system",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6905,12 +6905,12 @@
   ],
   "encoding": "cp932",
   "jp": "!セーブ",
-  "en": "",
+  "en": "!Save",
   "max": 7,
   "box": "system",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6921,12 +6921,12 @@
   ],
   "encoding": "cp932",
   "jp": "!ロード",
-  "en": "",
+  "en": "!Load",
   "max": 7,
   "box": "system",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6938,12 +6938,12 @@
   ],
   "encoding": "cp932",
   "jp": "終了",
-  "en": "",
+  "en": "Quit",
   "max": 7,
   "box": "system",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6955,12 +6955,12 @@
   ],
   "encoding": "cp932",
   "jp": "決定",
-  "en": "",
+  "en": "Confirm",
   "max": 7,
   "box": "system",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6972,12 +6972,12 @@
   ],
   "encoding": "cp932",
   "jp": "カメラ切り替え",
-  "en": "",
+  "en": "Change Camera",
   "max": 15,
   "box": "system",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6989,12 +6989,12 @@
   ],
   "encoding": "cp932",
   "jp": "リトライ",
-  "en": "",
+  "en": "Retry",
   "max": 11,
   "box": "system",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7005,12 +7005,12 @@
   ],
   "encoding": "cp932",
   "jp": "リプレイ中断",
-  "en": "",
+  "en": "Stop Replay",
   "max": 15,
   "box": "system",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7021,12 +7021,12 @@
   ],
   "encoding": "cp932",
   "jp": "ファフナー",
-  "en": "",
+  "en": "Fafner",
   "max": 11,
   "box": "bgm",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7037,12 +7037,12 @@
   ],
   "encoding": "cp932",
   "jp": "偽りの楽園",
-  "en": "",
+  "en": "False Paradise",
   "max": 11,
   "box": "bgm",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7053,12 +7053,12 @@
   ],
   "encoding": "cp932",
   "jp": "ナイトヘーレ開門",
-  "en": "",
+  "en": "Neidhohle, Open the Gates",
   "max": 19,
   "box": "bgm",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7069,12 +7069,12 @@
   ],
   "encoding": "cp932",
   "jp": "ブリーフィング",
-  "en": "",
+  "en": "Briefing",
   "max": 15,
   "box": "bgm",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7085,12 +7085,12 @@
   ],
   "encoding": "cp932",
   "jp": "あなたはそこにいますか",
-  "en": "",
+  "en": "Are You There?",
   "max": 23,
   "box": "bgm",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7101,12 +7101,12 @@
   ],
   "encoding": "cp932",
   "jp": "ＴＳＵＢＡＫＩ",
-  "en": "",
+  "en": "TSUBAKI",
   "max": 15,
   "box": "bgm",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7117,12 +7117,12 @@
   ],
   "encoding": "cp932",
   "jp": "真実",
-  "en": "",
+  "en": "The Truth",
   "max": 7,
   "box": "bgm",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7133,12 +7133,12 @@
   ],
   "encoding": "cp932",
   "jp": "同化危機",
-  "en": "",
+  "en": "Assimilation Crisis",
   "max": 11,
   "box": "bgm",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7149,12 +7149,12 @@
   ],
   "encoding": "cp932",
   "jp": "触れ合い",
-  "en": "",
+  "en": "Closeness",
   "max": 11,
   "box": "bgm",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7165,12 +7165,12 @@
   ],
   "encoding": "cp932",
   "jp": "Ｓｈａｎｇｒｉ－Ｌａ",
-  "en": "",
+  "en": "Shangri-La",
   "max": 23,
   "box": "bgm",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7181,12 +7181,12 @@
   ],
   "encoding": "cp932",
   "jp": "Ｓｅｐａｒａｔｉｏｎ",
-  "en": "",
+  "en": "Separation",
   "max": 23,
   "box": "bgm",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7197,12 +7197,12 @@
   ],
   "encoding": "cp932",
   "jp": "ページ送り",
-  "en": "",
+  "en": "Page",
   "max": 11,
   "box": "buttons",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7213,12 +7213,12 @@
   ],
   "encoding": "cp932",
   "jp": "拡大",
-  "en": "",
+  "en": "Zoom",
   "max": 7,
   "box": "buttons",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7229,12 +7229,12 @@
   ],
   "encoding": "cp932",
   "jp": "戻る",
-  "en": "",
+  "en": "Back",
   "max": 7,
   "box": "buttons",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7245,12 +7245,12 @@
   ],
   "encoding": "cp932",
   "jp": "ショコラを抱き上げる甲洋",
-  "en": "",
+  "en": "Koyo Picks Up Chocolat",
   "max": 27,
   "box": "album",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7261,12 +7261,12 @@
   ],
   "encoding": "cp932",
   "jp": "休憩室で眠る総士",
-  "en": "",
+  "en": "Soshi Asleep in the Lounge",
   "max": 19,
   "box": "album",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7277,12 +7277,12 @@
   ],
   "encoding": "cp932",
   "jp": "入浴中にいきり立つ剣司",
-  "en": "",
+  "en": "Kenji Riled Up in the Bath",
   "max": 23,
   "box": "album",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7293,12 +7293,12 @@
   ],
   "encoding": "cp932",
   "jp": "決意を固める衛",
-  "en": "",
+  "en": "Mamoru's Resolve",
   "max": 15,
   "box": "album",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7309,12 +7309,12 @@
   ],
   "encoding": "cp932",
   "jp": "再会を喜ぶ翔子",
-  "en": "",
+  "en": "Shoko Glad to Meet Again",
   "max": 15,
   "box": "album",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7325,12 +7325,12 @@
   ],
   "encoding": "cp932",
   "jp": "父を思い出して悲しむ咲良",
-  "en": "",
+  "en": "Sakura Mourns Her Father",
   "max": 27,
   "box": "album",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7341,12 +7341,12 @@
   ],
   "encoding": "cp932",
   "jp": "一騎に抱きしめられる真矢",
-  "en": "",
+  "en": "Maya in Kazuki's Arms",
   "max": 27,
   "box": "album",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7357,12 +7357,12 @@
   ],
   "encoding": "cp932",
   "jp": "エンディング・総士",
-  "en": "",
+  "en": "Ending: Soshi",
   "max": 19,
   "box": "album",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7373,12 +7373,12 @@
   ],
   "encoding": "cp932",
   "jp": "エンディング・真矢",
-  "en": "",
+  "en": "Ending: Maya",
   "max": 19,
   "box": "album",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7389,12 +7389,12 @@
   ],
   "encoding": "cp932",
   "jp": "エンディング・翔子",
-  "en": "",
+  "en": "Ending: Shoko",
   "max": 19,
   "box": "album",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7405,12 +7405,12 @@
   ],
   "encoding": "cp932",
   "jp": "エンディング・咲良",
-  "en": "",
+  "en": "Ending: Sakura",
   "max": 19,
   "box": "album",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7421,12 +7421,12 @@
   ],
   "encoding": "cp932",
   "jp": "エンディング・カノン",
-  "en": "",
+  "en": "Ending: Canon",
   "max": 23,
   "box": "album",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7437,12 +7437,12 @@
   ],
   "encoding": "cp932",
   "jp": "エンディング・史彦",
-  "en": "",
+  "en": "Ending: Fumihiko",
   "max": 19,
   "box": "album",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7453,12 +7453,12 @@
   ],
   "encoding": "cp932",
   "jp": "リザルト・一騎",
-  "en": "",
+  "en": "Result: Kazuki",
   "max": 15,
   "box": "album",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7469,12 +7469,12 @@
   ],
   "encoding": "cp932",
   "jp": "リザルト・真矢",
-  "en": "",
+  "en": "Result: Maya",
   "max": 15,
   "box": "album",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7485,12 +7485,12 @@
   ],
   "encoding": "cp932",
   "jp": "リザルト・翔子",
-  "en": "",
+  "en": "Result: Shoko",
   "max": 15,
   "box": "album",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7501,12 +7501,12 @@
   ],
   "encoding": "cp932",
   "jp": "リザルト・甲洋",
-  "en": "",
+  "en": "Result: Koyo",
   "max": 15,
   "box": "album",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7517,12 +7517,12 @@
   ],
   "encoding": "cp932",
   "jp": "リザルト・咲良",
-  "en": "",
+  "en": "Result: Sakura",
   "max": 15,
   "box": "album",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7533,12 +7533,12 @@
   ],
   "encoding": "cp932",
   "jp": "リザルト・剣司",
-  "en": "",
+  "en": "Result: Kenji",
   "max": 15,
   "box": "album",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7549,12 +7549,12 @@
   ],
   "encoding": "cp932",
   "jp": "リザルト・衛",
-  "en": "",
+  "en": "Result: Mamoru",
   "max": 15,
   "box": "album",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7565,12 +7565,12 @@
   ],
   "encoding": "cp932",
   "jp": "リザルト・道生",
-  "en": "",
+  "en": "Result: Michio",
   "max": 15,
   "box": "album",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7581,12 +7581,12 @@
   ],
   "encoding": "cp932",
   "jp": "リザルト・カノン",
-  "en": "",
+  "en": "Result: Canon",
   "max": 19,
   "box": "album",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7597,12 +7597,12 @@
   ],
   "encoding": "cp932",
   "jp": "リザルト・総士",
-  "en": "",
+  "en": "Result: Soshi",
   "max": 15,
   "box": "album",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7613,12 +7613,12 @@
   ],
   "encoding": "cp932",
   "jp": "オープニングムービー",
-  "en": "",
+  "en": "Opening Movie",
   "max": 23,
   "box": "album",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7629,12 +7629,12 @@
   ],
   "encoding": "cp932",
   "jp": "エンディングムービーＡ",
-  "en": "",
+  "en": "Ending Movie A",
   "max": 23,
   "box": "album",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7645,12 +7645,12 @@
   ],
   "encoding": "cp932",
   "jp": "エンディングムービーＢ",
-  "en": "",
+  "en": "Ending Movie B",
   "max": 23,
   "box": "album",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7661,12 +7661,12 @@
   ],
   "encoding": "cp932",
   "jp": "次へ進む",
-  "en": "",
+  "en": "Next",
   "max": 11,
   "box": "system",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7677,12 +7677,12 @@
   ],
   "encoding": "cp932",
   "jp": "システム",
-  "en": "",
+  "en": "System",
   "max": 11,
   "box": "system",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7700,12 +7700,12 @@
   ],
   "encoding": "cp932",
   "jp": "小",
-  "en": "",
+  "en": "Low",
   "max": 3,
   "box": "system",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7723,12 +7723,12 @@
   ],
   "encoding": "cp932",
   "jp": "大",
-  "en": "",
+  "en": "High",
   "max": 3,
   "box": "system",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7746,12 +7746,12 @@
   ],
   "encoding": "cp932",
   "jp": "終了しますか？",
-  "en": "",
+  "en": "Quit the game?",
   "max": 15,
   "box": "system",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7769,12 +7769,12 @@
   ],
   "encoding": "cp932",
   "jp": "タイトルへ戻りますか？",
-  "en": "",
+  "en": "Return to the title?",
   "max": 23,
   "box": "system",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7788,12 +7788,12 @@
   ],
   "encoding": "cp932",
   "jp": "初めからやり直しますか？",
-  "en": "",
+  "en": "Start over?",
   "max": 27,
   "box": "system",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7807,12 +7807,12 @@
   ],
   "encoding": "cp932",
   "jp": "リプレイを中断しますか？",
-  "en": "",
+  "en": "Stop the replay?",
   "max": 27,
   "box": "system",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7826,12 +7826,12 @@
   ],
   "encoding": "cp932",
   "jp": "ゲームをクリアした情報を、{br}システムデータに保存します。{br}よろしいですか？",
-  "en": "",
+  "en": "Save the game clear record to the system data?",
   "max": 75,
   "box": "message",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7842,12 +7842,12 @@
   ],
   "encoding": "cp932",
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7858,12 +7858,12 @@
   ],
   "encoding": "cp932",
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7874,12 +7874,12 @@
   ],
   "encoding": "cp932",
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7890,12 +7890,12 @@
   ],
   "encoding": "cp932",
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7906,12 +7906,12 @@
   ],
   "encoding": "cp932",
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7922,12 +7922,12 @@
   ],
   "encoding": "cp932",
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "max": 7,
   "box": "choice",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7941,12 +7941,12 @@
   ],
   "encoding": "cp932",
   "jp": "装備解除",
-  "en": "",
+  "en": "Unequip",
   "max": 11,
   "box": "briefing",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7960,12 +7960,12 @@
   ],
   "encoding": "cp932",
   "jp": "未選択",
-  "en": "",
+  "en": "None",
   "max": 7,
   "box": "briefing",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7983,12 +7983,12 @@
   ],
   "encoding": "cp932",
   "jp": "ゲームのデータを{br}削除しますか？",
-  "en": "",
+  "en": "Delete the game data?",
   "max": 31,
   "box": "message",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8002,12 +8002,12 @@
   ],
   "encoding": "cp932",
   "jp": "システムデータを{br}セーブ中です。{br}メモリースティック＠を{br}抜かないでください。",
-  "en": "",
+  "en": "Saving system data. Do not remove the Memory Stick＠.",
   "max": 75,
   "box": "message",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8029,12 +8029,12 @@
   ],
   "encoding": "cp932",
   "jp": "システムデータを{br}ロード中です。{br}メモリースティック＠を{br}抜かないでください。",
-  "en": "",
+  "en": "Loading system data. Do not remove the Memory Stick＠.",
   "max": 75,
   "box": "message",
   "speaker": "",
   "voice": "",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

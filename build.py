@@ -109,8 +109,10 @@ if __name__ == "__main__":
     parser.add_argument("--marker", action="store_true", help="stress text with stable IDs")
     parser.add_argument("--out", type=Path, default=OUT)
     args = parser.parse_args()
-    changes = {}
     if args.marker:
         import marker
         changes = marker.replacements()
+    else:
+        import english
+        changes = english.replacements()
     print("built", build(args.out, replacements=changes))

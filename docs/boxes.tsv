@@ -22,7 +22,7 @@ weapon_special	none	24	weapon_switch.png	1	Centered weapon switch notification, 
 command	none	6	command.png	1	40px command stride, 6px advance
 battle_notice	none	46	battle_notice.png	1	Centered at 240 with 7px advance, includes weapon names
 map_keys	none	14	briefing_intel.png	1	Right zoom prompt, use 12 for left rotation
-stat	none	9	briefing_equip_list.png	1	Left labels at 8px
+stat	none	10	briefing_equip_list.png	1	Left labels at 8px, 10 cells end 33px before a three-digit value
 slot	none	7	briefing_equip_list.png	1	Body part before equipment name
 briefing	none	14	briefing.png	1	Expands by longest label, leave room for submenus
 separator	none	2	briefing_intel.png	1	Structural colon and blank, fixed punctuation
