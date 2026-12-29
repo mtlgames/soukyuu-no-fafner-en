@@ -7,7 +7,7 @@ Short lines. Contractions for everyone except where noted. A battle line must re
 | Who | JP markers | English devices |
 |---|---|---|
 | Kazuki | 俺, trails off, ああ。/ …そうか | Few words, plain, "Yeah.", "...I see." Sentences that stop early. Polite ("sir", "ma'am", full forms) to adults. Yells raw in battle. |
-| Soshi | 僕, clipped 〜しろ / 〜だ, 以上だ | Precise, cool, complete sentences, commands without "please". "That is all." Dry wit. Warm only to Kazuki, then contractions and softer rhythm. To his elders: "sir". |
+| Soshi | 僕, clipped 〜しろ / 〜だ, 以上だ | Precise, cool, complete sentences, commands without "please", also to Michio ("Hino-san, stand by.": the name carries the 下さい); only urgent requests to the adult staff keep it. "That is all." Dry wit. Warm only to Kazuki, then contractions and softer rhythm. To his elders: "sir". |
 | Maya | 〜だよね, 〜かな, がんばろっ | Bright, chatty, "y'know?", "okay?", laughs things off. Quietly direct when serious. |
 | Shoko | 〜の, ごめんね, stammer | Soft, hesitant "I... um...", apologises, says "Kazuki-kun" often. Savage and rough when altered. |
 | Koyo | 〜だろ, 〜なあ, で、でもさ | Friendly regular guy, nervous "Uh, well...", "I mean...". Lost and dazed when altered. |

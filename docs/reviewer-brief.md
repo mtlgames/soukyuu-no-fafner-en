@@ -20,6 +20,8 @@ translation quality. Return the report as your final message; the controller sav
 - Speaker "?" or a generic code: judge the speaker from the words and `docs/notes/`.
 - Already ruled, don't report: `s07_11ac` (the island "may have been built" by the project: Soshi doesn't know, `s07_12fb`)
   and `s09_111b` ("almost" out of fuel: `s09_11fd` has just enough left).
+- `[open finding: ...]` under a line is an earlier review's finding on the same English: judge it yourself. Report it
+  again if it holds; if it doesn't, leave the line out of the issues and say why in the assessment.
 - Report only real problems. A line that is right but could be phrased otherwise is not an issue, not even Minor.
 
 ## Judge
@@ -41,6 +43,7 @@ translation quality. Return the report as your final message; the controller sav
 #### Critical (meaning reversed, broken placeholder grammar, wrong speaker)
 #### Important (clear mistranslation, glossary inconsistency, abbreviation, a character's voice flattened: quirk, register or emotional beat lost, joke dead)
 #### Minor (style - these are deferred to one polish pass)
-Each: `id - JP gist - problem - suggested EN`.
+Each: `- id - JP gist - problem - suggested EN`, naming every id it applies to in full, never a range (the check reads
+them); "None." for an empty section.
 ### Assessment
 Approved | Needs fixes - one sentence why.

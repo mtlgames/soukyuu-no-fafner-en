@@ -43,12 +43,19 @@ def ask(brief, source, report):
 def batch(job):
     name, batches = job.split("=")
     report = ROOT / f"work/review/{name}.md"
-    report.unlink(missing_ok=True)  # never leave an old report beside new pairs
+    if report.exists():  # its findings count until a later report clears them
+        print(f"{report} exists: pick a new name")
+        return 1
     r = python("tools/batches.py", "pairs", *batches.split(","), "--out", f"work/review/{name}.txt")
     if r.returncode:
         print(r.stdout + r.stderr)
         return 1
-    return ask("docs/reviewer-brief.md", f"work/review/{name}.txt", report.relative_to(ROOT).as_posix())
+    if ask("docs/reviewer-brief.md", f"work/review/{name}.txt", report.relative_to(ROOT).as_posix()):
+        report.unlink(missing_ok=True)
+        return 1
+    with report.open("a", encoding="utf-8", newline="\n") as f:  # orders the reports: batches.reviews
+        f.write(f"\n\nReviewed at {time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())}\n")
+    return 0
 
 
 def story(chapter):

@@ -42,15 +42,64 @@ def test_equipment_line_fits_its_buffer(entries):
     assert len("#: ") + longest["slot"] + longest["weapon"] <= 31
 
 
-def test_coverage_needs_a_report_on_the_present_text(entries, tmp_path):
+APPROVED = "### Issues\n#### Critical\nNone.\n#### Important\nNone.\n#### Minor\nNone.\n### Assessment\n**Approved**\n"
+
+
+def needs_fixes(item):
+    return APPROVED.replace("#### Important\nNone.", f"#### Important\n{item}").replace("Approved", "Needs fixes")
+
+
+@pytest.fixture
+def line(entries, tmp_path):
+    """(id, review(name, English, report or None), status() -> (unread, open finding)) of one line."""
     key, e = next((k, e) for k, e in entries.items() if k.startswith("eboot_") and e["en"])
-    pairs = tmp_path / "x.txt.hashes"
-    pairs.write_text(f"{key}\t{batches.digest(e['en'])}\n", "utf-8")
-    assert key in batches.unreviewed(tmp_path)  # sent, no report yet
-    (tmp_path / "x.md").write_text("### Assessment\nApproved\n", "utf-8")
-    assert key not in batches.unreviewed(tmp_path)
-    pairs.write_text(f"{key}\t{batches.digest(e['en'] + '!')}\n", "utf-8")
-    assert key in batches.unreviewed(tmp_path)  # edited since
+
+    def review(name, en, report):
+        (tmp_path / f"{name}.txt.hashes").write_text(f"{key}\t{batches.digest(en)}\n", "utf-8")
+        if report:
+            (tmp_path / f"{name}.md").write_text(report, "utf-8")
+
+    def status():
+        left, opened = batches.unreviewed(tmp_path)
+        return key in left, key in opened
+    return key, e["en"], review, status
+
+
+def test_coverage_needs_a_report_on_the_present_text(line):
+    key, en, review, status = line
+    review("x", en, None)
+    assert status() == (True, False)  # sent, no report yet
+    review("x", en, APPROVED)
+    assert status() == (False, False)
+    review("x", en + "!", None)
+    assert status() == (True, False)  # edited since
+
+
+def test_finding_stays_open_until_a_later_review_clears_it(line):
+    key, en, review, status = line
+    finding = needs_fixes(f"- `{key}` - wrong\n  - `Right.`") + "\nReviewed at 2026-01-02T00:00:00Z\n"
+    review("b", en, finding)
+    assert status() == (False, True)
+    review("c", en, APPROVED + "\nReviewed at 2026-01-01T00:00:00Z\n")
+    assert status() == (False, True)  # an older approval doesn't clear it
+    review("a", en, APPROVED + "\nReviewed at 2026-01-03T00:00:00Z\n")
+    assert status() == (False, False)
+
+
+def test_finding_on_replaced_text_does_not_block(line):
+    key, en, review, status = line
+    review("a", en + "!", needs_fixes(f"- {key} - wrong"))
+    assert status() == (True, False)  # corrected, the new text not read yet
+    review("b", en, APPROVED)
+    assert status() == (False, False)
+
+
+@pytest.mark.parametrize("report", [needs_fixes("None."), needs_fixes("- s99_dead - wrong"), needs_fixes("All is lost."),
+                                    APPROVED.split("### Assessment")[0]])
+def test_unusable_report_does_not_count(line, report):
+    key, en, review, status = line
+    review("a", en, report)
+    assert status() == (True, False)
 
 
 def test_stage_code_is_refused(entries):

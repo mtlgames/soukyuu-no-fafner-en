@@ -16,9 +16,8 @@ Read-only: no edits, no git, no subagents. Return the report as your final messa
 - The label after the speaker is the event that plays the line (HP_SIEVEN_30 = Maya's machine badly hit).
   RESULT_GOOD / NORMAL / BAD are alternatives; INTERVAL_<name> talks and battle events stand alone, in any order.
 - Speaker "?" or a generic code: judge the speaker from the words and `docs/notes/`.
-- Already ruled, don't report: Soshi says "please" to Michio (Hino-san) because the Japanese has 下さい; the Festum's
-  question is always "Are you there?" whole; numbers of dots; short radio wording that
-  keeps the meaning; identical battle lines repeated across friends and stages.
+- Already ruled, don't report: the Festum's question is always "Are you there?" whole; numbers of dots; short radio
+  wording that keeps the meaning; identical battle lines repeated across friends and stages.
 - Report only real problems. A line that is right but could be phrased otherwise is not an issue, not even Minor.
 
 ## Judge, across the whole chapter

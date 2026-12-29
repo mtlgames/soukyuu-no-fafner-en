@@ -8,7 +8,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   Phase 6: all 8,120 entries in `script/` have English (`batches.py lint`: 0 problems). Codex read every line as it stands
   now, menus included (`batches.py coverage`, reports in `work/review/`), and every chapter in story order: all 15 `ok` in
   its own words (`work/qa/story/`). All findings fixed, except the waived Minors in `docs/polish.md`. After any text edit run
-  `tools/review.py batch NAME=todo` and `tools/review.py story`, or the phase 6 check fails. Repeated battle barks share one
+  `tools/review.py batch NAME=todo` (a new NAME each time) and `tools/review.py story`, or the phase 6 check fails. It also
+  fails while a Critical or Important batch finding is open: change the line, or have `NAME=todo` judge it again. A
+  finding can't be waived in a doc. Repeated battle barks share one
   translation (`batches.py` twins). English is stored without line breaks: `tools/layout.py` wraps it, for the check and for
   the build. Equipment slots have their full names (Right Hand): the longest pair, 31 letters, fits in both panels in game.
   60 textures redrawn (`tools/gfx.py`, `gfx/out/`), checked against `gfx/survey.tsv`; what stays Japanese and why:

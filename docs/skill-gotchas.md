@@ -15,6 +15,7 @@ One line each: the reference file it belongs in, then the fact.
 - translation.md: a line fixed after its batch review is unreviewed text. Compare the reviewed hashes with the script (`batches.py coverage` here): 440 stage lines had changed, five of them with an Important problem.
 - translation.md: `split` and the batch review can miss a whole bank (482 menu lines here); check coverage by ID, not by batch count. Never turn an `issue` into `fixed` from a diff.
 - translation.md: a per-line reviewer without the chapter can undo a deliberate hedge ("almost out of fuel"). Run the story pass after its fixes and list such rulings in the reviewer brief.
+- translation.md: coverage ("a report read this line") isn't clearance: nine Important lines were waived in polish.md and hidden from the next reviewer in the brief, and the check passed. Hold each finding by ID and text digest until the text changes or a later report reads it and drops it (`batches.py reviews` here).
 - graphics.md: a gate that walks the output folder passes when the folder is empty. Check against a survey list kept apart from the generator.
 - graphics.md: thresholded outline fonts are ragged at 8-9 px. Tiny5 (OFL) at its native 8 px stays legible.
 - emulator-qa.md: a warp run with no output for minutes may be queued: other projects hold the emulator slots. Check the load, then set EMU_SLOTS for your own run.

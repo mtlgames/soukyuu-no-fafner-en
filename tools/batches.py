@@ -16,7 +16,8 @@
                                                           --lang2 also lists each entry's FIELD (the existing translation)
                                                           instead of bNNN: a script file's name (eboot), or todo for the
                                                           lines coverage lists
-    python -X utf8 tools/batches.py coverage              lines whose present English no pairs file with a report holds
+    python -X utf8 tools/batches.py coverage              lines whose present English no report has read, or has a
+                                                          Critical or Important finding no later report cleared
     python -X utf8 tools/batches.py chapters [--synopsis docs/synopsis.md] [--out work/qa/story/chapters]
                                                           one story-pass file per chapter, in story order
     python -X utf8 tools/batches.py fit "text" [--box GROUP | --id ID]   width per line against that box's limit;
@@ -479,26 +480,67 @@ def reviewed(name):
     return f"work/review/{max(hits, key=len)}.txt" if hits else None
 
 
-def unreviewed(folder=None):
-    """Lines whose current English is in no pairs file that has a report beside it, not even as a twin's."""
-    read = set()
+def flagged(report, ids):
+    """{id: finding} of a report's Critical and Important sections; None for a report that can't be trusted: no
+    assessment, one that is neither Approved nor explained by a finding, or a finding that names none of ids."""
+    parts = re.split(r"^#+ *(\w+).*\n", report, flags=re.M)
+    sections = dict(zip(parts[1::2], parts[2::2]))
+    out = {}
+    for name in ("Critical", "Important"):
+        body = sections.get(name, "").strip()
+        if re.fullmatch(r"\W*(none\W*)?", body, re.I):
+            continue
+        for item in re.split(r"^(?:[-*]|\d+\.) +", body, flags=re.M):  # an indented suggestion stays with its finding
+            # shortcut: a context line named beside a reviewed one isn't held (its English isn't in ids): store context
+            # digests too if a finding ever names one that is no twin of the reviewed line
+            named = [i for i in re.findall(r"\w+(?:[:@]\w+)*", item) if i in ids]
+            if item.strip() and not named:
+                return None
+            out.update((i, " ".join(item.split())) for i in named)
+    verdict = sections.get("Assessment", "")
+    return out if out or re.match(r"\W*Approved\b", verdict) else None
+
+
+def reviews(folder=None):
+    """(lines read, {line: open finding}), a line being (twin key, digest of its English): a finding stays open on that
+    text until a later report reads the same text and doesn't repeat it. Order: review.py's stamp, unstamped first."""
+    key = {entry_key(e): twin_key(e) for _, _, entries in docs() for e in entries}
+    stamped = []
     for path in (folder or ROOT / "work/review").glob("*.txt.hashes"):
         report = path.with_name(path.name.replace(".txt.hashes", ".md"))
-        if report.exists() and "Assessment" in report.read_text("utf-8"):
-            read |= {tuple(r) for r in read_tsv(path)}
-    every = [e for _, _, entries in docs() for e in entries if e.get("jp")]
-    done = {(twin_key(e), e["en"]) for e in every if (entry_key(e), digest(e["en"])) in read}
-    return [entry_key(e) for e in every if (twin_key(e), e["en"]) not in done]
+        if report.exists():
+            text = report.read_text("utf-8")
+            stamp = re.search(r"^Reviewed at (\S+)$", text, re.M)
+            stamped.append((stamp[1] if stamp else "", path.name, dict(read_tsv(path)), text))
+    read, opened = set(), {}
+    for _, name, rows, text in sorted(stamped, key=lambda r: r[:2]):
+        found = flagged(text, rows)
+        if found is None:
+            print(f"{name.removesuffix('.txt.hashes')}.md: no usable assessment, not counted")
+            continue
+        seen = {(key[i], d) for i, d in rows.items() if i in key}
+        read |= seen
+        opened = {k: v for k, v in opened.items() if k not in seen}
+        opened.update(((key[i], rows[i]), text) for i, text in found.items() if i in key)
+    return read, opened
+
+
+def unreviewed(folder=None):
+    """(lines whose present English no report has read, {line: finding still open on its present English})."""
+    read, opened = reviews(folder)
+    now = {entry_key(e): (twin_key(e), digest(e["en"])) for _, _, entries in docs() for e in entries if e.get("jp")}
+    return [i for i, k in now.items() if k not in read], {i: opened[k] for i, k in now.items() if k in opened}
 
 
 def pairs(names, out, lang2=None):
     """Reviewer pairs file: `>> id | JP` / EN for each batch entry, neighbours within 2 lines as context.
     EN is the batch output until the script holds something newer: after a merge and fixes the output is old text."""
     want, new = set(), {}
+    left, opened = unreviewed()
     banks = {path.stem: {entry_key(e) for e in entries if e.get("jp")} for path, _, entries in docs()}
     for b in names:
         if b == "todo" or b in banks:
-            want |= set(unreviewed()) if b == "todo" else banks[b]
+            want |= {*left, *opened} if b == "todo" else banks[b]
             continue
         want |= {r[0] for r in read_tsv(TL / f"{b}.tsv")}
         made = max((f.stat().st_mtime for f in TL.glob(f"{b}.out.*")), default=0)
@@ -520,6 +562,8 @@ def pairs(names, out, lang2=None):
             who = f"{SPEAKERS.get(e['speaker'], e['speaker'])} | {label}"
             text.append(f"{'>>' if k in want else '  '} {k} | {who} | {e['jp'].replace('{br}', ' / ')}")
             text.append(f"   {english[k]}")
+            if k in want and k in opened:
+                text.append(f"   [open finding: {opened[k]}]")
             if lang2:
                 text.append(f"   [{lang2}] {e.get(lang2, '')}")
     text.append(f"## END - {len(want)} entries")  # reviewers stop after one Read pass; this tells them they did
@@ -615,9 +659,10 @@ def main(argv):
     if cmd == "terms":
         return terms()
     if cmd == "coverage":
-        left = unreviewed()
-        print("\n".join(left) + f"\n{len(left)} lines unreviewed" if left else "every line was reviewed as it stands")
-        return bool(left)
+        left, opened = unreviewed()
+        print("\n".join([*left, *(f"{i}: open finding: {text}" for i, text in opened.items())]))
+        print(f"{len(left)} lines unreviewed, {len(opened)} with an open Critical or Important finding")
+        return bool(left or opened)
     if cmd == "fit":
         box, key = opt(args, "--box"), opt(args, "--id")
         return fit(" ".join(args), box, key)
