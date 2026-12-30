@@ -78,7 +78,12 @@ layouts. Portrait command 0x17 with layout 8 or 9 puts text below the portrait (
 puts it beside the face (24×3). `marker.battle_groups` uses the preceding actor and source line shape to
 infer the layout across continuations. Recheck event branches during the English tour. Opcode 0x0E
 uses a separate 38×3 overlay. The intel panel now advances 12px vertically so all twelve skill names
-stay above the footer. Its enemy heading uses 7px per letter.
+stay above the footer. Its enemy heading uses 7px per letter. Gear rows: names at 5px, colon and type moved
+left (`insert.PANEL`), so 18-letter names and "Special" fit.
+
+**Fixed-size string copies.** Some code copies a string with as many loads as the Japanese needed, so longer
+English was cut off without a NUL: weapon type (0x44ce8, 5 bytes), "#Re-arm Point" (0x47a7c, 10), "Unknown"
+(0x56214, 5). `insert.COPY` turns each into a copy up to the NUL. A new truncated label: look for this first.
 
 ## Reproduce phase 5
 

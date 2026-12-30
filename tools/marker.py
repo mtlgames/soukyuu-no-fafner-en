@@ -23,7 +23,7 @@ def fill(label, width):
 STRESS = {
     0x00e: 18, 0x00b: 14, 0x011: 10, 0x028: 18, 0x029: (22, 5),
     0x04d: 26, 0x04e: 20, 0x066: 14, 0x06a: 32, 0x080: 14,
-    0x09e: 18, 0x09f: (16, 6), 0x0a0: 20, 0x0a8: 16, 0x0c6: 16,
+    0x09e: 18, 0x09f: (16, 6), 0x0a0: 18, 0x0a8: 18, 0x0c6: 18,
     0x0d8: 20, 0x0f9: 12, 0x0fa: 14, 0x0fc: 9, 0x100: 7, 0x107: 14,
     0x110: 5, 0x118: 6, 0x119: 8, 0x126: 24, 0x12d: 12, 0x12f: 14,
     0x14d: 8, 0x156: 20, 0x17a: 24, 0x18b: 30, 0x194: 7, 0x197: 8,
@@ -154,6 +154,18 @@ def group(row, idx):
     return box
 
 
+def fields(row, idx):
+    """Further boxes that draw the same executable string; lint and the marker build share this."""
+    out = []
+    if group(row, idx) in ("weapon", "weapon_special") and idx <= 0xc7:
+        out.append("weapon_intel")
+    if group(row, idx) == "weapon":
+        out.append("weapon_unlock")
+    if 0x10f <= idx <= 0x112:
+        out.append("type_intel")
+    return out
+
+
 def visible(text, idx):
     """Expand printf arguments to the longest drawn inputs in cells."""
     args = {0xe7: (16,), 0xe8: (16,), 0xe9: (16, 16), 0x115: (6,),
@@ -188,15 +200,11 @@ def replacements():
                 text, jp = visible(text, idx), visible(jp, idx)
             groups = [group(row, idx)]
             if bank == "eboot":
-                if idx in (0xa8, 0xc6):
-                    groups.append("weapon_intel")
-                if idx == 0x9e:
-                    groups.append("weapon_unlock")
-                if 0x10f <= idx <= 0x112:
-                    groups.append("type_intel")
+                groups += fields(row, idx)
             for n, field in enumerate(groups):
                 key = row["id"] + (f"#{n+1}" if n else "")
-                lines.append("\t".join([key, field, jp, text.replace("\n", r"\n")]))
+                # boxes.py measures the JP against the box it was measured in, its first field only
+                lines.append("\t".join([key, field, "" if n else jp, text.replace("\n", r"\n")]))
         if bank == "param":
             files["/PSP_GAME/PARAM.SFO"] = sfo.set_str(data, "TITLE", values[0x158])
         elif bank == "eboot":

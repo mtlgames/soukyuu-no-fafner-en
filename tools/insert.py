@@ -58,6 +58,34 @@ def stage(data, values):
     return bytes(out)
 
 
+# (instruction, old, new) 16-bit immediates of the list layouts.
+PANEL = ((0x4582c, 16, 12), (0x457cc, 13, 12), (0x45d54, 16, 14), (0x45da0, 16, 14),
+         # Intel gear rows: 18-letter names at 5px, then colon and type moved left so "Special" (42px) fits
+         (0x4561c, 12, 10), (0x4564c, 115, 111), (0x456a0, 127, 117),
+         (0x45b10, 142, 138), (0x45b60, 156, 144))  # the same columns on the second panel
+
+
+# The game copies some strings with a fixed number of loads, sized for the Japanese: English was cut off and left
+# unterminated. {instruction: (original word, new word)}; each block becomes a copy up to the NUL.
+COPY = {
+    # weapon type (0x44c94), 5 bytes: copy v0 -> a0, then jr ra
+    **dict(zip(range(0x44ce8, 0x44d14, 4), zip(
+        (0x80430000, 0x80450001, 0x80460002, 0x80470003, 0xa0830000, 0xa0850001, 0xa0860002, 0xa0870003,
+         0x80430004, 0x03e00008, 0xa0830004),
+        (0x90430000, 0x24420001, 0xa0830000, 0x1460fffc, 0x24840001, 0x03e00008, 0, 0, 0, 0, 0)))),
+    # "#Re-arm Point", 10 bytes: always take the aligned branch, which now copies a0 -> v1
+    0x47a2c: (0x10400013, 0x10000013),
+    **dict(zip(range(0x47a80, 0x47a98, 4), zip(
+        (0x8c860000, 0x8c870004, 0x84820008, 0xac660000, 0xac670004, 0xa4620008),
+        (0x90820000, 0x24840001, 0xa0620000, 0x1440fffc, 0x24630001, 0)))),
+    # "Unknown", 5 bytes: copy v0 -> s1 through a0
+    **dict(zip(range(0x56214, 0x5623c, 4), zip(
+        (0x80430000, 0x80440001, 0x80450002, 0x80460003, 0xa2230000, 0xa2240001, 0xa2250002, 0xa2260003,
+         0x80430004, 0xa2230004),
+        (0x02202021, 0x90430000, 0x24420001, 0xa0830000, 0x1460fffc, 0x24840001, 0, 0, 0, 0)))),
+}
+
+
 def executable(elf, values):
     out = bytearray(elf)
     assert elf[0xb9688 + 8026:0xb9688 + 8028] == "〆".encode("cp932")
@@ -71,8 +99,10 @@ def executable(elf, values):
         struct.pack_into("<I", out, pos, 0x24070000 + width)
     # Fit all 12 skill rows above the button legend. Measure and draw
     # enemy names at the same width in the narrow right-hand panel.
-    for pos, old, new in ((0x4582c, 16, 12), (0x457cc, 13, 12),
-                          (0x45d54, 16, 14), (0x45da0, 16, 14)):
+    for pos, (old, new) in COPY.items():
+        assert struct.unpack_from("<I", elf, pos)[0] == old, hex(pos)
+        struct.pack_into("<I", out, pos, new)
+    for pos, old, new in PANEL:
         assert struct.unpack_from("<H", elf, pos)[0] == old
         struct.pack_into("<H", out, pos, new)
 

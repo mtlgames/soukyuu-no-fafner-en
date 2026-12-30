@@ -20,3 +20,4 @@ One line each: the reference file it belongs in, then the fact.
 - graphics.md: thresholded outline fonts are ragged at 8-9 px. Tiny5 (OFL) at its native 8 px stays legible.
 - emulator-qa.md: a warp run with no output for minutes may be queued: other projects hold the emulator slots. Check the load, then set EMU_SLOTS for your own run.
 - pipeline.md: boxes.py treats an uncommented TSV header as a text group. Start the header with # and check row counts separately.
+- platform-psp.md: the game copies some executable strings with a fixed count of inline loads (lb/lw x N), so longer English is cut and left unterminated; scan every text reference for this before trusting a width gate.

@@ -30,6 +30,7 @@ Batch TSV: id, speaker, form, limit, JP. Output: work/tl/bNNN.out.tsv, id<TAB>En
 (or bNNN.out.json, one {"id": "English"} object in the same order).
 """
 import csv
+import functools
 import hashlib
 import layout
 import marker
@@ -96,8 +97,9 @@ def docs():
         for n, e in enumerate(entries):
             _KEY[id(e)] = (e, f"{path.stem}:{e['id']}" if files[e["id"]] > 1 else e["id"])
             GROUP[e["id"]] = box = marker.group(e, n) if path.stem == "eboot" else e["box"]
-            EXTRA[e["id"]] = (["weapon_intel"] if path.stem == "eboot" and n in (0xa8, 0xc6) else []) + (
-                ["weapon_unlock"] if box == "weapon" else [])
+            EXTRA[e["id"]] = marker.fields(e, n) if path.stem == "eboot" else []
+            if path.stem == "eboot":
+                INDEX[e["id"]] = n
     yield from loaded
 
 
@@ -107,6 +109,37 @@ SPEAKERS = {"SOU": "Soshi", "KAZ": "Kazuki", "MYA": "Maya", "KOU": "Koyo", "MAM"
             "SLA": "soldier", "NSB": "soldier", "BAK": "?"}
 GROUP = {}  # id -> layout group of docs/boxes.tsv
 EXTRA = {}  # id -> other groups that draw the same string
+INDEX = {}  # eboot id -> row number in script/eboot.json
+
+# What each %s of a formatted executable label can receive, as rows of eboot.json. The longest is measured.
+WEAPONS = (*range(0x9e, 0xc7), 0x1dc)  # names only: descriptions have {br} and are skipped
+UNITS = (*range(0x2, 0xe), 0xf0)
+SLOTS = range(0x100, 0x107)
+SKILLS = range(0x28, 0x3e)
+ARGS = {0xe7: ((*WEAPONS, *UNITS),), 0xe8: (WEAPONS,), 0xe9: (WEAPONS, WEAPONS), 0x115: (range(0x10f, 0x113),),
+        0x117: ((*WEAPONS, *SKILLS),), 0x121: (SLOTS, WEAPONS), 0x122: (SLOTS, WEAPONS), 0x124: (UNITS,),
+        0x125: (SLOTS, WEAPONS), 0x146: (SKILLS,)}
+BUFFERS = {0xe7: 64, 0xe8: 64, 0xe9: 64}  # bytes with the NUL: sp+0 up to the saved locals at sp+0x40 (0x39f6c)
+
+
+@functools.cache
+def executable_rows():
+    return json.loads((SCRIPT / "eboot.json").read_text("utf-8"))
+
+
+def formatted_problems(entry, en):
+    """A label over its box or buffer once the game fills in the longest names."""
+    n = INDEX.get(entry["id"])
+    if n not in ARGS or en.count("%s") != len(ARGS[n]):  # a lost %s is its own problem
+        return []
+    rows = executable_rows()
+    args = tuple(max((rows[i]["en"] for i in pool if "{br}" not in rows[i]["jp"]), key=len) for pool in ARGS[n])
+    full = en % args
+    group = GROUP[entry["id"]]
+    out = [f"{p} with {args}" for p in layout.problems(full.lstrip("!#"), group)]
+    if len(full.encode("cp932")) + 1 > BUFFERS.get(n, 1 << 16):
+        out.append(f"{len(full) + 1} bytes with {args}, the buffer holds {BUFFERS[n]}")
+    return out
 
 
 def twin_key(e):
@@ -285,6 +318,9 @@ def problems(entry, en, terms):
     # only where the JP has conversions: elsewhere an English "100%" is plain text (guardian, printed by shot)
     if (fmt := [c[-1] for c in PRINTF.findall(jp)]) and fmt != [c[-1] for c in PRINTF.findall(en)]:
         out.append(f"printf conversions differ: JP {fmt} EN {[c[-1] for c in PRINTF.findall(en)]}")
+    if (mark := jp[:1]) in ("!", "#") and en[:1] != mark:  # draw-mode prefixes of the equipment panel
+        out.append(f"UI mark {mark!r} must lead the English")
+    out += formatted_problems(entry, en)
     if re.search(VARIABLE + r"(st|nd|rd|th)\b", en):
         out.append('ordinal suffix after a variable (write "No. [var]")')
     jp_plain = TOKEN.sub("", jp)

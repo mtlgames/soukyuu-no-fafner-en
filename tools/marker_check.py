@@ -41,30 +41,38 @@ def verify_text(changes):
         if bank == "param":
             assert marker.sfo.read(changes["/PSP_GAME/PARAM.SFO"])["TITLE"][4] == marker.TITLE
             continue
-        stage = bank.startswith("stage")
-        new = changes[f"data/script/{bank}.fes" if stage else build.SYS + "BOOT.BIN"]
-        if stage:
-            pool, = struct.unpack_from("<H", src, 18)
-            assert len(new) - pool <= 65536
-        for s in extract.slots(bank, src):
-            if s.box == "data":
-                raw = src[s.offset:src.index(0, s.offset) + 1]
-            else:
-                text = expected[s.offset]
-                raw = insert.encode(text) if s.encoding == "cp932" else text.encode() + b"\0"
-            for site in s.ptr:
-                if stage:
-                    target = pool + struct.unpack_from("<H", new, site)[0]
-                else:
-                    base = 128 if s.offset < 0xb5100 else 0xb5100
-                    if isinstance(site, list):
-                        target = (base + (struct.unpack_from("<H", new, site[0])[0] << 16)
-                                  + struct.unpack_from("<h", new, site[1])[0])
-                    else:
-                        target = base + struct.unpack_from("<I", new, site)[0]
-                assert new[target:target+len(raw)] == raw, (bank, s.offset, site)
+        new = changes[f"data/script/{bank}.fes" if bank.startswith("stage") else build.SYS + "BOOT.BIN"]
+        verify_pointers(bank, src, new, expected)
     assert count == 8120
     print(f"{count} markers and structural entries, all references checked", flush=True)
+
+
+def verify_pointers(bank, src, new, expected):
+    """Every reference in the built file `new` reaches its expected text or preserved data.
+    -> [(start, end, encoding)], one per reference."""
+    stage, reached = bank.startswith("stage"), []
+    if stage:
+        pool, = struct.unpack_from("<H", src, 18)
+        assert len(new) - pool <= 65536
+    for s in extract.slots(bank, src):
+        if s.box == "data":
+            raw = src[s.offset:src.index(0, s.offset) + 1]
+        else:
+            text = expected[s.offset]
+            raw = insert.encode(text) if s.encoding == "cp932" else text.encode() + b"\0"
+        for site in s.ptr:
+            if stage:
+                target = pool + struct.unpack_from("<H", new, site)[0]
+            else:
+                base = 128 if s.offset < 0xb5100 else 0xb5100
+                if isinstance(site, list):
+                    target = (base + (struct.unpack_from("<H", new, site[0])[0] << 16)
+                              + struct.unpack_from("<h", new, site[1])[0])
+                else:
+                    target = base + struct.unpack_from("<I", new, site)[0]
+            assert new[target:target+len(raw)] == raw, (bank, s.offset, site)
+            reached.append((target, target + len(raw), s.encoding))
+    return reached
 
 
 def verify_iso(changes):

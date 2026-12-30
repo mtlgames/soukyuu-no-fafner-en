@@ -20,10 +20,15 @@ Updated at the end of every session. Keep it to what the next session needs; his
   Movies: English credits and logo in `OPENING`, `ENDING_A`, `ENDING_B`, subtitles in `MOV_01`, the only story movie with
   speech (`tools/movies.py`, `gfx/credits.tsv`, `gfx/subtitles.tsv`; the PMFs are rendered to `work/movies/`).
   Pilot build with the English booted: dialogue, equipment list, battle and interval talk read correctly.
+  Phase 7 review findings fixed (2026-12-30): weapon types and names fit the Intel rows; three fixed-size string
+  copies that truncated English patched (`docs/re/text.md`); discard notice reworded and lint measures every `%s`
+  label with the longest names; the gate compares the raw disc, reads back the signed EBOOT, every final pointer and
+  runs `jp_left.py`; `check.py` runs lint.
 - **Next:** phase 8 (see Open for what to look at first).
 - **Open:** the redrawn dojo (`bg_tat_gym`, `end_sak`) and the 8 px lettering were checked as encoded textures, not yet in
-  the game. Branch-dependent portrait layouts, final formatted labels ("Discarding %s and %s" with the longest names) and
-  command strip contrast need a look with real English. The system load dialog shows the same title as PARAM.SFO.
+  the game. Branch-dependent portrait layouts and command strip contrast need a look with real English. The second
+  list at 0x45a40 (same columns as the Intel gear rows) had its columns moved but no scene showing it was found.
+  5px weapon names in the Intel panel: judge legibility in the tour. The system load dialog shows the same title as PARAM.SFO.
   The Sony XMB and real hardware are untested.
   Movies are checked as decoded frames, not yet in the game. Any edit to `tools/movies.py` or its tables marks them stale,
   and a full render takes about 20 minutes. Known blemishes: `ENDING_B` frames 1600-1950 (patchy refill where the photo

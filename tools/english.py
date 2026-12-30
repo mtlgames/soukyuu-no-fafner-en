@@ -24,17 +24,21 @@ def text(row, group):
     return "\n".join(layout.wrap(row["en"].replace("\\n", "\n"), group))
 
 
+def values(bank):
+    """{offset: the text as stored in the game}"""
+    return {r["offset"]: text(r, marker.group(r, n) if bank == "eboot" else r["box"]) for n, r in enumerate(rows(bank))}
+
+
 def replacements():
     files = {}
     for bank, data in extract.sources():
-        saved = rows(bank)
-        values = {r["offset"]: text(r, marker.group(r, n) if bank == "eboot" else r["box"]) for n, r in enumerate(saved)}
+        texts = values(bank)
         if bank == "param":
-            files["/PSP_GAME/PARAM.SFO"] = sfo.set_str(data, "TITLE", values[0x158])
+            files["/PSP_GAME/PARAM.SFO"] = sfo.set_str(data, "TITLE", texts[0x158])
         elif bank == "eboot":
-            files["/PSP_GAME/SYSDIR/BOOT.BIN"] = insert.executable(data, values)
+            files["/PSP_GAME/SYSDIR/BOOT.BIN"] = insert.executable(data, texts)
         else:
-            files[f"data/script/{bank}.fes"] = insert.stage(data, values)
+            files[f"data/script/{bank}.fes"] = insert.stage(data, texts)
     files.update(marker.font_file())
     files.update(textures())
     files.update(movies.replacements())
