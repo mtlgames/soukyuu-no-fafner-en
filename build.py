@@ -79,8 +79,8 @@ def repack(replacements):
         elf = replace(SYS + "BOOT.BIN", files[SYS + "BOOT.BIN"])
         files[SYS + "BOOT.BIN"] = elf
         files[SYS + "EBOOT.BIN"] = signed_eboot(elf)
-    param = "/PSP_GAME/PARAM.SFO"
-    files[param] = replace(param, files[param])
+    for path in files:  # loose disc files: PARAM.SFO, ICON0.PNG, movies
+        files[path] = replace(path, files[path])
     index = bytearray(files[USR + "FAFNIR.IDX"])
     records = pidx.index_records(index)
     for name in ("FAFNIR.DAT", "CHARA.DAT", "FILESET.DAT", "BTLCHR.DAT"):

@@ -2,7 +2,9 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check: ready to start. Phases 0-6 passed (2026-12-30).
+- **Phase:** 8. QA in the emulator: ready to start. Phases 0-7 passed (2026-12-30).
+  Phase 7: `build.py` puts in text, font, 60 textures (every copy) and 4 movies; `tools/insert_check.py` checks the
+  built disc (81 files in 106 places, nothing else changed). Boot smoke of that build passed.
 - **Done:** phases 0-5 as recorded in `docs/re/` (archives, text, graphics), `docs/boxes.tsv` (51 measured boxes),
   `tools/debug/` (warp to 51 scenes, save editor, string viewer) and `tests/`.
   Phase 6: all 8,120 entries in `script/` have English (`batches.py lint`: 0 problems). Codex read every line as it stands
@@ -18,9 +20,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   Movies: English credits and logo in `OPENING`, `ENDING_A`, `ENDING_B`, subtitles in `MOV_01`, the only story movie with
   speech (`tools/movies.py`, `gfx/credits.tsv`, `gfx/subtitles.tsv`; the PMFs are rendered to `work/movies/`).
   Pilot build with the English booted: dialogue, equipment list, battle and interval talk read correctly.
-- **Next:** phase 7. `tools/english.py` puts in text and font only: add the textures (`gfx.encode`, every copy in FILESET,
-  BTLCHR and the archives) and the movies (`movies.replacements()`). Then the one-command check: `batches.py lint`, control
-  codes, `romdiff.py` against allowed ranges. Set phase 7's `check` in `docs/status.json`.
+- **Next:** phase 8 (see Open for what to look at first).
 - **Open:** the redrawn dojo (`bg_tat_gym`, `end_sak`) and the 8 px lettering were checked as encoded textures, not yet in
   the game. Branch-dependent portrait layouts, final formatted labels ("Discarding %s and %s" with the longest names) and
   command strip contrast need a look with real English. The system load dialog shows the same title as PARAM.SFO.

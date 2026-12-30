@@ -7,6 +7,7 @@ Run `git config core.hooksPath tools/hooks` once per clone.
 ## Commands (run from repo root)
 - Build:    `python -X utf8 build.py` -> build/fafner_en.iso (checks the dump against `rom.sha1` first)
 - Check:    `python -X utf8 tools/check.py` (all tests; the pre-commit hook runs this)
+- Full gate: `python -X utf8 tools/insert_check.py` (phase 7: phase 6 check, tests, English build, disc diff)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/fafner_en.iso --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Warp:     `python -X utf8 tools/debug/warp.py regen tools/debug/scenes.tsv --rom build/fafner_en.iso --out work/states --jobs 3 --resume --sav-cases "work/saves/case_*" --verify-viewer` (single scene: `warp.py run <scene> --rom ... --out ... [--god]`; string viewer: `tools/debug/viewer.py`; save editor: `tools/debug/save.py`). Never ask the user to play to a scene.
 - Text edit: `python -X utf8 tools/batches.py fix FILE.tsv` (`tools/spread.py` first copies a fix to repeated lines), then `tools/review.py batch NAME=todo` and `tools/review.py story` (codex re-reads each changed line and chapter), then `tools/translate_check.py`.

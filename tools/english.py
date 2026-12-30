@@ -1,10 +1,13 @@
-"""The English build: script/*.json and gfx/out/ as the member replacements build.repack expects."""
+"""The English build: script/*.json, gfx/out/ and the movies as the replacements build.repack expects."""
 import json
+from concurrent.futures import ProcessPoolExecutor
 
 import extract
+import gfx
 import insert
 import layout
 import marker
+import movies
 import sfo
 
 ROOT = extract.ROOT
@@ -33,4 +36,13 @@ def replacements():
         else:
             files[f"data/script/{bank}.fes"] = insert.stage(data, values)
     files.update(marker.font_file())
+    files.update(textures())
+    files.update(movies.replacements())
     return files
+
+
+def textures():
+    paths = [path for path, action in gfx.survey().items() if action == "redraw"]
+    old = [gfx.members()[path] for path in paths]
+    with ProcessPoolExecutor(6) as pool:  # pure Python, 30 s in one process
+        return dict(zip(paths, pool.map(gfx.encode, paths, old)))
