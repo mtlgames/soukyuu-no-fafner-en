@@ -60,7 +60,7 @@ def view_strings(
     make_sheet: bool = False,
     timeout: int = 300,
     style: int = 0x11,
-    portrait: int = 0,
+    portrait: int | None = None,
 ) -> list[Path]:
     """Cold-boot STAGE, display every requested string ID/offset in the game's own dialogue box."""
     emu = psp.find_emu(None)
@@ -98,16 +98,17 @@ def view_strings(
         f = 8
         run.run_to(f)
 
-        for idx, off in targets:
-            # Optional stage 1 actor setup as in the battle script (op 17).
+        for n, (idx, off) in enumerate(targets):
+            # Optional stage 1 actor setup as in the battle script (op 17). It stays up for the lines after it.
+            load = portrait is not None and not n
             loop_code = struct.pack("<HHH", style, catalog[off], OP_WAIT_KEY)
-            if portrait:
+            if load:
                 loop_code = struct.pack("<6H", 23, 51, 65535, portrait, 0, 31) + loop_code
             run.ws.call("memory.write", address=fes_op_pc, base64=base64.b64encode(loop_code).decode())
             warp.w32(run, ADDR_FES_PC, fes_op_pc)
 
             # Allow the FES VM to settle at WAIT_KEY after any portrait load.
-            f += 30 if portrait else 3
+            f += 30 if load else 3
             run.run_to(f)
             # Instant typewriter completion so every glyph renders
             warp.w32(run, warp.ADDR_FES_TYPEWRITER, 0x7FFFFFFF)
@@ -147,7 +148,7 @@ def main(argv=None) -> int:
     ap.add_argument("--range", dest="id_range", help="START:END slice of sequential string indices")
     ap.add_argument("--sheet", action="store_true")
     ap.add_argument("--style", type=lambda v: int(v, 0), choices=TEXT_OPS, default=17)
-    ap.add_argument("--portrait", type=int, choices=(8, 9, 12, 13), default=0)
+    ap.add_argument("--portrait", type=int, choices=(0, 1, 8, 9, 12, 13), help="portrait layout")
     ap.add_argument("--verify", action="store_true", help="prove viewer renders 4 distinct arbitrary string IDs")
     a = ap.parse_args(argv)
 

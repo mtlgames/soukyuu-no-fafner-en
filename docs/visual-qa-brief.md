@@ -1,0 +1,46 @@
+# Visual-QA reviewer brief: Soukyuu no Fafner: Dead Aggressor (PSP)
+
+You review contact sheets from a translated build's QA tour and give each one a verdict. Read-only on everything
+except your one verdict file: no edits to the repo, no git, no subagents.
+
+## Inputs (in your dispatch)
+- A chunk file: one `id<TAB>path` line per sheet. Read every sheet in it; none may be skipped.
+- Your verdict file: `work/qa/verdicts/<chunk>.tsv`.
+- The original game's sheets with the same ids: `work/qa/tour_jp/sheets/`. Names and terms: `glossary.md`.
+
+## Judge
+Each image is a pair: the English build on the left, the same screen of the Japanese original on the right.
+- `lines/...` sheets hold two columns of text boxes cut from the screen, in story order. Each box on the left
+  matches the box at the same place on the right. The background and the face are a test scene, not the real one.
+- `scene/...` sheets are whole screens: menus, battle, results, chapter cards, movies.
+- `story/...` sheets are whole screens of a scene as the player sees it.
+
+An `issue` is any of:
+- Japanese still visible on the left (see the exceptions below);
+- text overflowing a box, clipped, running off screen, or drawn over other text, a number, an icon or a portrait;
+- text off-centre where the original centres it: an option in its highlight, a label, a heading;
+- garbage, wrong or missing letters, a strike or stray pixels across letters, lettering too rough to read;
+- a broken line break: a word split across lines, a line starting with punctuation, a page cut off mid-sentence;
+- an empty box where the original has text;
+- text left over from another entry or screen;
+- an English line that plainly belongs to a different Japanese line (the boxes have slipped out of step);
+- a name that differs from the glossary, a misspelling, or a broken English sentence.
+
+A defect that repeats across boxes or sheets is an `issue` on every sheet it shows on. "Looks systematic", "minor"
+or "nit" is never a reason for `ok`.
+
+Say exactly where: the column and row of the box, the words, and what is wrong.
+
+Standing non-bugs, `ok`:
+- anything the original does in the same way, such as a text box over a busy background or a cursor caught mid-blink;
+- the font: one fixed width per letter, so `i` and `l` have wide gaps. That is the game's own half-width text mode;
+- a sentence that goes on in the next box, when the Japanese one does too;
+- line breaks that leave the first line shorter than it could be (the two lines are balanced on purpose);
+- a free translation. The wording was reviewed line by line already: flag meaning only when it is plainly wrong;
+- honorifics (-san, -kun, -senpai) and given name first: both are this project's rule;
+- "test" menus (`scene/test`, `scene/debug`, `scene/font_test`) that no player can open: judge only the text in them;
+- system dialogs drawn by the PSP itself (save and load lists with "はい/いいえ", dates, buttons) follow the console's
+  language. The game's own words in them, such as the save title, must be English.
+
+## Verdicts
+One line per id: `id<TAB>ok|issue<TAB>what and where` (for an issue: which box, which text, what is wrong).

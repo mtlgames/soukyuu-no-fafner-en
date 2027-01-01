@@ -17,9 +17,24 @@ def test_font_pair():
     b = insert.font(a)
     changed = [i for i, (x, y) in enumerate(zip(a, b, strict=True)) if x != y]
     assert changed
+    edited = {divmod(g // 2, 20): 0x33 << 2 * (g % 2) for g in (4013, *insert.SHIFT)}
     for i in changed:
-        assert (i // 240 // 24, i % 240 // 12) == divmod(4013 // 2, 20)
-        assert (a[i] ^ b[i]) & 0x33 == 0
+        assert (a[i] ^ b[i]) & ~edited[i // 240 // 24, i % 240 // 12] == 0
+
+
+def test_font_shift():
+    def pixel(data, glyph, x, y):
+        row, col = divmod(glyph // 2, 20)
+        nibble = data[(24 * row + y) * 240 + col * 12 + x // 2] >> 4 * (x % 2)
+        return nibble >> 2 * (glyph % 2) & 3
+
+    old = bytes(i * 37 % 251 for i in range(1002240))
+    new = insert.font(old)
+    for glyph, right in insert.SHIFT.items():
+        for y in range(24):
+            for x in range(24):
+                assert pixel(new, glyph, x, y) == (pixel(old, glyph, x - right, y) if x >= right else 0)
+                assert pixel(new, glyph ^ 1, x, y) == pixel(old, glyph ^ 1, x, y)
 
 
 def test_elf_and_ascii():

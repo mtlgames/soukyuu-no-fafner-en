@@ -10,8 +10,13 @@ def encode(text):
     return text.replace("<", "\x7f").encode("cp932") + b"\0"
 
 
+# Full-width punctuation sits at the left edge of its cell, letters in the middle: squeezed to half width that gave
+# "we' ll" and "morning." with the dot on the g. {glyph: pixels to the right}
+SHIFT = {2686: 8, 3571: 7, 1792: 4, 1345: 4}  # ’ ” ． ，
+
+
 def font(original):
-    """Draw @ in the unused 〆 slot, preserving the other glyph in its nibble."""
+    """Draw @ in the unused 〆 slot, preserving the other glyph in its nibble, and centre the punctuation."""
     out = bytearray(original)
     glyph = (
         "      #######     ",
@@ -39,6 +44,14 @@ def font(original):
             pos = (24 * row + y) * 240 + col * 12 + x // 2
             mask = 12 << (4 * (x % 2))
             out[pos] = out[pos] | mask if ink else out[pos] & ~mask
+    for index, right in SHIFT.items():
+        row, col = divmod(index // 2, 20)
+        for y in range(24):
+            at = (24 * row + y) * 240 + col * 12
+            for x in range(23, -1, -1):
+                mask, source = 3 << 2 * (index % 2), x - right
+                ink = original[at + source // 2] >> 4 * (source % 2) & mask if source >= 0 else 0
+                out[at + x // 2] = out[at + x // 2] & ~(mask << 4 * (x % 2)) | ink << 4 * (x % 2)
     return bytes(out)
 
 
@@ -64,7 +77,9 @@ PANEL = ((0x4582c, 16, 12), (0x457cc, 13, 12), (0x45d54, 16, 14), (0x45da0, 16, 
          (0x4561c, 12, 10), (0x4564c, 115, 111), (0x456a0, 127, 117),
          (0x45b10, 142, 138), (0x45b60, 156, 144),  # the same columns on the Wingman panel (0x45840)
          # Wingman panel: 6px names clear the colon; HP value moved right of "Durability"
-         (0x45adc, 14, 12), (0x45a10, 70, 88))
+         (0x45adc, 14, 12), (0x45a10, 70, 88),
+         # wingman command strip: 5px letters, so "Attack" and "All In" leave a gap in their 40px cells
+         (0x3c56c, 12, 10))
 
 
 # The game copies some strings with a fixed number of loads, sized for the Japanese: English was cut off and left
@@ -85,6 +100,10 @@ COPY = {
         (0x80430000, 0x80440001, 0x80450002, 0x80460003, 0xa2230000, 0xa2240001, 0xa2250002, 0xa2260003,
          0x80430004, 0xa2230004),
         (0x02202021, 0x90430000, 0x24420001, 0xa0830000, 0x1460fffc, 0x24840001, 0, 0, 0, 0)))),
+    # Not a copy: the letters of a menu label (0x6bbcc). Every caller halves them into full-width cells for the
+    # highlight and the box, which dropped the last letter of an odd count: answer one more, so they round up.
+    0x6bbf4: (0x02028023, 0x02021023),  # subu v0, s0, v0
+    0x6bbf8: (0x02001021, 0x24420001),  # addiu v0, v0, 1
 }
 
 

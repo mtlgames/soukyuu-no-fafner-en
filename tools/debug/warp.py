@@ -127,6 +127,8 @@ def play_key_seq(run, seq: str, f: int) -> int:
             n = int(tok[4:])
             f += n
             run.run_to(f)
+        elif tok == "shot":  # a page of tools/tour.py's sheet
+            run.shot(f"k{f:06}.png")
         else:
             keys = set(tok.split("+"))
             f = tap(run, keys, f, hold=6, wait=30)
@@ -143,6 +145,43 @@ def pin_god_hp(run) -> None:
                 max_hp = r32(run, unit + 0x1F0 + slot * 0x20)
                 if 0 < max_hp < 1_000_000:
                     w32(run, unit + 0x1EC + slot * 0x20, max_hp)
+
+
+def battle_notice(run, which: str) -> None:
+    """Draw the HUD's "%s destroyed" (which=destroyed), "Dumping %s" (dump1) or "Dumping %s, %s" (dump2) with the
+    weapon in hand. Right after a weapon switch the HUD asks each frame which weapons that drops: answer for it."""
+    run.press({"triangle"})
+    for _ in range(12):  # the picture is some frames behind
+        if not wait_bp(run, 0x0883DE7C, 120):  # the answer is at sp+0x40 and sp+0x44
+            raise RuntimeError("the weapon switch never asked for dropped weapons")
+        run.press(set())
+        sp, s2 = (run.ws.call("cpu.getReg", name=r)["uintValue"] for r in ("sp", "s2"))
+        weapon = r32(run, s2 + 0x34)
+        if which == "destroyed":
+            w32(run, 0x088C2EC0, r32(run, 0x088C9C18))  # shown from this frame on
+            w32(run, 0x088DEDF8, weapon)
+        else:
+            w32(run, sp + 0x40, weapon if which == "dump2" else 0)
+            w32(run, sp + 0x44, weapon)
+        run.base = run.ws.call("cpu.status")["us"]
+        run.run_to(0.5)  # off the breakpoint, or the next wait ends at once
+
+
+# system-data boxes: where the game loads the string's address (lui, addiu), and whether it asks Yes / No
+DIALOGS = {"delete": (0x782d8, 0x78300, True), "saving": (0x78348, 0x78358, False), "loading": (0x78460, 0x7846c, False)}
+
+
+def swap_quit_dialog(run, which: str) -> None:
+    """The pause menu's "Return to the title?" box shows a system-data message instead: those boxes need a full or
+    slow Memory Stick, which the emulator never has."""
+    base = 0x08804000 - 128
+    hi, lo, asks = DIALOGS[which]
+    hi, lo = r32(run, base + hi) & 0xFFFF, r32(run, base + lo) & 0xFFFF
+    for i, word in enumerate((0x3C020000 | hi, 0x24420000 | lo, 0, 0, 0)):  # lui v0; addiu v0, v0
+        w32(run, base + 0x79174 + 4 * i, word)
+    if not asks:
+        for at, word in ((0x7819c, 0x00004821), (0x781a4, 0x00003821), (0x781a8, 0x00004021)):  # no options
+            w32(run, base + at, word)
 
 
 def parse_params(s: str) -> dict[str, str]:
@@ -306,7 +345,7 @@ def run_scene(rom: Path, row: dict, out_dir: Path, state_out: Path | None = None
             enter_run_stage(run, stage=1, phase=0, cleared_stages=0)
             if not wait_bp(run, PC_FES_SHOWTEXT, 3600):
                 raise RuntimeError("did not reach FES")
-            run.ws.call("cpu.setReg", name="a0", value=0)
+            run.ws.call("cpu.setReg", name="a0", value=int(p.get("id", "0")))
             run.ws.call("cpu.setReg", name="pc", value=0x08804000 + 0x5806c - 128)
             run.base = run.ws.call("cpu.status")["us"]
             run.run_to(row["frames"])
@@ -332,6 +371,7 @@ def run_scene(rom: Path, row: dict, out_dir: Path, state_out: Path | None = None
             run.ws.call("cpu.setReg", name="pc", value=PC_CLEAR_SAVE)
             run.base = run.ws.call("cpu.status")["us"]
             run.run_to(row["frames"])
+            play_key_seq(run, p.get("keys", ""), row["frames"])
 
         elif kind == "stage_save":
             stage = int(p.get("stage", "2"), 0)
@@ -405,13 +445,16 @@ def run_scene(rom: Path, row: dict, out_dir: Path, state_out: Path | None = None
             run.base = run.ws.call("cpu.status")["us"]
             f = 210
             run.run_to(f)
+            if "wingman" in p:
+                w32(run, 0x088ca024, 1)
+                w32(run, 0x088ca028, int(p["wingman"]))
             f = play_key_seq(run, p.get("keys", ""), f)
             run.run_to(max(f + 60, row["frames"]))
 
         elif kind == "battle":
             stage = int(p.get("stage", "1"), 0)
             weapons = int(p.get("weapons", "0xffff"), 0)
-            enter_run_stage(run, stage=stage, phase=1, weapons=weapons)
+            enter_run_stage(run, stage=stage, phase=1, weapons=weapons, free_play=int(p.get("free_play", "0")))
             run.base = run.ws.call("cpu.status")["us"]
             f = 210
             run.run_to(f)
@@ -465,16 +508,21 @@ def run_scene(rom: Path, row: dict, out_dir: Path, state_out: Path | None = None
                     raise RuntimeError(f"battle stage {stage}: win did not reach Result screen")
                 run.base = run.ws.call("cpu.status")["us"]
                 run.run_to(180)
+                play_key_seq(run, after, 180)
             elif outcome == "lose":
                 w32(run, ADDR_BTL_LOSE_FLAG, 1)
                 if not wait_bp(run, PC_GAME_OVER, 1800):
                     raise RuntimeError(f"battle stage {stage}: lose did not reach Game Over menu")
                 run.base = run.ws.call("cpu.status")["us"]
                 run.run_to(120)
+            elif "notice" in p:
+                battle_notice(run, p["notice"])
             elif "hold" in p:
                 run.press({p["hold"]})
                 run.run_to(f + 50)
             elif after:
+                if "dialog" in p:
+                    swap_quit_dialog(run, p["dialog"])
                 f = play_key_seq(run, after, f)
                 f += 45
                 run.run_to(f)

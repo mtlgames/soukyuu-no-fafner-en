@@ -95,10 +95,9 @@ def spans(name, old, new):
             fmt, count, _, off = im.pal
             ok.append((off, off + count * (4 if fmt == 3 else 2)))
         return old, new, ok
-    if name.endswith("/fontlist.fnt"):  # the 24x24 cell of the unused slot
-        row, col = divmod(4013 // 2, 20)
-        start = (24 * row) * 240 + col * 12
-        return old, new, [(start + y * 240, start + y * 240 + 12) for y in range(24)]
+    if name.endswith("/fontlist.fnt"):  # the 24x24 cells of the unused slot and of the moved punctuation
+        starts = [24 * (i // 2 // 20) * 240 + i // 2 % 20 * 12 for i in (4013, *insert.SHIFT)]
+        return old, new, [(at + y * 240, at + y * 240 + 12) for at in starts for y in range(24)]
     if name == "/PSP_GAME/PARAM.SFO":  # the title and its length
         _, _, size, off, _ = sfo.read(old)["TITLE"]
         entry = 20 + 16 * list(sfo.read(old)).index("TITLE") + 4
