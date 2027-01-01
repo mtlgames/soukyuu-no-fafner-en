@@ -82,6 +82,8 @@ PANEL = ((0x4582c, 16, 12), (0x457cc, 13, 12), (0x45d54, 16, 14), (0x45da0, 16, 
          (0x3c56c, 12, 10),
          # enemy Intel panels: the line under attack / gear names is sized for half the letters, rounded down; +6px
          (0x45f00, 8, 14), (0x463c8, 8, 14),
+         # the same panels: tabs under "Durability", "Attack" and "Enemies"
+         *((pos, 0x32, 0x4a) for pos in (0x45dd8, 0x45e70, 0x45fc8, 0x46190, 0x46264, 0x46334)),
          # Sound Settings: "Effects" clears its slider; right-hand footer button clears "Adjust"
          (0x7ae90, 0x1c, 0x18), (0x6e240, 0x168, 0x16e))
 

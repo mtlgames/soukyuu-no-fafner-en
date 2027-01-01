@@ -42,6 +42,9 @@ Standing non-bugs, `ok`:
   centre), the skill-learned heading (4 px), the epilogue caption "A Few Days After the Battle" (6 px: half a letter,
   the finest step the text mode has);
 - three-line tutorial boxes: the box holds three lines;
+- small text: "unreadable at sheet scale" is not a finding. Zoom into the sheet; only letters broken at 4x count;
+- checked at 4x and fine: the pilot panels' gear lists (name, colon, type: clear of the portrait, as in the original)
+  and the "Tatsumiya Island" plate on the interval map (inside its frame);
 - a sentence that goes on in the next box, when the Japanese one does too;
 - line breaks that leave the first line shorter than it could be (the two lines are balanced on purpose);
 - a free translation. The wording was reviewed line by line already: flag meaning only when it is plainly wrong;
