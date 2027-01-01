@@ -79,7 +79,10 @@ puts it beside the face (24×3). `marker.battle_groups` uses the preceding actor
 infer the layout across continuations. Recheck event branches during the English tour. Opcode 0x0E
 uses a separate 38×3 overlay. The intel panel now advances 12px vertically so all twelve skill names
 stay above the footer. Its enemy heading uses 7px per letter. Gear rows: names at 5px, colon and type moved
-left (`insert.PANEL`), so 18-letter names and "Special" fit.
+left (`insert.PANEL`), so 18-letter names and "Special" fit. The Wingman panel (`0x45840`, shown from Wingmen and
+from Intel) has its own gear rows (names 6px) and draws the HP value at x 88, clear of "Durability".
+
+**Joined strings.** The Memory Stick errors are drawn with `%s%d%s` (0xb238c): the head string needs its trailing space.
 
 **Fixed-size string copies.** Some code copies a string with as many loads as the Japanese needed, so longer
 English was cut off without a NUL: weapon type (0x44ce8, 5 bytes), "#Re-arm Point" (0x47a7c, 10), "Unknown"

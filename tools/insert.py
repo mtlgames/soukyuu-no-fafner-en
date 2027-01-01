@@ -62,7 +62,9 @@ def stage(data, values):
 PANEL = ((0x4582c, 16, 12), (0x457cc, 13, 12), (0x45d54, 16, 14), (0x45da0, 16, 14),
          # Intel gear rows: 18-letter names at 5px, then colon and type moved left so "Special" (42px) fits
          (0x4561c, 12, 10), (0x4564c, 115, 111), (0x456a0, 127, 117),
-         (0x45b10, 142, 138), (0x45b60, 156, 144))  # the same columns on the second panel
+         (0x45b10, 142, 138), (0x45b60, 156, 144),  # the same columns on the Wingman panel (0x45840)
+         # Wingman panel: 6px names clear the colon; HP value moved right of "Durability"
+         (0x45adc, 14, 12), (0x45a10, 70, 88))
 
 
 # The game copies some strings with a fixed number of loads, sized for the Japanese: English was cut off and left

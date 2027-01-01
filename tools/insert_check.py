@@ -16,6 +16,8 @@ import english
 import extract
 import gim
 import insert
+import layout
+import marker
 import marker_check
 import romdiff
 import sfo
@@ -188,6 +190,46 @@ def text(new):
     print(f"{count} entries, {sites} pointer sites reach their text, no Japanese left", flush=True)
 
 
+def box_rows():
+    """The final English as drawn, one "id, group, jp, en" line per box, for boxes.py."""
+    entries = [(path.stem, e) for path, _, es in batches.docs() for e in es]
+    rows = {e["id"]: e for _, e in entries}
+    # The firmware message is "%s%d%s": the head, the KB count (5 digits), the tail in the next row.
+    joins = {"eboot_b21c4": "eboot_b2220", "eboot_b225c": "eboot_b22d0"}
+    out = []
+    for bank, e in entries:
+        if e["id"] in joins.values():
+            continue
+        jp, en, group = e["jp"].replace("{br}", "\n"), e["en"], batches.GROUP[e["id"]]
+        if e["id"] in joins:
+            en, jp = en + "99999" + rows[joins[e["id"]]]["en"], ""
+        if bank == "eboot":
+            n = batches.INDEX[e["id"]]
+            if n in batches.ARGS:
+                en = (en % batches.longest_args(n)).lstrip("!#")
+            else:
+                en = marker.visible(en, n)
+            jp = jp and marker.visible(jp, n)
+        if group == "save_error":  # the firmware wraps it
+            en = "\n".join(layout.pack(en.split(" "), layout.LIMITS[group][0]))
+        elif group in layout.WRAPPED:
+            en = "\n".join(layout.wrap(en, group))
+        for i, field in enumerate((group, *batches.EXTRA[e["id"]])):
+            key = e["id"] + (f"#{i + 1}" if i else "")
+            out.append("\t".join((key, field, "" if i else jp.replace("\n", r"\n"), en.replace("\n", r"\n"))))
+    return out
+
+
+def boxes():
+    """Every final line against its measured box and shot (docs/boxes.tsv, shots from tools/marker_check.py)."""
+    with TemporaryDirectory() as tmp:
+        path = Path(tmp) / "text.tsv"
+        path.write_text("\n".join(box_rows()) + "\n", encoding="utf-8")
+        if subprocess.run([sys.executable, "-X", "utf8", f"{SCRIPTS}/boxes.py", str(path), str(ROOT / "docs/boxes.tsv"),
+                           "--root", str(marker.PROOF)]).returncode:
+            sys.exit("final text does not fit docs/boxes.tsv")
+
+
 def printf():
     for path in sorted((ROOT / "script").glob("*.json")):
         for row in json.loads(path.read_text("utf-8")):
@@ -230,6 +272,7 @@ def main():
             sys.exit(f"{tool} failed")
     assert "- [ ]" not in (ROOT / "docs/polish.md").read_text("utf-8"), "docs/polish.md has open items"
     printf()
+    boxes()
     image()
 
 

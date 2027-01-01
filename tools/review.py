@@ -18,7 +18,7 @@ from skill import SCRIPTS
 
 ROOT = Path(__file__).resolve().parents[1]
 STORY = "work/qa/story"
-AGENT = "codex"  # docs/decisions.md D8
+AGENT = "antigravity:gemini-4-neon-high"  # the harness's setting, over docs/decisions.md D8
 
 
 def python(*args, **kw):

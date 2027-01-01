@@ -127,13 +127,18 @@ def executable_rows():
     return json.loads((SCRIPT / "eboot.json").read_text("utf-8"))
 
 
+def longest_args(n):
+    """The longest English each %s of executable row n can receive."""
+    rows = executable_rows()
+    return tuple(max((rows[i]["en"] for i in pool if "{br}" not in rows[i]["jp"]), key=len) for pool in ARGS[n])
+
+
 def formatted_problems(entry, en):
     """A label over its box or buffer once the game fills in the longest names."""
     n = INDEX.get(entry["id"])
     if n not in ARGS or en.count("%s") != len(ARGS[n]):  # a lost %s is its own problem
         return []
-    rows = executable_rows()
-    args = tuple(max((rows[i]["en"] for i in pool if "{br}" not in rows[i]["jp"]), key=len) for pool in ARGS[n])
+    args = longest_args(n)
     full = en % args
     group = GROUP[entry["id"]]
     out = [f"{p} with {args}" for p in layout.problems(full.lstrip("!#"), group)]

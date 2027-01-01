@@ -24,10 +24,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
   copies that truncated English patched (`docs/re/text.md`); discard notice reworded and lint measures every `%s`
   label with the longest names; the gate compares the raw disc, reads back the signed EBOOT, every final pointer and
   runs `jp_left.py`; `check.py` runs lint.
+  Second phase 7 review fixed (2027-01-01): Wingman panel (`0x45840`) names and Durability value no longer overlap
+  (checked in game on Mamoru and Michio, from Wingmen and from Intel); the gate runs `boxes.py` on the final English
+  (needs the marker shots from `tools/marker_check.py`); the save-error messages no longer glue the KB count to the text.
 - **Next:** phase 8 (see Open for what to look at first).
 - **Open:** the redrawn dojo (`bg_tat_gym`, `end_sak`) and the 8 px lettering were checked as encoded textures, not yet in
-  the game. Branch-dependent portrait layouts and command strip contrast need a look with real English. The second
-  list at 0x45a40 (same columns as the Intel gear rows) had its columns moved but no scene showing it was found.
+  the game. Branch-dependent portrait layouts and command strip contrast need a look with real English.
   5px weapon names in the Intel panel: judge legibility in the tour. The system load dialog shows the same title as PARAM.SFO.
   The Sony XMB and real hardware are untested.
   Movies are checked as decoded frames, not yet in the game. Any edit to `tools/movies.py` or its tables marks them stale,

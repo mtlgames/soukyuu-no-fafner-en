@@ -107,3 +107,9 @@ def test_type_names_fit_the_intel_column(entries, key):
     assert "type_intel" in batches.EXTRA[e["id"]]
     assert not batches.problems(e, e["en"], [])
     assert any("type_intel" in p for p in batches.problems(e, e["en"] + "xx", []))
+
+
+def test_box_rows_draw_labels_as_the_game_does(entries):
+    rows = {r.split("\t")[0]: r.split("\t")[3] for r in insert_check.box_rows()}
+    assert not any("%s" in en for en in rows.values())
+    assert "at least 99999KB" in rows["eboot_b21c4"].replace(r"\n", " ")
