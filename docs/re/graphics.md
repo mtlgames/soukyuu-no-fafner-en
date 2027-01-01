@@ -42,7 +42,9 @@ Not a straight translation:
 - `MOV_00..07`: no lettering in the sampled frames.
 - Voice: the ATRAC3+ track is private stream 1 (0xBD). Extracted and run through faster-whisper large-v3 in phase 6: only
   `MOV_01` has speech (two lines, 28.5 to 36.4 s, `gfx/subtitles.tsv`). `MOV_00` and `MOV_02..07` are music and effects.
-- `tools/movies.py` makes the English movies from `gfx/credits.tsv` and `gfx/subtitles.tsv`.
+- `tools/movies.py` makes the English movies from `gfx/credits.tsv` and `gfx/subtitles.tsv`. Re-encoded frames keep the
+  original sequence parameters (`pmf.conform`): a movie that mixes two sets reads fine in ffmpeg but freezes in the game.
+  `tools/movie_check.py` plays each one in the game to its end.
 
 ## Already English (no work; fonts to match)
 HUD labels and weapon/target name plates (`battle/interface/2d`), NOW LOADING, mission banners (MISSION COMPLETE,

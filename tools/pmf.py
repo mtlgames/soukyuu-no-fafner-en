@@ -5,6 +5,7 @@ header, timestamp and table byte for byte and only overwrites the 0xE0 payload: 
 units (frames), same keyframes, each no bigger than the original's (padded with trailing zeros).
 """
 import math
+import re
 import struct
 import subprocess
 from concurrent.futures import ThreadPoolExecutor
@@ -113,12 +114,74 @@ def _x264(frames, qps):
     return aus
 
 
-def encode(frames, room, tries=30):
-    """Access units of one keyframe group, each at most room[i] bytes: a frame that is too big gets a coarser quantizer. A frame
-    whose room is too small even for the coarsest one shows the picture before it."""
+def _reheader(nal, number):
+    """An x264 slice NAL (no start code) with the 6-bit frame_num of the game's sequence parameters in place of x264's 4-bit
+    one. Everything after the slice header is CABAC data, which starts on a byte, so it stays as it is."""
+    raw = nal.replace(b"\x00\x00\x03", b"\x00\x00")
+    bits = "".join(f"{b:08b}" for b in raw[:40])
+    pos = 8
+
+    def u(n):
+        nonlocal pos
+        pos += n
+        return int(bits[pos - n:pos], 2)
+
+    def ue():
+        nonlocal pos
+        zeros = bits.index("1", pos) - pos
+        pos += zeros
+        return u(zeros + 1) - 1
+
+    idr, ref = raw[0] & 0x1F == 5, raw[0] >> 5 & 3
+    ue()                                            # first_mb_in_slice
+    p_slice = ue() % 5 == 0
+    ue()                                            # pic_parameter_set_id
+    at = pos
+    if u(4) != number % 16 or not ref:
+        raise ValueError("not the frame_num of a stream where every picture is a reference")
+    if idr:
+        ue()                                        # idr_pic_id
+    if p_slice:
+        if u(1):                                    # num_ref_idx_active_override_flag
+            ue()
+        if u(1):
+            raise ValueError("reference list changes are not handled")
+    if idr:
+        u(2)                                        # no_output_of_prior_pics_flag, long_term_reference_flag
+    elif u(1):
+        raise ValueError("adaptive reference marking is not handled")
+    if p_slice:
+        ue()                                        # cabac_init_idc
+    ue()                                            # slice_qp_delta
+    if ue() != 1:                                   # disable_deblocking_filter_idc (x264's PPS always has the field)
+        ue()
+        ue()
+    head = bits[:at] + f"{number % 64:06b}" + bits[at + 4:pos]
+    head += "1" * (-len(head) % 8)
+    raw = int(head, 2).to_bytes(len(head) // 8, "big") + raw[-(-pos // 8):]
+    return re.sub(rb"\x00\x00(?=[\x00-\x03])", b"\x00\x00\x03", raw)
+
+
+def conform(aus, old):
+    """A re-encoded keyframe group with the sequence parameters and timing messages (SEI) of the original one. With x264's own,
+    the movie froze for good in the game where the original frames start again after the group."""
+    out = []
+    for i, (new, orig) in enumerate(zip(aus, old)):
+        def parts(au, *types):
+            ns = nals(au)
+            return [au[a:b].strip(b"\x00")[1:] for (a, t), b in zip(ns, [s for s, _ in ns[1:]] + [len(au)]) if t in types]
+        units = [*parts(orig, 9, 7), *parts(new, 8), *parts(orig, 6), *(_reheader(n, i) for n in parts(new, 1, 5))]
+        out.append(b"".join(b"\x00\x00\x00\x01" + n for n in units))
+    return out
+
+
+def encode(frames, old, tries=30):
+    """Access units of one keyframe group, each no bigger than the original's: a frame that is too big gets a coarser quantizer. A
+    frame whose room is too small even for the coarsest one shows the picture before it."""
+    room = [len(o) for o in old]
     frames, qps = frames.copy(), [FINEST] * len(room)
     for _ in range(tries):
-        aus = _x264(frames, qps)
+        aus = conform(_x264(frames, qps), old)
         ratio = [len(a) / r for a, r in zip(aus, room)]
         if max(ratio) <= 1:
             return aus
@@ -136,7 +199,7 @@ def replace(data, frames, changed):
     keys = [i for i, o in enumerate(old) if is_key(o)] + [len(old)]
     groups = [(a, b) for a, b in zip(keys, keys[1:]) if any(a <= i < b for i in changed)]
     with ThreadPoolExecutor(6) as pool:
-        done = list(pool.map(lambda g: encode(frames[g[0]:g[1]], [len(o) for o in old[g[0]:g[1]]]), groups))
+        done = list(pool.map(lambda g: encode(frames[g[0]:g[1]], old[g[0]:g[1]]), groups))
     new = list(old)
     for (a, b), aus in zip(groups, done):
         new[a:b] = aus
