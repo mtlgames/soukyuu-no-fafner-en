@@ -339,7 +339,10 @@ def scenes():
 
     path = "data/menu/interval/background/imit_bk06.gim"
     im = source(path)
-    im = heal(im, grown(im, lambda r, g, b: b > g + 12 or r + g + b > 560, (110, 140, 480, 244), 4))
+    # two boxes: the bright swirl above the logo's right half is not lettering
+    ink = [grown(im, lambda r, g, b: b > g + 12 or r + g + b > 560, box, 4)
+           for box in ((110, 152, 300, 244), (300, 166, 480, 244))]
+    im = heal(im, ImageChops.lighter(*ink))
     yield path, place(im, logo().resize((360, 108), Image.LANCZOS), (118, 136))
 
 
