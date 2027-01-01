@@ -2,7 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release complete (v1.0 built and verified; all phases 0-9 passed, 2027-01-01).
+- **Phase:** 9. v1.0 published 2027-01-01, repo public:
+  https://github.com/mtlgames/soukyuu-no-fafner-en/releases/tag/v1.0 (all phases 0-9 passed).
 - **Done:** phases 0-5 as recorded in `docs/re/` (archives, text, graphics), `docs/boxes.tsv` (measured boxes),
   `tools/debug/` (warp, save editor, string viewer) and `tests/`.
   Phase 6: all 8,120 entries in `script/` have English. Codex read every line as it stands now (`batches.py coverage`,
@@ -29,7 +30,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   passed all gates (`build`, `tests`, `smoke`, `jp_left`, `qa_gate`, `page_shots`, `textcover`, `boxes`, `polish`,
   `readme`, `debug_off`, `xdelta3` patch, re-apply byte-exact verify, `patchaudit.py` ok at 19.2 MB carried / 0 MB
   verbatim) producing `release/Soukyuu_no_Fafner_EN_v1.0.zip` (patch + README only).
-- **Next:** ready for user playtest and optional GitHub release (`gh release create`; never run without the user).
+- **Next:** player bug reports (`gh issue list --label bug`). The disk was cleaned after the release: before building,
+  run Unpack (AGENTS.md), fetch xdelta3 again (`fetch_emu.py`) and allow about 20 minutes for the movie render.
 - **Open:** emulator runs wait for a free slot when other projects are testing; `EMU_SLOTS=28` in the environment widens the
   pool. The Sony XMB (save titles, PARAM.SFO) and real hardware are untested. Any edit to `tools/movies.py`, `tools/pmf.py` or
   their tables marks the movies stale, and a full render takes about 20 minutes. Known blemishes: `ENDING_B` frames
