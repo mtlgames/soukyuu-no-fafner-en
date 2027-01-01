@@ -7,7 +7,7 @@ pause menu, Result screen, Game Over, Interval map (with Save/Load), Endings A &
 
 ## 2027-01-01 - Release candidate playtest (all chapters and modes)
 
-Sessions & reports under `work/playtest/`:
+Sessions & reports were under `work/playtest/` (deleted in the cleanup after the v1.0 release; the rulings below stand):
 - `pt_ch01` (`pt_ch01_report.md`, steps `0000`–`0067`): cold boot -> Opening, Title, Sound Settings, New Game, Chapter 1
   prologue, weapon unlocks, Tactical Briefing, Mark Elf launch, 3D battle (3rd- & 1st-person HUD) & Battle Pause menu.
 - `pt_s02`, `pt_s03`, `pt_s04` (`pt_ch02_04_report.md`): Stages 2–4 prologues -> Tactical Briefings (Intel, Objectives,
