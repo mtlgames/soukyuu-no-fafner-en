@@ -11,7 +11,7 @@ Run `git config core.hooksPath tools/hooks` once per clone.
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/fafner_en.iso --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Warp:     `python -X utf8 tools/debug/warp.py regen tools/debug/scenes.tsv --rom build/fafner_en.iso --out work/states --jobs 3 --resume --sav-cases "work/saves/case_*" --verify-viewer` (single scene: `warp.py run <scene> --rom ... --out ... [--god]`; string viewer: `tools/debug/viewer.py`; save editor: `tools/debug/save.py`). Never ask the user to play to a scene.
 - Text edit: `python -X utf8 tools/batches.py fix FILE.tsv` (`tools/spread.py` first copies a fix to repeated lines), then `tools/review.py batch NAME=todo` and `tools/review.py story` (codex re-reads each changed line and chapter), then `tools/translate_check.py`.
-- Release:  `python -X utf8 tools/release.py` (not written yet: phase 9; patch + verify; never publish without the user)
+- Release:  `python -X utf8 tools/release.py --version 1.0` (phase 9; patch + verify + zip; never publish without the user)
 - Clean:    `python -X utf8 "$(python tools/skill.py)/scripts/clean.py"` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 - Unpack:   `python -X utf8 tools/iso9660.py x "rom/Soukyuu no Fafner.iso" work/iso`
 
