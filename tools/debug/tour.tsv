@@ -129,3 +129,9 @@ enemy_fragment	briefing	stage=4;enemy=10;keys=circle,wait60,down,down,circle,wai
 enemy_megatherion	briefing	stage=4;enemy=12;keys=circle,wait60,down,down,circle,wait40	-	240
 enemy_babalon	briefing	stage=4;enemy=13;keys=circle,wait60,down,down,circle,wait40	-	240
 notice_names	battle	stage=11;names=4+5+6+11+16+19+23+24+25+26+27	-	240
+summon	battle	stage=11;wingman=1;summon=1;hold=ltrigger	-	240
+places09b	interval	stage=9;route=1;keys=shot,down,wait10,shot,down,wait10,shot,down,wait10,shot,down,wait10,shot	-	240
+free_quit_briefing	briefing	stage=1;free_play=1;keys=down,down,down,down,circle,wait60,shot,down,down,down,circle,wait60,shot	-	240
+save_stage05	title	sav=work/saves/case_stage05_briefing;keys=down,circle,wait240,circle,wait300,circle,wait300,shot,circle,wait60,shot,circle,wait60,shot,cross,wait40,cross,wait40,down,circle,wait60,shot,cross,wait40,down,circle,wait60,shot,circle,wait60,shot,cross,wait40,cross,wait40,down,circle,wait60,shot,cross,wait40,down,down,circle,wait60,shot	-	240
+save_stage14	title	sav=work/saves/case_stage14_route_a;keys=down,circle,wait240,circle,wait300,circle,wait300,shot,circle,wait60,shot,circle,wait60,shot,cross,wait40,cross,wait40,down,circle,wait60,shot,cross,wait40,down,circle,wait60,shot,circle,wait60,shot,cross,wait40,cross,wait40,down,circle,wait60,shot,cross,wait40,down,down,circle,wait60,shot	-	240
+save_stage11	title	sav=work/saves/case_stage11_interval;keys=down,circle,wait240,circle,wait300,circle,wait300,shot,down,wait20,shot,down,wait20,shot,down,wait20,shot,down,wait20,shot,down,wait20,shot,down,wait20,shot,down,wait20,shot,down,wait20,shot,down,wait20,shot,down,wait20,shot,down,wait20,shot,circle,wait60,shot	-	240

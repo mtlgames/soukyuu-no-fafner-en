@@ -47,6 +47,6 @@ pause	none	16	battle_pause.png	1	Centered pause menu
 bgm	none	28	omake_bgm.png	1	210px cell at 7px
 album_keys	none	10	omake_album.png	1	Page legend before circle
 album	none	30	omake_album.png	1	248px caption at 8px
-weapon_intel	none	18	briefing_intel.png	1	Narrowed to 5px cells by insert.py, 92px before colon
+weapon_intel	none	16	briefing_intel.png	1	95px before the colon at 6px; drawn without "Left " or "Right "
 weapon_unlock	none	18	weapon_unlock.png	1	9px weapon label to left of description
 type_intel	none	7	briefing_intel.png	1	42px after insert.py moves the colon and type left

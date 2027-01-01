@@ -1,4 +1,6 @@
 """Wrap English to the measured boxes (docs/boxes.tsv). batches.py and the build use the same function."""
+import re
+
 import marker
 
 ROOT = marker.ROOT
@@ -53,6 +55,8 @@ def problems(text, group, fields=()):
     for name in (group, *fields):
         width, rows = LIMITS[name]
         lines = pack(text.split(" "), width) if name == "save_error" else wrap(text, group)  # the firmware wraps it
+        if name in ("weapon_intel", "weapon_unlock"):  # the game leaves the hand out there (insert.COPY)
+            lines = [re.sub(r"^(Left|Right) | \(.*", "", line) for line in lines]
         if max(map(cells, lines)) > width:
             out.append(f"over the {width} cells of {name}")
         if len(lines) > rows:
@@ -66,4 +70,5 @@ if __name__ == "__main__":
     assert len(balanced) == 2 and abs(len(balanced[0]) - len(balanced[1])) < 8, balanced
     assert wrap("a\nb", "dialogue") == ["a", "b"]
     assert problems("x" * 43, "dialogue") and not problems("x" * 42, "dialogue")
+    assert not problems("Right Plasma Rifle", "weapon", ("weapon_intel",)) and problems("x" * 17, "weapon", ("weapon_intel",))
     print("ok")

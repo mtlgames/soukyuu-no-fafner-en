@@ -441,7 +441,7 @@ def run_scene(rom: Path, row: dict, out_dir: Path, state_out: Path | None = None
         elif kind == "briefing":
             stage = int(p.get("stage", "1"), 0)
             weapons = int(p.get("weapons", "0xffff"), 0)
-            enter_run_stage(run, stage=stage, phase=1, weapons=weapons)
+            enter_run_stage(run, stage=stage, phase=1, weapons=weapons, free_play=int(p.get("free_play", "0")))
             run.base = run.ws.call("cpu.status")["us"]
             f = 210
             run.run_to(f)
@@ -465,6 +465,8 @@ def run_scene(rom: Path, row: dict, out_dir: Path, state_out: Path | None = None
             if "wingman" in p:
                 w32(run, 0x088ca024, 1)
                 w32(run, 0x088ca028, int(p["wingman"]))
+            if "summon" in p:  # the command menu of the final boss fight (Attack, Summon): always take that branch
+                w32(run, 0x08804000 + 0x3C54C - 128, 0x10000026)
             # Briefing -> Sortie (Stage 1 wingman is disabled so 3 downs; later stages 4 downs)
             downs = 3 if stage == 1 else 4
             for _ in range(downs):
@@ -561,6 +563,8 @@ def run_scene(rom: Path, row: dict, out_dir: Path, state_out: Path | None = None
         elif kind == "interval":
             stage = int(p.get("stage", "1"), 0)
             enter_run_stage(run, stage=stage, phase=2)
+            if "route" in p:  # route flag 1 gives stage 9 its other interval, at the Neo UN base
+                w32(run, ADDR_ROUTE_FLAGS, 1 << 8 * int(p["route"]))
             run.base = run.ws.call("cpu.status")["us"]
             f = 210
             run.run_to(f)

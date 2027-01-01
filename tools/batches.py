@@ -97,7 +97,8 @@ def docs():
         for n, e in enumerate(entries):
             _KEY[id(e)] = (e, f"{path.stem}:{e['id']}" if files[e["id"]] > 1 else e["id"])
             GROUP[e["id"]] = box = marker.group(e, n) if path.stem == "eboot" else e["box"]
-            EXTRA[e["id"]] = marker.fields(e, n) if path.stem == "eboot" else []
+            # a pair, "(両)", is only named in battle: the Intel and unlock panels name each of its weapons
+            EXTRA[e["id"]] = marker.fields(e, n) if path.stem == "eboot" and "(両)" not in e["jp"] else []
             if path.stem == "eboot":
                 INDEX[e["id"]] = n
     yield from loaded

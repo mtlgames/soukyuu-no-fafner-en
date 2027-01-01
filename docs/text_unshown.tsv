@@ -71,3 +71,16 @@ eboot_b23dc	save data fields: the PSP's own dialog draws them (scene/firmware, s
 eboot_b23f4	save data fields: the PSP's own dialog draws them (scene/firmware, scene/load_marker)
 eboot_b2408	save data fields: the PSP's own dialog draws them (scene/firmware, scene/load_marker)
 param_00158	PARAM.SFO title: the PSP's menu (XMB) draws it; PPSSPP has no XMB. Width is free there
+eboot_a6f88	unit record 5, and only the player's and wingmen's units show a unit name; Intel lists the last boss as "Unidentified Festum"
+eboot_a7284	pilot record of someone who never flies: only records 0-8 are pilots, and forcing record 9 crashes the original too
+eboot_a72ac	pilot record of someone who never flies: only records 0-8 are pilots, and forcing record 9 crashes the original too
+eboot_a72d8	pilot record of someone who never flies: only records 0-8 are pilots, and forcing record 9 crashes the original too
+eboot_a72ec	pilot record of someone who never flies: only records 0-8 are pilots, and forcing record 9 crashes the original too
+eboot_ae62c	first label of the gear panel: the code (0x48418) draws the weapon's own name in that row instead
+eboot_ae67c	second wingman: a sortie takes one at most, so the slot is never listed
+eboot_ae684	third wingman: a sortie takes one at most, so the slot is never listed
+eboot_ae8dc	two spaces, used as padding
+eboot_ae908	weapon type of an empty slot: with "Unequip" chosen the game closes the gear panel (scene/equip_longest)
+eboot_ae910	ammo of an empty slot: with "Unequip" chosen the game closes the gear panel (scene/equip_longest)
+eboot_aebbc	footer of the gear lists: the equipment screen draws no footer, in the original as well (scene/equip0)
+eboot_afd40	a negative number (0x56184): no ammo, attack or durability value in the game's tables is negative

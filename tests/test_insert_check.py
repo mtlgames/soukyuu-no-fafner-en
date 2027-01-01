@@ -77,7 +77,9 @@ def test_wrong_final_pointer_is_refused():
 
 def test_code_patches_stay_clear_of_relocations():
     elf = next(data for bank, data in extract.sources() if bank == "eboot")
-    patched = {*insert.COPY, *(p for p, _, _ in insert.PANEL)}
+    # a jal to another function is relocated just like the old one
+    code = {p for p, (old, new) in insert.COPY.items() if not old >> 26 == new >> 26 == 3}
+    patched = {*code, *(p for p, _, _ in insert.PANEL)}
     assert not patched & {0x80 + offset for offset, _ in struct.iter_unpack("<II", elf[0xc2434:0x10603c])}
 
 

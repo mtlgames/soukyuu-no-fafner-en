@@ -73,13 +73,16 @@ def stage(data, values):
 
 # (instruction, old, new) 16-bit immediates of the list layouts.
 PANEL = ((0x4582c, 16, 12), (0x457cc, 13, 12), (0x45d54, 16, 14), (0x45da0, 16, 14),
-         # Intel gear rows: 18-letter names at 5px, then colon and type moved left so "Special" (42px) fits
-         (0x4561c, 12, 10), (0x4564c, 115, 111), (0x456a0, 127, 117),
+         # Intel gear rows: type moved left so "Special" (42px) fits
+         (0x4564c, 115, 112), (0x456a0, 127, 117),
          (0x45b10, 142, 138), (0x45b60, 156, 144),  # the same columns on the Wingman panel (0x45840)
          # Wingman panel: 6px names clear the colon; HP value moved right of "Durability"
          (0x45adc, 14, 12), (0x45a10, 70, 88),
-         # wingman command strip: 5px letters, so "Attack" and "All In" leave a gap in their 40px cells
-         (0x3c56c, 12, 10),
+         # wingman command strip: 6px letters, so "Attack" and "All In" leave a gap in their 40px cells
+         # (first the chosen entry, then the others)
+         (0x6d8fc, 4, 2), (0x70b5c, 14, 12), (0x70b68, 14, 12),
+         # pilot and wingman panels: tab under "Durability"
+         (0x45510, 0x32, 0x46), (0x459d0, 0x32, 0x46),
          # enemy Intel panels: the line under attack / gear names is sized for half the letters, rounded down; +6px
          (0x45f00, 8, 14), (0x463c8, 8, 14),
          # the same panels: tabs under "Durability", "Attack" and "Enemies"
@@ -106,6 +109,16 @@ COPY = {
         (0x80430000, 0x80440001, 0x80450002, 0x80460003, 0xa2230000, 0xa2240001, 0xa2250002, 0xa2260003,
          0x80430004, 0xa2230004),
         (0x02202021, 0x90430000, 0x24420001, 0xa0830000, 0x1460fffc, 0x24840001, 0, 0, 0, 0)))),
+    # Menus cut a weapon name at "(", which hid the hand in "デュランダル(左)". Also cut the space before the bracket, and
+    # copy the name with a routine that skips "Left " or "Right ". It replaces a matrix function that nothing calls.
+    0x44c08: (0xa0400000, 0xa040ffff),  # sb zero, -1(v0)
+    0x44bf0: (0x0c027a4e, 0x0c01a7f2),  # jal strcpy -> jal 0x6a048
+    **dict(zip(range(0x6a048, 0x6a080, 4), zip(
+        (0x000717c3, 0x00021742, 0x00e23821, 0x000738c3, 0x18e00025, 0x00007821, 0x000617c3, 0x00021702,
+         0x00c21021, 0x00021903, 0x0003182a, 0x0040c021, 0x10600019, 0x00006821),
+        (0x94a30000, 0x3862654c, 0x24a60005, 0x00c2280a,  # lhu v1,(a1); if it is "Le", a1 += 5 (movz)
+         0x38626952, 0x24a60006, 0x00c2280a,  # if it is "Ri", a1 += 6
+         0x90a20000, 0x24a50001, 0xa0820000, 0x1440fffc, 0x24840001, 0x03e00008, 0)))),
     # Not a copy: the letters of a menu label (0x6bbcc). Every caller halves them into full-width cells for the
     # highlight and the box, which dropped the last letter of an odd count: answer one more, so they round up.
     0x6bbf4: (0x02028023, 0x02021023),  # subu v0, s0, v0
@@ -164,6 +177,7 @@ def executable(elf, values):
                 raise ValueError(f"no room for {pos:#x} ({len(raw)} bytes, {sum(b-a for a,b,_ in free)} free)")
             region = min(fits, key=lambda r: r[1] - r[0])
             start = assigned[key] = region[0]
+            assert start % 2 == 0  # the routine at 0x6a048 reads a name's first two bytes at once
             out[start:start + len(raw)] = raw
             region[0] += (len(raw) + 3) & ~3
         value = assigned[key] - base

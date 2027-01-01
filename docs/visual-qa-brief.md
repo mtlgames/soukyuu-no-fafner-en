@@ -13,7 +13,8 @@ Each image is a pair: the English build on the left, the same screen of the Japa
 - `s01_dialogue/..`, `s05_radio_13/..` (stage, box) are line sheets. They hold two columns of text boxes cut from the screen, in story order. Each box on the left
   matches the box at the same place on the right. The background and the face are a test scene, not the real one.
 - `scene_...` sheets are whole screens: menus, battle, results, chapter cards, movies.
-- `story_...` sheets are whole screens of a scene as the player sees it.
+- `story_...` sheets are whole screens of a scene as the player sees it. The two halves can slip by a few tiles here (the
+  capture sometimes runs on into the next event on one side): find the matching line further on; the slip is no issue.
 
 An `issue` is any of:
 - Japanese still visible on the left (see the exceptions below);
@@ -44,7 +45,11 @@ Standing non-bugs, `ok`:
 - three-line tutorial boxes: the box holds three lines;
 - small text: "unreadable at sheet scale" is not a finding. Zoom into the sheet; only letters broken at 4x count;
 - checked at 4x and fine: the pilot panels' gear lists (name, colon, type: clear of the portrait, as in the original)
-  and the "Tatsumiya Island" plate on the interval map (inside its frame);
+  and the "Tatsumiya Island" plate on the interval map (inside its frame); `p`, `q`, `g` and `y`: their tails are two
+  pixels deep in this font and whole;
+- boxes that overlap the way the original's do: the Objectives box over the corner of the left menu, the gear header
+  (`Right Hand: ...`) against the gear panel. Also a prompt that starts at the left of its box, as the original's does;
+- "Left" or "Right" before a weapon in the gear lists and battle notices: the original writes `(左)` and `(右)` there;
 - a sentence that goes on in the next box, when the Japanese one does too;
 - line breaks that leave the first line shorter than it could be (the two lines are balanced on purpose);
 - a free translation. The wording was reviewed line by line already: flag meaning only when it is plainly wrong;
