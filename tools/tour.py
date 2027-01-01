@@ -4,8 +4,9 @@ story event as the player sees it (one line in five).
     python -X utf8 tools/tour.py --rom build/fafner_en.iso --out work/qa/tour [--only scene/title,s01_dialogue] [--jobs 4]
     python -X utf8 tools/tour.py --rom "rom/Soukyuu no Fafner.iso" --out work/qa/tour_jp     (the reference, same ids)
 
-Writes OUT/sheets/<id>.png for the reviewers and OUT/cover/<job>/log.txt, the strings each job drew, for textcover.py
-(ids in OUT/cover/strings.tsv). Lines are shown by the viewer; menu text is logged from the game's draw routine.
+Writes OUT/sheets/<job>/NN.png for the reviewers and OUT/cover/<job>/log.txt, the strings each job drew, for textcover.py
+(ids in OUT/cover/strings.tsv) and for `qa_gate.py scope`, which lists the jobs a text edit touches (the "/" of a job
+name is "_" in both). Lines are shown by the viewer; menu text is logged from the game's draw routine.
 A job that already ran on the same disc and the same scene row is skipped.
 """
 import argparse
@@ -34,7 +35,7 @@ import fescode  # noqa: E402
 
 TABLES = ("scenes", "boxes", "tour", "firmware")
 DRAW_TEXT = 0x0882624C  # a0: the string, NUL-terminated
-DRAWN = re.compile(r"DRAW<(.*?)>END", re.S)
+DRAWN = re.compile(rb"DRAW<(.*?)>END", re.S)
 CROPS = {"dialogue": (0, 200, 480, 272), "battle_text": (0, 200, 480, 272), "radio": (0, 0, 480, 92),
          "tutorial": (0, 86, 480, 178)}
 STYLES = {"dialogue": 0x11, "battle_text": 0x0F, "radio": 0x0F, "tutorial": 0x0E}
@@ -45,12 +46,12 @@ class DrawLog(emu.CappedLog):
     """Keeps only the drawn strings of the emulator's log, which grows by 50 KB a frame."""
 
     def run(self):
-        seen, rest = {}, ""
+        seen, rest = {}, b""
         with self.file as out, self.stream as src:
             while chunk := src.read1(1 << 16):
-                rest += chunk.decode("utf-8", "replace").replace("\r", "")
+                rest += chunk.replace(b"\r", b"")
                 for m in DRAWN.finditer(rest):
-                    seen[m[1]] = None
+                    seen[m[1].decode("cp932", "replace")] = None
                 rest = rest[-4096:]
             out.write(json.dumps(list(seen), ensure_ascii=False).encode())
 
@@ -77,8 +78,19 @@ def menu_patterns():
     texts, out = english.values("eboot"), []
     for row in english.rows("eboot"):
         text = re.escape(texts[row["offset"]].lstrip("!#"))
-        out.append((row["id"], re.compile("[!#]?" + re.sub(r"%-?\d*[sdcx]", ".*", text) + r"\s*", re.S)))
+        out.append((row["id"], re.compile("[!#]?" + re.sub(r"%-?\d*[sdcx]", "(.*)", text) + r"\s*", re.S)))
     return out
+
+
+def drawn_ids(lines, patterns):
+    """Ids of the strings in the drawn `lines`, and of those a format string put into them ("%s: %s")."""
+    lines, found = list(lines), {}
+    for line in lines:  # grows by each format's parts, which are always shorter
+        for key, pattern in patterns:
+            if match := pattern.fullmatch(line):
+                found[key] = None
+                lines += [part for part in match.groups() if part and part != line and part not in lines]
+    return list(found)
 
 
 def line_jobs():
@@ -104,15 +116,15 @@ def run_lines(rom, out, name, job):
     stage, box, layout, ids, shown = job
     work = out / "_run" / name
     shots = viewer.view_strings(rom, work, stage=stage, ids=ids, style=STYLES[box], portrait=layout) if ids else []
-    contact_sheets(shots, CROPS[box], 2, 12, out / "sheets/lines" / name)
+    contact_sheets(shots, CROPS[box], 2, 12, out / "sheets" / name)
     shutil.rmtree(work, ignore_errors=True)
     return shown
 
 
-def contact_sheets(shots, crop, cols, rows, stem):
-    """Pages of `shots` under stem-00.png.., replacing the last run's."""
-    stem.parent.mkdir(parents=True, exist_ok=True)
-    for old in stem.parent.glob(f"{stem.name}-*.png"):
+def contact_sheets(shots, crop, cols, rows, folder):
+    """Pages of `shots` as folder/00.png.., replacing the last run's."""
+    folder.mkdir(parents=True, exist_ok=True)
+    for old in folder.glob("*.png"):
         old.unlink()
     x0, y0, x1, y1 = crop
     w, h = x1 - x0 + 4, y1 - y0 + 4
@@ -122,7 +134,7 @@ def contact_sheets(shots, crop, cols, rows, stem):
         for i, shot in enumerate(part):
             with Image.open(shot) as im:
                 sheet.paste(im.convert("RGB").crop(crop), (i % cols * w, i // cols * h))
-        sheet.save(f"{stem}-{page // (cols * rows):02}.png")
+        sheet.save(folder / f"{page // (cols * rows):02}.png")
 
 
 def story_jobs():
@@ -191,7 +203,7 @@ def run_story(rom, out, name, job):
     finally:
         if run:
             run.close()
-    contact_sheets(shots, (0, 0, 480, 272), 2, 4, out / "sheets" / name)
+    contact_sheets(shots, (0, 0, 480, 272), 2, 4, out / "sheets" / name.replace("/", "_"))
     shutil.rmtree(work, ignore_errors=True)
     return []
 
@@ -205,17 +217,16 @@ def run_scene(rom, out, row, patterns):
         DRAWS.on = False
     if not ok:
         raise RuntimeError(why)
-    sheets = out / "sheets/scene"
-    sheets.mkdir(parents=True, exist_ok=True)
+    sheets = out / "sheets" / f"scene_{row['scene']}"
     pages = sorted(work.glob("k*.png"))
-    if pages:
-        contact_sheets(pages, (0, 0, 480, 272), 2, 4, sheets / row["scene"])
-    else:
-        shutil.copy(work / "final.png", sheets / f"{row['scene']}.png")
+    contact_sheets(pages, (0, 0, 480, 272), 2, 4, sheets)
+    if not pages:
+        shutil.copy(work / "final.png", sheets / "00.png")
     lines = json.loads((work / "ppsspp.log").read_text("utf-8"))
-    (out / "cover" / row["scene"]).mkdir(parents=True, exist_ok=True)
-    (out / "cover" / row["scene"] / "drawn.json").write_text(json.dumps(lines, ensure_ascii=False, indent=0), "utf-8")
-    return [key for key, pattern in patterns if any(pattern.fullmatch(line) for line in lines)]
+    cover = out / "cover" / f"scene_{row['scene']}"
+    cover.mkdir(parents=True, exist_ok=True)
+    (cover / "drawn.json").write_text(json.dumps(lines, ensure_ascii=False, indent=0), "utf-8")
+    return drawn_ids(lines, patterns)
 
 
 def retitled(sfo, folder, title):
@@ -246,6 +257,8 @@ def main():
     numbers, patterns = string_ids(), menu_patterns()
     (out / "cover").mkdir(parents=True, exist_ok=True)
     (out / "cover/strings.tsv").write_text("".join(f"{k}\t{v:08x}\n" for k, v in numbers.items()), "utf-8")
+    texts = [(row["id"], row["en"].replace("\n", " ")) for bank, _ in extract.sources() for row in english.rows(bank)]
+    (out / "cover/text.tsv").write_text("id\ten\n" + "".join(f"{k}\t{en}\n" for k, en in texts), "utf-8")
 
     jobs = {name: (repr(job[:4]), lambda n=name, j=job: run_lines(rom, out, n, j)) for name, job in line_jobs().items()}
     for name, job in story_jobs().items():
@@ -279,16 +292,20 @@ def main():
 
     def do(name):
         key, work = jobs[name]
-        folder = out / "cover" / name.removeprefix("scene/")
+        folder = out / "cover" / name.replace("/", "_")
         stamp = folder / "key.txt"
         key = f"{disc_key} {key}"
-        if stamp.exists() and stamp.read_text("utf-8") == key:
+        cached = stamp.exists() and stamp.read_text("utf-8") == key
+        if not cached:
+            shown = work()
+        elif name.startswith("scene/"):
+            shown = drawn_ids(json.loads((folder / "drawn.json").read_text("utf-8")), patterns)
+        else:
             return "cached"
-        shown = work()
         folder.mkdir(parents=True, exist_ok=True)
         (folder / "log.txt").write_text("".join(f"TEXT {numbers[k]:08x}\n" for k in shown), "utf-8")
         stamp.write_text(key, "utf-8")
-        return f"{len(shown)} strings"
+        return f"{len(shown)} strings" + " (cached)" * cached
 
     failed = []
     with ThreadPoolExecutor(args.jobs) as pool:

@@ -79,7 +79,11 @@ PANEL = ((0x4582c, 16, 12), (0x457cc, 13, 12), (0x45d54, 16, 14), (0x45da0, 16, 
          # Wingman panel: 6px names clear the colon; HP value moved right of "Durability"
          (0x45adc, 14, 12), (0x45a10, 70, 88),
          # wingman command strip: 5px letters, so "Attack" and "All In" leave a gap in their 40px cells
-         (0x3c56c, 12, 10))
+         (0x3c56c, 12, 10),
+         # enemy Intel panels: the line under attack / gear names is sized for half the letters, rounded down; +6px
+         (0x45f00, 8, 14), (0x463c8, 8, 14),
+         # Sound Settings: "Effects" clears its slider; right-hand footer button clears "Adjust"
+         (0x7ae90, 0x1c, 0x18), (0x6e240, 0x168, 0x16e))
 
 
 # The game copies some strings with a fixed number of loads, sized for the Japanese: English was cut off and left

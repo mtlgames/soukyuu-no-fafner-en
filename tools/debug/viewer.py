@@ -117,6 +117,12 @@ def view_strings(
 
             shot_name = f"s{stage:02d}_{idx:04d}_{off:04x}.png"
             shot_path = Path(run.shot(shot_name))
+            for _ in range(30):  # the box can hang ~80 frames (stages 10, 11): same picture, so wait (a repeat stays)
+                if not shots or shot_path.read_bytes() != shots[-1].read_bytes():
+                    break
+                f += 5
+                run.run_to(f)
+                shot_path = Path(run.shot(shot_name))
             shots.append(shot_path)
             log_lines.append(f"TEXT s{stage:02d}_{off:04x}")
 

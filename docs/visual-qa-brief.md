@@ -10,10 +10,10 @@ except your one verdict file: no edits to the repo, no git, no subagents.
 
 ## Judge
 Each image is a pair: the English build on the left, the same screen of the Japanese original on the right.
-- `lines/...` sheets hold two columns of text boxes cut from the screen, in story order. Each box on the left
+- `s01_dialogue/..`, `s05_radio_13/..` (stage, box) are line sheets. They hold two columns of text boxes cut from the screen, in story order. Each box on the left
   matches the box at the same place on the right. The background and the face are a test scene, not the real one.
-- `scene/...` sheets are whole screens: menus, battle, results, chapter cards, movies.
-- `story/...` sheets are whole screens of a scene as the player sees it.
+- `scene_...` sheets are whole screens: menus, battle, results, chapter cards, movies.
+- `story_...` sheets are whole screens of a scene as the player sees it.
 
 An `issue` is any of:
 - Japanese still visible on the left (see the exceptions below);
@@ -34,11 +34,19 @@ Say exactly where: the column and row of the box, the words, and what is wrong.
 Standing non-bugs, `ok`:
 - anything the original does in the same way, such as a text box over a busy background or a cursor caught mid-blink;
 - the font: one fixed width per letter, so `i` and `l` have wide gaps. That is the game's own half-width text mode;
+- ellipses: all have three dots, checked at 4x. The first sits right against the letter before it and is easy to miss;
+- line sheet crops are tight: a third line that ends near the crop's edge is not clipped unless a letter is cut;
+- radio text close to the portrait, or over the pale ghost portrait behind it. Measured on all 756 boxes of that layout:
+  the English ends at x=227 or earlier, the hair starts at x=245, and the original's text reaches x=245. Never an issue;
+- centring that was measured against the original: chapter cards (`OPERATION` and title: within 1 px of the Japanese
+  centre), the skill-learned heading (4 px), the epilogue caption "A Few Days After the Battle" (6 px: half a letter,
+  the finest step the text mode has);
+- three-line tutorial boxes: the box holds three lines;
 - a sentence that goes on in the next box, when the Japanese one does too;
 - line breaks that leave the first line shorter than it could be (the two lines are balanced on purpose);
 - a free translation. The wording was reviewed line by line already: flag meaning only when it is plainly wrong;
 - honorifics (-san, -kun, -senpai) and given name first: both are this project's rule;
-- "test" menus (`scene/test`, `scene/debug`, `scene/font_test`) that no player can open: judge only the text in them;
+- "test" menus (`scene_test`, `scene_debug`, `scene_font_test`) that no player can open: judge only the text in them;
 - system dialogs drawn by the PSP itself (save and load lists with "はい/いいえ", dates, buttons) follow the console's
   language. The game's own words in them, such as the save title, must be English.
 

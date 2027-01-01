@@ -448,6 +448,10 @@ def run_scene(rom: Path, row: dict, out_dir: Path, state_out: Path | None = None
             if "wingman" in p:
                 w32(run, 0x088ca024, 1)
                 w32(run, 0x088ca028, int(p["wingman"]))
+            if "enemy" in p:  # the Intel panel's Sphinx Type A gets the name and attacks of another enemy record
+                table = 0x08804000 - 0xA0 + 0xB553C
+                for field in (0, 28, 32, 36):
+                    w32(run, table + field, r32(run, table + 96 * int(p["enemy"]) + field))
             f = play_key_seq(run, p.get("keys", ""), f)
             run.run_to(max(f + 60, row["frames"]))
 
@@ -513,10 +517,20 @@ def run_scene(rom: Path, row: dict, out_dir: Path, state_out: Path | None = None
                 w32(run, ADDR_BTL_LOSE_FLAG, 1)
                 if not wait_bp(run, PC_GAME_OVER, 1800):
                     raise RuntimeError(f"battle stage {stage}: lose did not reach Game Over menu")
+                if "quit" in p:  # the free play menu: "Quit" instead of "Title"
+                    w32(run, ADDR_FREE_PLAY, 1)
                 run.base = run.ws.call("cpu.status")["us"]
                 run.run_to(120)
+            elif "names" in p:  # the notice with each of these weapon records' names, lent to the Arm Blade in hand
+                names = 0x08804000 - 0xA0 + 0xBCCF4
+                arm_blade = names + 0x9C * 28
+                for n in p["names"].split("+"):
+                    w32(run, arm_blade, r32(run, names + 0x9C * int(n)))
+                    battle_notice(run, "destroyed")
+                    run.shot(f"k{int(n):06}.png")
             elif "notice" in p:
                 battle_notice(run, p["notice"])
+                run.shot("k0.png")  # it is gone by the final shot
             elif "hold" in p:
                 run.press({p["hold"]})
                 run.run_to(f + 50)

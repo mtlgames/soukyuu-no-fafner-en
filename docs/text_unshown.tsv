@@ -1,0 +1,73 @@
+# id<TAB>why no tour scene logs it. Checked by textcover.py --waive
+eboot_aa484	font test at 0x22F38: nothing calls or points to it
+eboot_aa49c	font test at 0x22F38: nothing calls or points to it
+eboot_ad5b4	developer menu: only 0x72850 and 0x728BC open it, and nothing calls or points to either
+eboot_ad5c0	developer menu: only 0x72850 and 0x728BC open it, and nothing calls or points to either
+eboot_ad5c8	developer menu: only 0x72850 and 0x728BC open it, and nothing calls or points to either
+eboot_ad5d0	developer menu: only 0x72850 and 0x728BC open it, and nothing calls or points to either
+eboot_ad5d8	developer menu: only 0x72850 and 0x728BC open it, and nothing calls or points to either
+eboot_ad5e4	developer menu: only 0x72850 and 0x728BC open it, and nothing calls or points to either
+eboot_ad5f0	developer menu: only 0x72850 and 0x728BC open it, and nothing calls or points to either
+eboot_ad5fc	developer menu: only 0x72850 and 0x728BC open it, and nothing calls or points to either
+eboot_ad608	developer menu: only 0x72850 and 0x728BC open it, and nothing calls or points to either
+eboot_ad60c	developer menu: only 0x72850 and 0x728BC open it, and nothing calls or points to either
+eboot_ad614	developer menu: only 0x72850 and 0x728BC open it, and nothing calls or points to either
+eboot_ad61c	developer menu: only 0x72850 and 0x728BC open it, and nothing calls or points to either
+eboot_ad6c0	developer menu: only 0x72850 and 0x728BC open it, and nothing calls or points to either
+eboot_ad6d0	developer menu: only 0x72850 and 0x728BC open it, and nothing calls or points to either
+eboot_ad6d8	developer menu: only 0x72850 and 0x728BC open it, and nothing calls or points to either
+eboot_b0f4c	developer menu: only 0x72850 and 0x728BC open it, and nothing calls or points to either
+eboot_b0f58	developer menu: only 0x72850 and 0x728BC open it, and nothing calls or points to either
+eboot_b1c58	save title: the PSP's own list draws it, not the game, so no draw log. The 13 longest are in scene/load_marker; this one is no longer
+eboot_b1c78	save title: the PSP's own list draws it, not the game, so no draw log. The 13 longest are in scene/load_marker; this one is no longer
+eboot_b1c94	save title: the PSP's own list draws it, not the game, so no draw log. The 13 longest are in scene/load_marker; this one is no longer
+eboot_b1cb8	save title: the PSP's own list draws it, not the game, so no draw log. The 13 longest are in scene/load_marker; this one is no longer
+eboot_b1cd8	save title: the PSP's own list draws it, not the game, so no draw log. The 13 longest are in scene/load_marker; this one is no longer
+eboot_b1cf4	save title: the PSP's own list draws it, not the game, so no draw log. The 13 longest are in scene/load_marker; this one is no longer
+eboot_b1d18	save title: the PSP's own list draws it, not the game, so no draw log. The 13 longest are in scene/load_marker; this one is no longer
+eboot_b1d44	save title: the PSP's own list draws it, not the game, so no draw log. The 13 longest are in scene/load_marker; this one is no longer
+eboot_b1d6c	save title: the PSP's own list draws it, not the game, so no draw log. The 13 longest are in scene/load_marker; this one is no longer
+eboot_b1d9c	save title: the PSP's own list draws it, not the game, so no draw log. The 13 longest are in scene/load_marker; this one is no longer
+eboot_b1dbc	save title: the PSP's own list draws it, not the game, so no draw log. The 13 longest are in scene/load_marker; this one is no longer
+eboot_b1dd8	save title: the PSP's own list draws it, not the game, so no draw log. The 13 longest are in scene/load_marker; this one is no longer
+eboot_b1dfc	save title: the PSP's own list draws it, not the game, so no draw log. The 13 longest are in scene/load_marker; this one is no longer
+eboot_b1e1c	save title: the PSP's own list draws it, not the game, so no draw log. The 13 longest are in scene/load_marker; this one is no longer
+eboot_b1e38	save title: the PSP's own list draws it, not the game, so no draw log. The 13 longest are in scene/load_marker; this one is no longer
+eboot_b1e5c	save title: the PSP's own list draws it, not the game, so no draw log. The 13 longest are in scene/load_marker; this one is no longer
+eboot_b1e7c	save title: the PSP's own list draws it, not the game, so no draw log. The 13 longest are in scene/load_marker; this one is no longer
+eboot_b1e98	save title: the PSP's own list draws it, not the game, so no draw log. The 13 longest are in scene/load_marker; this one is no longer
+eboot_b1ebc	save title: the PSP's own list draws it, not the game, so no draw log. The 13 longest are in scene/load_marker; this one is no longer
+eboot_b1ed8	save title: the PSP's own list draws it, not the game, so no draw log. The 13 longest are in scene/load_marker; this one is no longer
+eboot_b1ef4	save title: the PSP's own list draws it, not the game, so no draw log. The 13 longest are in scene/load_marker; this one is no longer
+eboot_b1f14	save title: the PSP's own list draws it, not the game, so no draw log. The 13 longest are in scene/load_marker; this one is no longer
+eboot_b1f34	save title: the PSP's own list draws it, not the game, so no draw log. The 13 longest are in scene/load_marker; this one is no longer
+eboot_b1f50	save title: the PSP's own list draws it, not the game, so no draw log. The 13 longest are in scene/load_marker; this one is no longer
+eboot_b1f74	save title: the PSP's own list draws it, not the game, so no draw log. The 13 longest are in scene/load_marker; this one is no longer
+eboot_b1f94	save title: the PSP's own list draws it, not the game, so no draw log. The 13 longest are in scene/load_marker; this one is no longer
+eboot_b1fb0	save title: the PSP's own list draws it, not the game, so no draw log. The 13 longest are in scene/load_marker; this one is no longer
+eboot_b1fd4	save title: the PSP's own list draws it, not the game, so no draw log. The 13 longest are in scene/load_marker; this one is no longer
+eboot_b1ff8	save title: the PSP's own list draws it, not the game, so no draw log. The 13 longest are in scene/load_marker; this one is no longer
+eboot_b2018	save title: the PSP's own list draws it, not the game, so no draw log. The 13 longest are in scene/load_marker; this one is no longer
+eboot_b2040	save title: the PSP's own list draws it, not the game, so no draw log. The 13 longest are in scene/load_marker; this one is no longer
+eboot_b2060	save title: the PSP's own list draws it, not the game, so no draw log. The 13 longest are in scene/load_marker; this one is no longer
+eboot_b207c	save title: the PSP's own list draws it, not the game, so no draw log. The 13 longest are in scene/load_marker; this one is no longer
+eboot_b20a0	save title: the PSP's own list draws it, not the game, so no draw log. The 13 longest are in scene/load_marker; this one is no longer
+eboot_b20c0	save title: the PSP's own list draws it, not the game, so no draw log. The 13 longest are in scene/load_marker; this one is no longer
+eboot_b20dc	save title: the PSP's own list draws it, not the game, so no draw log. The 13 longest are in scene/load_marker; this one is no longer
+eboot_b2100	save title: the PSP's own list draws it, not the game, so no draw log. The 13 longest are in scene/load_marker; this one is no longer
+eboot_b2120	save title: the PSP's own list draws it, not the game, so no draw log. The 13 longest are in scene/load_marker; this one is no longer
+eboot_b213c	save title: the PSP's own list draws it, not the game, so no draw log. The 13 longest are in scene/load_marker; this one is no longer
+eboot_b2160	save title: the PSP's own list draws it, not the game, so no draw log. The 13 longest are in scene/load_marker; this one is no longer
+eboot_b2180	save title: the PSP's own list draws it, not the game, so no draw log. The 13 longest are in scene/load_marker; this one is no longer
+eboot_b219c	save title: the PSP's own list draws it, not the game, so no draw log. The 13 longest are in scene/load_marker; this one is no longer
+eboot_b21c4	drawn joined with the size, so the log has no single match: read it in scene/notice
+eboot_b2220	drawn joined with the size, so the log has no single match: read it in scene/notice
+eboot_b225c	same box and same join as the no-Memory-Stick message in scene/notice, and shorter
+eboot_b22d0	same box and same join as the no-Memory-Stick message in scene/notice, and shorter
+eboot_b22e8	handed to the PSP save dialog, which shows its own message instead (scene/firmware)
+eboot_b23ac	save data fields: the PSP's own dialog draws them (scene/firmware, scene/load_marker)
+eboot_b23c8	save data fields: the PSP's own dialog draws them (scene/firmware, scene/load_marker)
+eboot_b23dc	save data fields: the PSP's own dialog draws them (scene/firmware, scene/load_marker)
+eboot_b23f4	save data fields: the PSP's own dialog draws them (scene/firmware, scene/load_marker)
+eboot_b2408	save data fields: the PSP's own dialog draws them (scene/firmware, scene/load_marker)
+param_00158	PARAM.SFO title: the PSP's menu (XMB) draws it; PPSSPP has no XMB. Width is free there
