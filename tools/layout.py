@@ -49,14 +49,18 @@ def wrap(text, group):
     return out
 
 
+def drawn(line, group):
+    """These two panels leave out a weapon's hand and bracket (insert.COPY)."""
+    return re.sub(r"^(Left|Right) | \(.*", "", line) if group in ("weapon_intel", "weapon_unlock") else line
+
+
 def problems(text, group, fields=()):
     """Text over its box. fields: further groups that draw the same string."""
     out = []
     for name in (group, *fields):
         width, rows = LIMITS[name]
         lines = pack(text.split(" "), width) if name == "save_error" else wrap(text, group)  # the firmware wraps it
-        if name in ("weapon_intel", "weapon_unlock"):  # the game leaves the hand out there (insert.COPY)
-            lines = [re.sub(r"^(Left|Right) | \(.*", "", line) for line in lines]
+        lines = [drawn(line, name) for line in lines]
         if max(map(cells, lines)) > width:
             out.append(f"over the {width} cells of {name}")
         if len(lines) > rows:

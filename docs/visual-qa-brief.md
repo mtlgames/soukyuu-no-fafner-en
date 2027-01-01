@@ -39,14 +39,18 @@ Standing non-bugs, `ok`:
 - line sheet crops are tight: a third line that ends near the crop's edge is not clipped unless a letter is cut;
 - radio text close to the portrait, or over the pale ghost portrait behind it. Measured on all 756 boxes of that layout:
   the English ends at x=227 or earlier, the hair starts at x=245, and the original's text reaches x=245. Never an issue;
-- centring that was measured against the original: chapter cards (`OPERATION` and title: within 1 px of the Japanese
-  centre), the skill-learned heading (4 px), the epilogue caption "A Few Days After the Battle" (6 px: half a letter,
+- centring that was measured against the original, so never report it: all 14 chapter cards (`OPERATION nn` is the
+  original's own line at the same pixels, x=124 to 354, and every title's centre is x=238, where the Japanese titles
+  have theirs: 236 to 240; an English title is narrower, so more of the grey number shows beside it), the skill-learned heading (4 px), the epilogue caption "A Few Days After the Battle" (6 px: half a letter,
   the finest step the text mode has);
 - three-line tutorial boxes: the box holds three lines;
 - small text: "unreadable at sheet scale" is not a finding. Zoom into the sheet; only letters broken at 4x count;
 - checked at 4x and fine: the pilot panels' gear lists (name, colon, type: clear of the portrait, as in the original)
   and the "Tatsumiya Island" plate on the interval map (inside its frame); `p`, `q`, `g` and `y`: their tails are two
-  pixels deep in this font and whole;
+  pixels deep in this font and whole; a period after `m` ("the right arm."): it touches the `m`'s last stroke;
+- the wingman command strip (`Attack All In Cover Evade Wait`, `Attack Summon`): 6px letters, whole at 4x, in the
+  original's own green. The highlight is a fixed slanted plate, so the `k` of "Attack" stands over its edge;
+- the line under "Durability" in the enemy Intel panel: it ends at the last stroke of the `y` (x=286), measured at 12x;
 - boxes that overlap the way the original's do: the Objectives box over the corner of the left menu, the gear header
   (`Right Hand: ...`) against the gear panel. Also a prompt that starts at the left of its box, as the original's does;
 - "Left" or "Right" before a weapon in the gear lists and battle notices: the original writes `(左)` and `(右)` there;

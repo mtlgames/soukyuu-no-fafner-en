@@ -215,7 +215,8 @@ def box_rows():
             en = "\n".join(layout.wrap(en, group))
         for i, field in enumerate((group, *batches.EXTRA[e["id"]])):
             key = e["id"] + (f"#{i + 1}" if i else "")
-            out.append("\t".join((key, field, "" if i else jp.replace("\n", r"\n"), en.replace("\n", r"\n"))))
+            text = layout.drawn(en, field).replace("\n", r"\n")
+            out.append("\t".join((key, field, "" if i else jp.replace("\n", r"\n"), text)))
     return out
 
 

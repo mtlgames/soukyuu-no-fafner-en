@@ -118,7 +118,7 @@ def view_strings(
             shot_name = f"s{stage:02d}_{idx:04d}_{off:04x}.png"
             shot_path = Path(run.shot(shot_name))
             for _ in range(30):  # the box can hang ~80 frames (stages 10, 11): same picture, so wait (a repeat stays)
-                if not shots or shot_path.read_bytes() != shots[-1].read_bytes():
+                if not shots or text_area(shot_path, style) != text_area(shots[-1], style):
                     break
                 f += 5
                 run.run_to(f)
@@ -136,6 +136,12 @@ def view_strings(
         return shots
     finally:
         run.close()
+
+
+def text_area(png_path: Path, style: int) -> bytes:
+    """The picture without what moves by itself: the cursor (x=444 up), and the face above a dialogue box."""
+    w, h, bpp, rows = sheetmod.read_png(str(png_path))
+    return b"".join(row[:440 * bpp] for row in rows[200 if style == 0x11 else 0:])
 
 
 def crop_hash(png_path: Path) -> bytes:
