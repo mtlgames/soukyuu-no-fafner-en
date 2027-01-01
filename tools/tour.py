@@ -167,8 +167,8 @@ def run_story(rom, out, name, job):
 
     def next_line():
         """Press circle until the next line starts: chapter cards and movies between lines take it too."""
-        for _ in range(12):
-            if warp.wait_bp(run, warp.PC_FES_SHOWTEXT, 150):
+        for _ in range(72):
+            if warp.wait_bp(run, warp.PC_FES_SHOWTEXT, 20):
                 return True
             run.base = run.ws.call("cpu.status")["us"]
             run.press({"circle"})
